@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Special-topics on darktable 3.6 user manual</title>
+    <link>https://darktable-org.github.io/dtdocs/pt-br/special-topics/</link>
+    <description>Recent content in Special-topics on darktable 3.6 user manual</description>
+    <generator>Hugo -- gohugo.io</generator><atom:link href="https://darktable-org.github.io/dtdocs/pt-br/special-topics/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>darktable-generate-cache</title>
+      <link>https://darktable-org.github.io/dtdocs/pt-br/special-topics/program-invocation/darktable-generate-cache/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      
+      <guid>https://darktable-org.github.io/dtdocs/pt-br/special-topics/program-invocation/darktable-generate-cache/</guid>
+      <description>O executável darktable-generate-cache atualiza cache de miniaturas do darktable. Chame este programa para gerar todas as miniaturas faltantes em background quando seu computador estiver ocioso.
+darktable-generate-cache pode ser chamado com os seguintes parâmetros de linha de comando:
+darktable-generate-cache [-h, --help] [--version] [--min-mip &amp;lt;0-7&amp;gt;] [-m, --max-mip &amp;lt;0 - 7&amp;gt;] [--min-imgid &amp;lt;N&amp;gt;] [--max-imgid &amp;lt;N&amp;gt;] [--core &amp;lt;darktable options&amp;gt;] Todos os parâmetros são opcionais. Se iniciado sem parâmetros, darktable-generate-cache usa valores padrão razoáveis.
+ -h, --help Mostrar informações de uso e terminar.</description>
+    </item>
+    
+    <item>
+      <title>darktable-cltest</title>
+      <link>https://darktable-org.github.io/dtdocs/pt-br/special-topics/program-invocation/darktable-cltest/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      
+      <guid>https://darktable-org.github.io/dtdocs/pt-br/special-topics/program-invocation/darktable-cltest/</guid>
+      <description>O binário darktable-cltest verifica se há um ambiente OpenCL em seu sistema que o darktable possa usar. Ele emite alguma saída para depuração que é equivalente a chamar darktable -d opencl e então termina.
+darktable-cltest é chamado sem parâmetros de linha de comando</description>
+    </item>
+    
+    <item>
+      <title>ordem padrão dos módulos</title>
+      <link>https://darktable-org.github.io/dtdocs/pt-br/special-topics/module-order/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      
+      <guid>https://darktable-org.github.io/dtdocs/pt-br/special-topics/module-order/</guid>
+      <description>As seções a seguir descrevem a ordem padrão dos módulos no novo fluxo de trabalho relativo à cena e o fluxo de trabalho legado relativo à exibição. Note que nas seções que seguem a ordem dos módulos vai do topo (arquivo de entrada) para o fundo (imagem de saída).
+🔗ordem de módulos relativa a cena A ordem padrão dos módulos quando o novo fluxo de trabalho relativo à cena é como segue:</description>
+    </item>
+    
+    <item>
+      <title>contribuindo para o dtdocs</title>
+      <link>https://darktable-org.github.io/dtdocs/pt-br/special-topics/contributing/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      
+      <guid>https://darktable-org.github.io/dtdocs/pt-br/special-topics/contributing/</guid>
+      <description>Esta página define o guia de estilo para o dtdocs e informações sobre como contribuir para o projeto.
+It is included in the user manual so that you can see how the page is rendered as well as how it is written. Please go to GitHub to see the source for this page.
+The manual structure and content have been carefully considered based on the following critera:
+ The manual should be comprehensive &amp;ndash; it should describe all of the functionality available in darktable It should have a consistent and logical structure and every piece of functionality should have its own logical place within that structure It should be as long as necessary but as short as possible &amp;ndash; brevity is a must It should be objective Functionality should be explained once and only once (with the exception of the basic workflow guidelines in the overview section) Images should be included only where necessary to improve understanding of key principles and should not contain text unless it is unavoidable  We are generally not interested in:</description>
+    </item>
+    
+    <item>
+      <title>traduzindo dtdocs</title>
+      <link>https://darktable-org.github.io/dtdocs/pt-br/special-topics/translating/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      
+      <guid>https://darktable-org.github.io/dtdocs/pt-br/special-topics/translating/</guid>
+      <description>A tradução da documentação do darktable é feita pela nossa instância do Weblate.
+Você pode usar a interface gráfica do Weblate para traduzir a documentação ou baixar a tradução do Weblate para seu computador, editá-la, e depois subir as mudanças.
+Por favor, faça todo o trabalho de traduçã ousando o Weblate. Nós não aceitaremos pull requests diretamente no github para atualizar arquivos PO.
+🔗Criando um novo branch no git  Make a new branch to work on it in git.</description>
+    </item>
+    
+  </channel>
+</rss>

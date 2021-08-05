@@ -1,0 +1,636 @@
+<!doctype html>
+<html lang="pt-br">
+    <head>
+      <meta charset="utf-8">
+<meta http-equiv="x-ua-compatible" content="ie=edge">
+<title>darktable 3.6 user manual - importar</title>
+<meta name="description" content="">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+
+
+
+
+
+
+
+      <link rel="stylesheet" href="/dtdocs/css/style.min.0b9ee61b5ab5faa3c51fd0bbc0aea89a51f75f4945f6e6be8bea2f0095b74633.css">
+      
+
+<script src="/dtdocs/js/jquery.js"></script>
+<script src="/dtdocs/js/popper.js" type="module"></script>
+<script src="/dtdocs/js/bootstrap.js"></script>
+<script src="/dtdocs/js/lunr.js"></script>
+<script src="/dtdocs/js/app.js"></script>
+
+
+    </head>
+    <body>
+        
+
+        <header class="navbar navbar-expand-lg sticky-top  navbar-dark bg-dark">
+   <a class="navbar-brand" href="/dtdocs" rel="home" title="darktable 3.6 user manual">
+	darktable 3.6 user manual
+    </a>
+    <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <div class="collapse navbar-collapse" id="navbarSupportedContent">
+        <ul class="navbar-nav ml-auto">
+	    
+	      <li class="nav-item dropdown" aria-describedby="language-picker-description">
+		   <p class="sr-only" id="language-picker-description"></p>
+		   <a class="nav-link dropdown-toggle" href="#" data-toggle="dropdown" role="button" aria-haspopup="true" aria-expanded="false">
+             <img src="https://darktable-org.github.io/dtdocs//language-icons/icon20x24px-exported-transparent.png" alt="Language Icon" height="20" class="translation-icon"/>
+		     <span>Translations</span>
+		   </a>
+		   <div class="dropdown-menu dropdonw-trans" role="listbox">
+		      <a class="dropdown-item" aria-selected="true" hreflang="pt-br" role="option" lang="pt-br" href="https://darktable-org.github.io/dtdocs/pt-br/module-reference/utility-modules/lighttable/import/">Portuguese</a>
+		        
+		      <a class="dropdown-item" hreflang="en-us" role="option" lang="en-us" href="https://darktable-org.github.io/dtdocs/module-reference/utility-modules/lighttable/import/">English</a>
+		    
+		      <a class="dropdown-item" hreflang="de" role="option" lang="de" href="https://darktable-org.github.io/dtdocs/de/module-reference/utility-modules/lighttable/import/">German</a>
+		    
+		      <a class="dropdown-item" hreflang="es" role="option" lang="es" href="https://darktable-org.github.io/dtdocs/es/module-reference/utility-modules/lighttable/import/">Espanol</a>
+		    
+		      <a class="dropdown-item" hreflang="uk" role="option" lang="uk" href="https://darktable-org.github.io/dtdocs/uk/module-reference/utility-modules/lighttable/import/">Ukrainian</a>
+		    
+		   </div>
+	       </li>
+	    
+	</ul>
+        <ul>
+           <form class="form-inline my-2 my-lg-0">
+                <input id="search-input" class="form-control mr-sm-2" type="search" placeholder="Search" autocomplete="off" aria-label="Search">
+           </form>
+        </ul>
+
+
+    </div>
+</header>
+
+<div id="search-results" class="search-results">
+</div>
+
+
+        <div class="container-fluid">
+	    <div class="row">
+		<nav class="navigation col-sm-12 order-sm-12 col-md-3 order-md-1">
+		    <ul>
+   <li class="parent">
+      <i class="fa fa-plus-square toggle"></i>
+   
+
+      <a href="/dtdocs/pt-br/print/" class="">
+          Impressão
+      </a>
+
+   <ul>
+   <li>
+      <i class="no-toggle"></i>
+   
+
+      <a href="/dtdocs/pt-br/print/overview/" class="">
+          visão geral
+      </a>
+
+   </li>
+   
+   <li>
+      <i class="no-toggle"></i>
+   
+
+      <a href="/dtdocs/pt-br/print/print-view-layout/" class="">
+          layout de visualização de impressão
+      </a>
+
+   </li>
+   </ul>
+   </li>
+   
+   <li class="parent">
+      <i class="fa fa-plus-square toggle"></i>
+   
+
+      <a href="/dtdocs/pt-br/lua/" class="">
+          Scripting com Lua
+      </a>
+
+   <ul></ul>
+   </li>
+   
+   <li class="parent">
+      <i class="fa fa-plus-square toggle"></i>
+   
+
+      <a href="/dtdocs/pt-br/guides-tutorials/" class="">
+          Guias e Tutoriais
+      </a>
+
+   <ul>
+   <li>
+      <i class="no-toggle"></i>
+   
+
+      <a href="/dtdocs/pt-br/guides-tutorials/monochrome/" class="">
+          desenvolver imagens monocromáticas
+      </a>
+
+   </li>
+   
+   <li>
+      <i class="no-toggle"></i>
+   
+
+      <a href="/dtdocs/pt-br/guides-tutorials/other-resources/" class="">
+          outros recursos
+      </a>
+
+   </li>
+   </ul>
+   </li>
+   
+   <li class="parent">
+      <i class="fa fa-plus-square toggle"></i>
+   
+
+      <a href="/dtdocs/pt-br/darkroom/" class="">
+          Darkrooms
+      </a>
+
+   <ul>
+   <li>
+      <i class="no-toggle"></i>
+   
+
+      <a href="/dtdocs/pt-br/darkroom/processing-modules/module-header/" class="">
+          cabeçalho de módulo
+      </a>
+
+   </li>
+   
+   <li class="parent">
+      <i class="fa fa-plus-square toggle"></i>
+   
+
+      <a href="/dtdocs/pt-br/darkroom/organization/" class="">
+          organização
+      </a>
+
+   <ul>
+   <li>
+      <i class="no-toggle"></i>
+   
+
+      <a href="/dtdocs/pt-br/darkroom/organization/overview/" class="">
+          visão geral
+      </a>
+
+   </li>
+   
+   <li>
+      <i class="no-toggle"></i>
+   
+
+      <a href="/dtdocs/pt-br/darkroom/organization/quick-access-panel/" class="">
+          painel de acesso rápido
+      </a>
+
+   </li>
+   </ul>
+   </li>
+   </ul>
+   </li>
+   
+   <li class="parent">
+      <i class="fa fa-plus-square toggle"></i>
+   
+
+      <a href="/dtdocs/pt-br/module-reference/" class="">
+          Module-references
+      </a>
+
+   <ul>
+   <li>
+      <i class="no-toggle"></i>
+   
+
+      <a href="/dtdocs/pt-br/module-reference/processing-modules/contrast-brightness-saturation/" class="">
+          contraste brilho saturação
+      </a>
+
+   </li>
+   
+   <li>
+      <i class="no-toggle"></i>
+   
+
+      <a href="/dtdocs/pt-br/module-reference/processing-modules/hot-pixels/" class="">
+          pixels quentes
+      </a>
+
+   </li>
+   </ul>
+   </li>
+   
+   <li class="parent">
+      <i class="fa fa-plus-square toggle"></i>
+   
+
+      <a href="/dtdocs/pt-br/special-topics/" class="">
+          Special-topics
+      </a>
+
+   <ul>
+   <li>
+      <i class="no-toggle"></i>
+   
+
+      <a href="/dtdocs/pt-br/special-topics/program-invocation/darktable-generate-cache/" class="">
+          darktable-generate-cache
+      </a>
+
+   </li>
+   
+   <li class="parent">
+      <i class="fa fa-plus-square toggle"></i>
+   
+
+      <a href="/dtdocs/pt-br/special-topics/opencl/" class="">
+          opencl
+      </a>
+
+   <ul>
+   <li>
+      <i class="no-toggle"></i>
+   
+
+      <a href="/dtdocs/pt-br/special-topics/opencl/activate-opencl/" class="">
+          ativando opencl no darktable
+      </a>
+
+   </li>
+   
+   <li>
+      <i class="no-toggle"></i>
+   
+
+      <a href="/dtdocs/pt-br/special-topics/opencl/setting-up/" class="">
+          configurar opencl
+      </a>
+
+   </li>
+   
+   <li>
+      <i class="no-toggle"></i>
+   
+
+      <a href="/dtdocs/pt-br/special-topics/opencl/problems-solutions/" class="">
+          possíveis problemas e soluções
+      </a>
+
+   </li>
+   
+   <li>
+      <i class="no-toggle"></i>
+   
+
+      <a href="/dtdocs/pt-br/special-topics/opencl/amd-ati/" class="">
+          dispositivos amd/ati
+      </a>
+
+   </li>
+   
+   <li>
+      <i class="no-toggle"></i>
+   
+
+      <a href="/dtdocs/pt-br/special-topics/opencl/still-doesnt-work/" class="">
+          opencl ainda não funciona para mim
+      </a>
+
+   </li>
+   </ul>
+   </li>
+   
+   <li>
+      <i class="no-toggle"></i>
+   
+
+      <a href="/dtdocs/pt-br/special-topics/program-invocation/darktable-cltest/" class="">
+          darktable-cltest
+      </a>
+
+   </li>
+   
+   <li>
+      <i class="no-toggle"></i>
+   
+
+      <a href="/dtdocs/pt-br/special-topics/module-order/" class="">
+          ordem padrão dos módulos
+      </a>
+
+   </li>
+   
+   <li>
+      <i class="no-toggle"></i>
+   
+
+      <a href="/dtdocs/pt-br/special-topics/contributing/" class="">
+          contribuindo para o dtdocs
+      </a>
+
+   </li>
+   
+   <li>
+      <i class="no-toggle"></i>
+   
+
+      <a href="/dtdocs/pt-br/special-topics/translating/" class="">
+          traduzindo dtdocs
+      </a>
+
+   </li>
+   </ul>
+   </li>
+   </ul>
+
+		</nav>
+		<div class="content col-sm-12 order-sm-1 col-md-9 mx-md-auto order-md-12">
+		    
+
+
+
+<div class="crumbs">
+    <span class="crumb">
+	
+
+
+<a href='/dtdocs/pt-br/'>darktable 3.6 user manual</a> / <a href='/dtdocs/pt-br/module-reference/'>Module-references</a> / <a href='/dtdocs/pt-br/module-reference/utility-modules/lighttable/'>mesa de luz</a> / importar
+    </span>
+</div>
+
+<div class="prev-next row">
+    <div class="col-6">
+    
+	<a href="/dtdocs/pt-br/special-topics/translating/" class="next">&lt; traduzindo dtdocs</a>
+	
+    </div>
+    <div class="col-6">
+    
+    </div>
+</div>
+
+
+<article role="main">
+
+    <h1 class="title">
+        importar
+    </h1>
+
+    
+
+    <p>Adicione imagens à biblioteca do darktable, opcionalmente copiando-as de outro local no sistema de arquivos ou de uma câmera conectada.</p>
+<p>Consulte [formatos de arquivo suportados] (../../../overview/supported-file-formats.md) para obter mais informações.</p>
+<h1 id="controles-de-módulo"><a href="#controles-de-m%c3%b3dulo">🔗</a>controles de módulo</h1>
+<p>Os seguintes botões são mostrados na IU do módulo por padrão:</p>
+<dl>
+<dt><a href="#add-to-library">adicionar à biblioteca</a></dt>
+<dd>Adiciona imagens existentes à biblioteca do darktable sem copiar ou mover arquivos.</dd>
+<dt>[copiar e importar] (# copy&ndash;import)</dt>
+<dd>Cria cópias de imagens do sistema de arquivos e, em seguida, adiciona essas cópias à biblioteca do darktable.</dd>
+</dl>
+<p>Quando uma câmera é detectada, uma nova seção aparecerá no módulo para aquele dispositivo. Se você passar o mouse sobre o rótulo da câmera, uma dica de ferramenta exibirá informações sobre a câmera (modelo, versão do firmware, etc.)</p>
+<p>Dependendo dos recursos da câmera, os seguintes botões adicionais podem ser exibidos:</p>
+<dl>
+<dt>montar câmera</dt>
+<dd>Monta a câmera para uso exclusivo do darktable. Este botão só aparece se a câmera não estiver montada no momento e não estiver bloqueada por outro processo.</dd>
+<dt><a href="#copy--import-from-camera">copiar e importar da câmera</a></dt>
+<dd>Cria cópias de imagens da câmera conectada e adiciona essas imagens à biblioteca do darktable. Este botão só aparece se a câmera estiver montada no momento.</dd>
+<dt><a href="../../../../tethering/_index.md">disparo remoto</a></dt>
+<dd>Abre a visualização de acesso remoto para que você possa tirar fotos com a câmera conectada usando o darktable. Este botão só aparece se a câmera estiver montada no momento.</dd>
+<dt>desmontar câmera</dt>
+<dd>Desmonte a câmera e libere-a para uso por outros aplicativos. Este botão só aparece se a câmera estiver montada no momento.</dd>
+</dl>
+<h1 id="parâmetros-de-módulos"><a href="#par%c3%a2metros-de-m%c3%b3dulos">🔗</a>parâmetros de módulos</h1>
+<p>Clique na aba &ldquo;parâmetros&rdquo; ou expanda o botão ao lado dele para exibir as seguintes opções adicionais.</p>
+<p>Todos os parâmetros são mantidos de uma sessão para a próxima e podem ser salvos como predefinições de módulo.</p>
+<dl>
+<dt>ignorar avaliação exif</dt>
+<dd>Marque esta opção para ignorar qualquer classificação armazenada nos dados Exif da imagem e, em vez disso, usar um valor embutido em código (abaixo).</dd>
+<dt>avaliação inicial</dt>
+<dd>Classificação inicial por estrelas (de 0 a 5) para usar em todas as imagens recém-importadas (padrão 1).</dd>
+<dt>aplicar metadados</dt>
+<dd>Marque esta opção para definir automaticamente os campos de metadados e/ou tags no momento da importação (veja abaixo).</dd>
+<dt>metadados</dt>
+<dd>Se a caixa &ldquo;aplicar metadados&rdquo; estiver marcada, uma lista dos campos de metadados <em>visíveis</em> é apresentada para preenchimento (consulte <a href="/dtdocs/pt-br/module-reference/utility-modules/shared/metadata-editor/">editor de metadados</a> para mais detalhes). Quaisquer caracteres preenchidos são automaticamente adicionadas às imagens importadas. Você também pode escolher qualquer predefinição salva no módulo do editor de metadados.</dd>
+<dd>
+<p>Clique duas vezes em um rótulo para redefinir o campo correspondente. Clique duas vezes no rótulo &ldquo;predefinições de metadados&rdquo; para redefinir todos os campos.</p>
+</dd>
+<dd>
+<p>Quando <a href="../../../preferences-settings/storage.md#xmp">preferências &gt; armazenamento &gt; escrever arquivo secundário para cada imagem </a> está desmarcada, uma coluna adicional &ldquo;a partir do xmp&rdquo; é apresentada para que você possa escolher impedir a importação de metadados de arquivos XMP.</p>
+</dd>
+<dt>etiquetas</dt>
+<dd>Se desejar adicionar mais etiquetas por padrão ao importar imagens, você pode fornecê-las aqui como uma lista separada por vírgulas. Assim como acontece com os metadados, você também pode escolher qualquer predefinição salva no módulo [etiquetagem] (../shared/tagging.md).</dd>
+</dl>
+<h1 id="diálogo-de-importação"><a href="#di%c3%a1logo-de-importa%c3%a7%c3%a3o">🔗</a>diálogo de importação</h1>
+<p>Cada um dos três botões de importação (adicionar à biblioteca, copiar e importar, copiar e importar da câmera) usa uma caixa de diálogo semelhante para o processo de importação, descrito nesta seção.</p>
+<p>A captura de tela de exemplo a seguir foi tirada do botão &ldquo;adicionar à biblioteca&rdquo;:</p>
+<p>
+
+
+
+
+
+
+
+
+  
+    
+  
+
+  
+
+  
+
+  
+
+<a href="/dtdocs/module-reference/utility-modules/lighttable/import/import-dialog.png"><img src="/dtdocs/module-reference/utility-modules/lighttable/import/import-dialog.png" alt="import-dialog"  class="w100"    /></a>
+
+</p>
+<h2 id="funcionalidades-comuns"><a href="#funcionalidades-comuns">🔗</a>funcionalidades comuns</h2>
+<h3 id="locais-e-pastas"><a href="#locais-e-pastas">🔗</a>locais e pastas</h3>
+<p>A caixa de diálogo de importação tem como objetivo permitir que você configure locais de importação comuns, para tornar as importações subsequentes o mais simples possível. Quando você abre a caixa de diálogo pela primeira vez, o darktable tenta adicionar alguns locais comuns (home, imagens, dispositivos montados) ao painel de locais. Você pode adicionar novos locais à lista clicando no botão + e pode remover lugares da lista clicando com o botão direito sobre eles. Se você deseja restaurar um local padrão que você excluiu, pode fazer isso com o botão reiniciar.</p>
+<p>Quando você escolhe um local, a árvore de pastas é preenchida automaticamente (no painel de pastas) a partir do diretório raiz do local selecionado. Você pode então navegar na árvore de pastas e selecionar uma pasta para importação. O último local/pasta selecionado é recarregado automaticamente na próxima vez que você abrir a caixa de diálogo.</p>
+<p>Na captura de tela do exemplo acima, você pode ver que um &ldquo;local&rdquo; foi criado para a raiz da pasta Imagens e uma subpasta dentro dessa estrutura foi selecionada. Este é o fluxo de trabalho recomendado para o processo de importação &ndash; você não deve ter que criar novos locais com muita frequência.</p>
+<h3 id="arquivos"><a href="#arquivos">🔗</a>arquivos</h3>
+<p>Depois de selecionar uma pasta, o painel de arquivos será preenchido automaticamente com uma lista dos arquivos encontrados nessa pasta. Por padrão, todos os arquivos na pasta escolhida são selecionados.</p>
+<p>Você pode ver miniaturas de qualquer uma das imagens clicando no ícone 
+
+
+
+
+
+
+
+
+  
+    
+  
+
+  
+
+  
+
+  
+
+<a href="/dtdocs/module-reference/utility-modules/lighttable/import/eye-icon.png"><img src="/dtdocs/module-reference/utility-modules/lighttable/import/eye-icon.png" alt="eye icon"  class="icon"    /></a>
+
+. Além disso, os botões estão disponíveis na parte inferior da tela para selecionar &ldquo;todos&rdquo; os arquivos ou &ldquo;nenhum&rdquo;.</p>
+<p>Quando estiver satisfeito com sua seleção, pressione Enter ou clique no botão no canto inferior direito da tela para importar (este botão terá um nome diferente dependendo do tipo de importação que está sendo realizada).</p>
+<p>Tecle Esc ou clique no botão &ldquo;cancelar&rdquo; para sair sem importar imagens.</p>
+<h3 id="opções-comuns"><a href="#op%c3%a7%c3%b5es-comuns">🔗</a>opções comuns</h3>
+<p>As seguintes opções adicionais são comuns a todas as caixas de diálogo de importação:</p>
+<dl>
+<dt>diretório recursivo</dt>
+<dd>Marque esta opção para importar imagens na pasta selecionada <em>e todas as subpastas</em>. É recomendável não usar esta opção para importar um grande número de imagens ao mesmo tempo. O processo de importação faz com que o darktable gere miniaturas para todas as imagens importadas, mas no final só conseguirá manter as mais recentes em seu cache. Portanto, é melhor importar imagens em grupos menores para evitar a penalidade de desempenho que isso impõe.</dd>
+<dt>ignorar imagens JPEG</dt>
+<dd>Marque esta opção se houver imagens <code>JPEG</code> na mesma pasta que você não deseja importar. Esta opção é normalmente usada onde a câmera armazena <code>RAW + JPEG</code> e você deseja trabalhar apenas nos arquivos<code> RAW</code>, deixando as imagens <code>JPEG</code> intactas.</dd>
+</dl>
+<h2 id="adicionar-à-biblioteca"><a href="#adicionar-%c3%a0-biblioteca">🔗</a>adicionar à biblioteca</h2>
+<p>O botão &ldquo;adicionar à biblioteca&rdquo; permite adicionar uma ou mais imagens existentes à biblioteca do darktable a partir do sistema de arquivos local. Este processo não copia ou move imagens, mas apenas adiciona seus detalhes ao banco de dados da biblioteca e cria arquivos auxiliares XMP para eles.</p>
+<dl>
+<dt>selecione apenas novas fotos</dt>
+<dd>Marque esta caixa para restringir a seleção <em>inicial</em> (quando a caixa de diálogo é carregada) apenas para as imagens que ainda não foram carregadas na biblioteca do darktable. Se você tentar recarregar as imagens existentes na biblioteca do darktable, os dados dessas imagens serão recarregados dos arquivos auxiliares XMP. Um botão também está disponível na parte inferior da caixa de diálogo para selecionar apenas &ldquo;novas&rdquo; imagens para a pasta atualmente selecionada.</dd>
+</dl>
+<hr>
+<p>** Nota: ** &ldquo;Adicionar à biblioteca&rdquo; não cria duplicatas de seus arquivos de imagem em uma estrutura de pasta separada, mas os processa in-situ. O processo de &ldquo;adicionar à biblioteca&rdquo; simplesmente adiciona detalhes dessas imagens ao banco de dados da biblioteca do darktable (e cria um arquivo secundário XMP, se aplicável), permitindo que as imagens sejam visualizadas e reveladas.</p>
+<p>Isso significa que se você excluir imagens do disco após adicioná-las, o darktable não poderá mais acessá-las. Além disso, darktable não observa mudanças no sistema de arquivos. Todas as novas imagens não serão mostradas até que sejam importadas explicitamente.</p>
+<hr>
+<h2 id="copiar-e-importar"><a href="#copiar-e-importar">🔗</a>copiar e importar</h2>
+<p>Esta opção copia imagens de outro local em seu sistema de arquivos (incluindo dispositivos de armazenamento montados) e, em seguida, adiciona as imagens copiadas à biblioteca do darktable.</p>
+<p>As seguintes opções adicionais estão disponíveis para controlar a nomenclatura de arquivos e diretórios dos arquivos copiados. Por padrão, apenas a opção &ldquo;importar trabalho&rdquo; é mostrada - clique no rótulo &ldquo;regras de nomenclatura&rdquo; ou no ícone de expansão ao lado dele para mostrar opções adicionais:</p>
+<dl>
+<dt>trabalho de importação</dt>
+<dd>O nome do trabalho de importação (preenchido na variável<code>$(JOBCODE)</code>).</dd>
+<dt>substituir a data de hoje</dt>
+<dd>Preenche uma data/hora válida (no formato <code>YYYY-MM-DD[Thh:mm:ss]</code>) se você deseja substituir a data/hora atual usada ao expandir as variáveis <code>$(YEAR)</code>, <code>$(MONTH)</code>, <code>$(DAY)</code>, <code>$(HOUR)</code>, <code>$(MINUTE)</code> e <code>$(SECONDS)</code>. Caso contrário, deixe o campo vazio.</dd>
+<dt>padrão de nomenclatura do diretório base</dt>
+<dd>A parte do diretório base do padrão de nomenclatura (padrão <code>$(PICTURES_FOLDER)/Darktable</code>).</dd>
+<dt>padrão de nomenclatura de subdiretório</dt>
+<dd>A parte do subdiretório do padrão de nomenclatura (padrão <code>$(YEAR)$(MONTH)$(DAY)_$(JOBCODE)</code>).</dd>
+<dt>manter o nome do arquivo original</dt>
+<dd>Marque esta caixa para manter o nome do arquivo original em vez de usar o padrão observado abaixo ao importar.</dd>
+<dt>padrão de nomenclatura de arquivo</dt>
+<dd>A parte do nome do arquivo no padrão de nomenclatura (padrão <code>$(YEAR)$(MONTH)$(DAY)_$(SEQUENCE).$(FILE_EXTENSION)</code>).</dd>
+<dt>mantenha esta janela aberta</dt>
+<dd>Mantenha a janela aberta após a conclusão da importação, permitindo várias importações, mas com opções de nomenclatura diferentes.</dd>
+</dl>
+<p>A maioria dessas opções também pode ser definida em <a href="../../../../preferences-settings/import.md">preferências &gt; importar</a>. SConsulte esta seção para obter mais informações sobre as variáveis disponíveis.</p>
+<h2 id="copiar-e-importar-a-partir-da-câmera"><a href="#copiar-e-importar-a-partir-da-c%c3%a2mera">🔗</a>copiar e importar a partir da câmera</h2>
+<p>Esta opção copia arquivos de uma câmera conectada para o sistema de arquivos local e, em seguida, adiciona as imagens copiadas à biblioteca do darktable. Ele fornece as mesmas opções de nomenclatura que a caixa de diálogo &ldquo;copiar e importar&rdquo;, mas não permite que locais ou pastas sejam selecionados.</p>
+
+
+    
+    <h3>Translations</h3>
+    <ul>
+        
+        <li><a href="/dtdocs/module-reference/utility-modules/lighttable/import/">
+            English: import
+        </a></li>
+        
+        <li><a href="/dtdocs/de/module-reference/utility-modules/lighttable/import/">
+            German: Import
+        </a></li>
+        
+        <li><a href="/dtdocs/es/module-reference/utility-modules/lighttable/import/">
+            Espanol: importar
+        </a></li>
+        
+        <li><a href="/dtdocs/uk/module-reference/utility-modules/lighttable/import/">
+            Ukrainian: імпорт
+        </a></li>
+        
+    </ul>
+    
+</article>
+
+<div class="prev-next row">
+    <div class="col-6">
+    
+	<a href="/dtdocs/pt-br/special-topics/translating/" class="next">&lt; traduzindo dtdocs</a>
+	
+    </div>
+    <div class="col-6">
+    
+    </div>
+</div>
+
+
+
+      </div>
+	    </div>
+
+            
+
+        </div>
+
+
+    </body>
+</html>
+
+<script>
+(function($) {
+  
+
+  $.fn.scrollToMiddle = function(options) {
+    var settings = $.extend({
+        duration: 0
+    }, options );
+
+    return this.each(function() {
+      var $el = $(this);
+      var elOffset = $el.offset().top;
+      var elHeight = $el.height();
+      var windowHeight = $(window).height();
+      var offset;
+      if (elHeight < windowHeight) {
+        offset = elOffset - ((windowHeight / 2) - (elHeight / 2));
+      }
+      else {
+        offset = elOffset;
+      }
+      $('.navigation').scrollTop(offset);
+    });
+  };
+}(jQuery));
+
+$('.navigation').css('opacity', '0');
+ $(document).ready(function(){
+     $('.parent ul').hide();
+     $('.navigation').css('opacity', 1.0);
+     $('.active').parents('ul').show();
+     $('.active').siblings('ul').show();
+     $('.active').children('i.toggle').removeClass("fa-plus-squre").addClass("fa-minus-square-o");
+     $('.active').parents('li').children('.toggle').removeClass("fa-plus-square").addClass("fa-minus-square-o");
+     $('.active').scrollToMiddle();
+
+     $('.toggle').on('click', function (e) {
+       e.stopPropagation();
+       $(this).siblings('ul').slideToggle();
+
+       if($(this).hasClass("fa-plus-square")) {
+           $(this).addClass("fa-minus-square-o");
+           $(this).removeClass("fa-plus-square");
+       }
+       else {
+           $(this).addClass("fa-plus-square");
+           $(this).removeClass("fa-minus-square-o");
+       }
+     });
+ });
+
+</script>
+

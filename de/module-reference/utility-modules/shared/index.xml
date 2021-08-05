@@ -1,0 +1,118 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Geteilt on darktable 3.6 user manual</title>
+    <link>https://darktable-org.github.io/dtdocs/de/module-reference/utility-modules/shared/</link>
+    <description>Recent content in Geteilt on darktable 3.6 user manual</description>
+    <generator>Hugo -- gohugo.io</generator><atom:link href="https://darktable-org.github.io/dtdocs/de/module-reference/utility-modules/shared/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Bildinformationen</title>
+      <link>https://darktable-org.github.io/dtdocs/de/module-reference/utility-modules/shared/image-information/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      
+      <guid>https://darktable-org.github.io/dtdocs/de/module-reference/utility-modules/shared/image-information/</guid>
+      <description>Zeigt Informationen an, die in den Exifdaten des Bildes eingebettet sind plus zusätzlich einige zusätzliche Datenfelder von darktable vorgesehen.
+Wenn mit der Maus über die Miniaturbilder gefahren wird, werden die gezeigten Informationen des eben überfahrenen Bildes automatisch aufdatiert.
+Wenn mehrere Bilder angewählt sind und der Fokus nicht auf einem einzelnen Bild ist, zeigt das Modul nur jene Informationen, die für alle Bilder gleich ist. Falls irgendwelche Felder zwischen den angewählten Bildern differieren, wird stattdessen der Text &amp;ldquo;&amp;lt;verschiedene Werte&amp;gt;&amp;rdquo; eingeblendet.</description>
+    </item>
+    
+    <item>
+      <title>Exportieren</title>
+      <link>https://darktable-org.github.io/dtdocs/de/module-reference/utility-modules/shared/export/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      
+      <guid>https://darktable-org.github.io/dtdocs/de/module-reference/utility-modules/shared/export/</guid>
+      <description>Ausgewählte Bilder exportieren.
+Wenn das in der Ansicht Dunkelkammer angewendet wird, dann wird das gegenwärtig bearbeitete Bild exportiert, falls kein anderes Bild im Filmstreifen angewählt ist.
+Dateien können exportiert werden in ein Verzeichnis, E-Mail, unterschiedliche Online-Plattformen, in ein Webalbum, oder Fotobuch-Vorlage.
+🔗Moduleinstellungen 🔗Speicherziel Optionen  Speicherziel der Typ des Ortes, wo die gewählten Bilder gespeichert werden sollen. Eine Reihe unterschiedlicher Speicherorte sind vorgesehen, wie Verzeichnis auf Speicherplatten, LaTeX Fotobuch-Vorlage und verschiedene Webseitengalerien.</description>
+    </item>
+    
+    <item>
+      <title>Filmstreifen</title>
+      <link>https://darktable-org.github.io/dtdocs/de/module-reference/utility-modules/shared/filmstrip/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      
+      <guid>https://darktable-org.github.io/dtdocs/de/module-reference/utility-modules/shared/filmstrip/</guid>
+      <description>Im Filmstreifen kann man in allen Ansichten schnell zwischen Bildern wechseln. Die gezeigten Bilder sind die gleichen, wie jene, die im Leuchttisch angezeigt werden aus der gerade angewählten Sammlung.
+  Der Filmstreifen kann mit Ctrl+F ein- oder ausgeschaltet werden. Die Höhe des Filmstreifens kann verändert werden mit Anklicken und ziehen an seinem oberen Ende.
+Mit der Scroll-Funktion der Maus kann man durch den Filmstreifen navigieren. In der Dunkelkammer kann man ein anderes Bild anwählen durch Anklicken eines anderen Bildes im Filmstreifen.</description>
+    </item>
+    
+    <item>
+      <title>Fokus-Peaking</title>
+      <link>https://darktable-org.github.io/dtdocs/de/module-reference/utility-modules/shared/focus-peaking/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      
+      <guid>https://darktable-org.github.io/dtdocs/de/module-reference/utility-modules/shared/focus-peaking/</guid>
+      <description>Identifiziere, welche teile des Bildes enthalten scharfe Kanten, was normalerweise aussagt, dass diese Teile im Fokus sind.
+Aktiviere das Modul durch Klicken auf die Schaltfläche  . Die scharfen Stellen des Bildes werden mit einer gelben, grünen und blauen Überlagerung hervorgehoben.
+Fokus-Peaking arbeitet durch Ausfiltern des Bildrauschens, misst den Verlauf der Intensität im Bild und berechnet mittlere Statistiken der Standardabweichung. Wenn der Verlauf an einer Kante sich wesentlich vom Durchschnitt unterscheidet, werden die zugehörigen Pixel mit einer &amp;ldquo;heat map&amp;rdquo; markiert um anzuzeigen wie scharf die Kante ist.</description>
+    </item>
+    
+    <item>
+      <title>Geotagging</title>
+      <link>https://darktable-org.github.io/dtdocs/de/module-reference/utility-modules/shared/geotagging/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      
+      <guid>https://darktable-org.github.io/dtdocs/de/module-reference/utility-modules/shared/geotagging/</guid>
+      <description>Importieren und eintragen der GPX Track Daten von Bildern.
+Dieses Modul ist gemeinsam für die Ansichten Leuchttisch und Karte. Die Ansicht Karte gibt einen genaueren Modus vor, um die Orte der Aufnahme der Bilder entlang des GPX Tracks anzuzeigen und den Offset von Datum und Ortszeit des Bildes anzupassen.
+🔗Arbeitsablauf Übersicht Ein GPS Gerät berechnet die jeweilige Position anhand von Informationen, die es von Satelliten empfängt und zeichnet diese in eine GPX Track Datei zusammen mit Datum und Zeit.</description>
+    </item>
+    
+    <item>
+      <title>Histogramm</title>
+      <link>https://darktable-org.github.io/dtdocs/de/module-reference/utility-modules/shared/histogram/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      
+      <guid>https://darktable-org.github.io/dtdocs/de/module-reference/utility-modules/shared/histogram/</guid>
+      <description>Eine grafische Abbildung der Lichtwerte des entwickelten Bildes.
+  Bewege die Maus über das Fenster, um so Schaltflächen anzuzeigen, die es erlauben die Anzeige einzustellen. Der Schaltknopf am meisten links schaltet um zwischen einem &amp;ldquo;regulären&amp;rdquo; Histogramm, einem Wellenform-Histogramm und einem Vektorscope. Der nächste Schaltknopf kontrolliert, wie die Daten für den gegenwärtigen Modus dargestellt werden. Im Falle von regulärem und Wellenform-Histogramm sind die am meisten rechts stehenden farbigen Rechtecke Umschalter, die es erlauben die Rot-, Grün- und Blau-Kanäle darzustellen.</description>
+    </item>
+    
+    <item>
+      <title>Kürzlich benutzte Sammlungen</title>
+      <link>https://darktable-org.github.io/dtdocs/de/module-reference/utility-modules/shared/recent-collections/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      
+      <guid>https://darktable-org.github.io/dtdocs/de/module-reference/utility-modules/shared/recent-collections/</guid>
+      <description>Zeige eine Liste mit den kürzlich benutzten Sammlungen generiert mit dem Modul Sammlungen.
+Klicke auf einen Eintrag, um die Sammlung wieder zu öffnen. Damit wird das Modul Sammlungen mit den entsprechenden Suchkriterien und Regeln aktualisiert.</description>
+    </item>
+    
+    <item>
+      <title>Metadaten-Editor</title>
+      <link>https://darktable-org.github.io/dtdocs/de/module-reference/utility-modules/shared/metadata-editor/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      
+      <guid>https://darktable-org.github.io/dtdocs/de/module-reference/utility-modules/shared/metadata-editor/</guid>
+      <description>Bearbeite Metadaten von ausgewählten Bildern.
+Metadaten sind Freiform-Text (Titel, Beschreibung, Urheber, Herausgeber, Rechte usw.), die deine Bilder beschreiben.
+🔗Moduleinstellungen  Eingabefelder Metadaten Für jede Metadaten Eintragung gibt es ein separates Eingabefeld. Halte Ctrl gedrückt und scrolle mit dem Mausrad, um die Höhe der Felder zu vergrößern. Drücke Ctrl+Enter um eine neue Linie einzufügen. Drücke Enter, um in das Feld eingegebenen Text in die Metadaten zu schreiben. Mit Doppelklick auf ein Feld kann dessen Inhalt gelöscht werden.</description>
+    </item>
+    
+    <item>
+      <title>Sammlungen</title>
+      <link>https://darktable-org.github.io/dtdocs/de/module-reference/utility-modules/shared/collections/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      
+      <guid>https://darktable-org.github.io/dtdocs/de/module-reference/utility-modules/shared/collections/</guid>
+      <description>Wähle die Bilder in der Ansicht Leuchttisch und im Filmstreifen aus, mit Verwenden von Bilder-Merkmalen. So ausgewählte Bilder werden als eine Sammlung bezeichnet.
+Importing images into darktable stores information about them (filename, path, Exif data, data from XMP sidecar files etc.) in darktable&amp;rsquo;s library database. A collection may be defined by applying filtering rules to these attributes, thus creating a subset of images to display in the lighttable view and the filmstrip module.</description>
+    </item>
+    
+    <item>
+      <title>Verschlagwortung</title>
+      <link>https://darktable-org.github.io/dtdocs/de/module-reference/utility-modules/shared/tagging/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      
+      <guid>https://darktable-org.github.io/dtdocs/de/module-reference/utility-modules/shared/tagging/</guid>
+      <description>Verwalte Schlagworte (Tags) zu Bildern.
+Tags sind eine Art, einem Bild Informationen hinzuzufügen mittels eines Schlagwortverzeichnisses. Du kannst Tags als hierarchischen Baum organisieren, was sich als vorteilhaft erweist, wenn die Anzahl groß wird.
+Tags werden physisch gespeichert in den XMP-Dateien, sowie in der Datenbank Library von darktable und können zugefügt werden in exportierten Bildern.
+🔗Definitionen Die folgenden Definitionen setzen voraus, dass du einen einzelnen Tag mit Namen &amp;ldquo;places|France|Nord|Lille&amp;rdquo; aufgesetzt hast.</description>
+    </item>
+    
+  </channel>
+</rss>

@@ -1,0 +1,1052 @@
+<!doctype html>
+<html lang="fr-fr">
+    <head>
+      <meta charset="utf-8">
+<meta http-equiv="x-ua-compatible" content="ie=edge">
+<title>darktable 3.6 user manual - géolocalisation</title>
+<meta name="description" content="">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+
+
+
+
+
+
+
+      <link rel="stylesheet" href="/dtdocs/css/style.min.0b9ee61b5ab5faa3c51fd0bbc0aea89a51f75f4945f6e6be8bea2f0095b74633.css">
+      
+
+<script src="/dtdocs/js/jquery.js"></script>
+<script src="/dtdocs/js/popper.js" type="module"></script>
+<script src="/dtdocs/js/bootstrap.js"></script>
+<script src="/dtdocs/js/lunr.js"></script>
+<script src="/dtdocs/js/app.js"></script>
+
+
+    </head>
+    <body>
+        
+
+        <header class="navbar navbar-expand-lg sticky-top  navbar-dark bg-dark">
+   <a class="navbar-brand" href="/dtdocs" rel="home" title="darktable 3.6 user manual">
+	darktable 3.6 user manual
+    </a>
+    <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <div class="collapse navbar-collapse" id="navbarSupportedContent">
+        <ul class="navbar-nav ml-auto">
+	    
+	      <li class="nav-item dropdown" aria-describedby="language-picker-description">
+		   <p class="sr-only" id="language-picker-description"></p>
+		   <a class="nav-link dropdown-toggle" href="#" data-toggle="dropdown" role="button" aria-haspopup="true" aria-expanded="false">
+             <img src="https://darktable-org.github.io/dtdocs//language-icons/icon20x24px-exported-transparent.png" alt="Language Icon" height="20" class="translation-icon"/>
+		     <span>Translations</span>
+		   </a>
+		   <div class="dropdown-menu dropdonw-trans" role="listbox">
+		      <a class="dropdown-item" aria-selected="true" hreflang="fr-fr" role="option" lang="fr-fr" href="https://darktable-org.github.io/dtdocs/fr-fr/module-reference/utility-modules/shared/geotagging/">Français</a>
+		        
+		      <a class="dropdown-item" hreflang="en-us" role="option" lang="en-us" href="https://darktable-org.github.io/dtdocs/module-reference/utility-modules/shared/geotagging/">English</a>
+		    
+		      <a class="dropdown-item" hreflang="de" role="option" lang="de" href="https://darktable-org.github.io/dtdocs/de/module-reference/utility-modules/shared/geotagging/">German</a>
+		    
+		      <a class="dropdown-item" hreflang="es" role="option" lang="es" href="https://darktable-org.github.io/dtdocs/es/module-reference/utility-modules/shared/geotagging/">Espanol</a>
+		    
+		      <a class="dropdown-item" hreflang="it" role="option" lang="it" href="https://darktable-org.github.io/dtdocs/it/module-reference/utility-modules/shared/geotagging/">Italian</a>
+		    
+		      <a class="dropdown-item" hreflang="pt-br" role="option" lang="pt-br" href="https://darktable-org.github.io/dtdocs/pt-br/module-reference/utility-modules/shared/geotagging/">Portuguese</a>
+		    
+		      <a class="dropdown-item" hreflang="uk" role="option" lang="uk" href="https://darktable-org.github.io/dtdocs/uk/module-reference/utility-modules/shared/geotagging/">Ukrainian</a>
+		    
+		   </div>
+	       </li>
+	    
+	</ul>
+        <ul>
+           <form class="form-inline my-2 my-lg-0">
+                <input id="search-input" class="form-control mr-sm-2" type="search" placeholder="Search" autocomplete="off" aria-label="Search">
+           </form>
+        </ul>
+
+
+    </div>
+</header>
+
+<div id="search-results" class="search-results">
+</div>
+
+
+        <div class="container-fluid">
+	    <div class="row">
+		<nav class="navigation col-sm-12 order-sm-12 col-md-3 order-md-1">
+		    <ul>
+   <li class="parent">
+      <i class="fa fa-plus-square toggle"></i>
+   
+
+      <a href="/dtdocs/fr-fr/overview/" class="">
+          Présentation
+      </a>
+
+   <ul>
+   <li class="parent">
+      <i class="fa fa-plus-square toggle"></i>
+   
+
+      <a href="/dtdocs/fr-fr/overview/user-interface/" class="">
+          interface utilisateur
+      </a>
+
+   <ul></ul>
+   </li>
+   
+   <li class="parent">
+      <i class="fa fa-plus-square toggle"></i>
+   
+
+      <a href="/dtdocs/fr-fr/overview/sidecar-files/" class="">
+          fichiers liés et édition non destructive
+      </a>
+
+   <ul>
+   <li>
+      <i class="no-toggle"></i>
+   
+
+      <a href="/dtdocs/fr-fr/overview/sidecar-files/sidecar-import/" class="">
+          importer des fichiers liés générés par d&#39;autres applications
+      </a>
+
+   </li>
+   </ul>
+   </li>
+   
+   <li class="parent">
+      <i class="fa fa-plus-square toggle"></i>
+   
+
+      <a href="/dtdocs/fr-fr/overview/workflow/" class="">
+          flux de travail de base
+      </a>
+
+   <ul></ul>
+   </li>
+   </ul>
+   </li>
+   
+   <li class="parent">
+      <i class="fa fa-plus-square toggle"></i>
+   
+
+      <a href="/dtdocs/fr-fr/lighttable/" class="">
+          Table lumineuse
+      </a>
+
+   <ul>
+   <li class="parent">
+      <i class="fa fa-plus-square toggle"></i>
+   
+
+      <a href="/dtdocs/fr-fr/lighttable/lighttable-modes/" class="">
+          modes de la table lumineuse
+      </a>
+
+   <ul>
+   <li>
+      <i class="no-toggle"></i>
+   
+
+      <a href="/dtdocs/fr-fr/lighttable/lighttable-modes/filemanager/" class="">
+          navigateur de fichiers
+      </a>
+
+   </li>
+   </ul>
+   </li>
+   
+   <li class="parent">
+      <i class="fa fa-plus-square toggle"></i>
+   
+
+      <a href="/dtdocs/fr-fr/lighttable/digital-asset-management/" class="">
+          gestion des actifs numériques
+      </a>
+
+   <ul></ul>
+   </li>
+   </ul>
+   </li>
+   
+   <li class="parent">
+      <i class="fa fa-plus-square toggle"></i>
+   
+
+      <a href="/dtdocs/fr-fr/darkroom/" class="">
+          Chambre noire
+      </a>
+
+   <ul>
+   <li class="parent">
+      <i class="fa fa-plus-square toggle"></i>
+   
+
+      <a href="/dtdocs/fr-fr/darkroom/pixelpipe/" class="">
+          le pipeline graphique
+      </a>
+
+   <ul>
+   <li>
+      <i class="no-toggle"></i>
+   
+
+      <a href="/dtdocs/fr-fr/darkroom/pixelpipe/the-anatomy-of-a-module/" class="">
+          l&#39;anatomie d&#39;un module de traitement
+      </a>
+
+   </li>
+   
+   <li>
+      <i class="no-toggle"></i>
+   
+
+      <a href="/dtdocs/fr-fr/darkroom/pixelpipe/history-stack/" class="">
+          l&#39;historique
+      </a>
+
+   </li>
+   </ul>
+   </li>
+   
+   <li class="parent">
+      <i class="fa fa-plus-square toggle"></i>
+   
+
+      <a href="/dtdocs/fr-fr/darkroom/processing-modules/" class="">
+          modules de traitement
+      </a>
+
+   <ul></ul>
+   </li>
+   
+   <li class="parent">
+      <i class="fa fa-plus-square toggle"></i>
+   
+
+      <a href="/dtdocs/fr-fr/darkroom/masking-and-blending/" class="">
+          masquage et fusion
+      </a>
+
+   <ul>
+   <li class="parent">
+      <i class="fa fa-plus-square toggle"></i>
+   
+
+      <a href="/dtdocs/fr-fr/darkroom/masking-and-blending/masks/" class="">
+          masques
+      </a>
+
+   <ul></ul>
+   </li>
+   </ul>
+   </li>
+   
+   <li class="parent">
+      <i class="fa fa-plus-square toggle"></i>
+   
+
+      <a href="/dtdocs/fr-fr/darkroom/organization/" class="">
+          organisation
+      </a>
+
+   <ul></ul>
+   </li>
+   </ul>
+   </li>
+   
+   <li class="parent">
+      <i class="fa fa-plus-square toggle"></i>
+   
+
+      <a href="/dtdocs/fr-fr/tethering/" class="">
+          Capture
+      </a>
+
+   <ul>
+   <li>
+      <i class="no-toggle"></i>
+   
+
+      <a href="/dtdocs/fr-fr/tethering/tethering-view-layout/" class="">
+          disposition de la vue capture
+      </a>
+
+   </li>
+   </ul>
+   </li>
+   
+   <li class="parent">
+      <i class="fa fa-plus-square toggle"></i>
+   
+
+      <a href="/dtdocs/fr-fr/map/" class="">
+          Carte
+      </a>
+
+   <ul></ul>
+   </li>
+   
+   <li class="parent">
+      <i class="fa fa-plus-square toggle"></i>
+   
+
+      <a href="/dtdocs/fr-fr/slideshow/" class="">
+          Diaporama
+      </a>
+
+   <ul></ul>
+   </li>
+   
+   <li class="parent">
+      <i class="fa fa-plus-square toggle"></i>
+   
+
+      <a href="/dtdocs/fr-fr/print/" class="">
+          Impression
+      </a>
+
+   <ul>
+   <li>
+      <i class="no-toggle"></i>
+   
+
+      <a href="/dtdocs/fr-fr/print/overview/" class="">
+          présentation
+      </a>
+
+   </li>
+   
+   <li>
+      <i class="no-toggle"></i>
+   
+
+      <a href="/dtdocs/fr-fr/print/print-view-layout/" class="">
+          disposition de la vue impression
+      </a>
+
+   </li>
+   </ul>
+   </li>
+   
+   <li class="parent">
+      <i class="fa fa-plus-square toggle"></i>
+   
+
+      <a href="/dtdocs/fr-fr/module-reference/" class="">
+          Références des Modules
+      </a>
+
+   <ul>
+   <li>
+      <i class="no-toggle"></i>
+   
+
+      <a href="/dtdocs/fr-fr/module-reference/overview/" class="">
+          présentation
+      </a>
+
+   </li>
+   
+   <li class="parent">
+      <i class="fa fa-plus-square toggle"></i>
+   
+
+      <a href="/dtdocs/fr-fr/module-reference/processing-modules/" class="">
+          modules de traitement
+      </a>
+
+   <ul>
+   <li>
+      <i class="no-toggle"></i>
+   
+
+      <a href="/dtdocs/fr-fr/module-reference/processing-modules/soften/" class="">
+          adoucir (effet Orton)
+      </a>
+
+   </li>
+   
+   <li>
+      <i class="no-toggle"></i>
+   
+
+      <a href="/dtdocs/fr-fr/module-reference/processing-modules/basic-adjustments/" class="">
+          ajustements de base (déprécié)
+      </a>
+
+   </li>
+   
+   <li>
+      <i class="no-toggle"></i>
+   
+
+      <a href="/dtdocs/fr-fr/module-reference/processing-modules/framing/" class="">
+          cadre décoratif
+      </a>
+
+   </li>
+   </ul>
+   </li>
+   
+   <li class="parent">
+      <i class="fa fa-plus-square toggle"></i>
+   
+
+      <a href="/dtdocs/fr-fr/module-reference/utility-modules/" class="">
+          modules techniques
+      </a>
+
+   <ul>
+   <li class="parent">
+      <i class="fa fa-plus-square toggle"></i>
+   
+
+      <a href="/dtdocs/fr-fr/module-reference/utility-modules/tethering/" class="">
+          capture
+      </a>
+
+   <ul>
+   <li>
+      <i class="no-toggle"></i>
+   
+
+      <a href="/dtdocs/fr-fr/module-reference/utility-modules/tethering/camera-settings/" class="">
+          paramètres de la capture
+      </a>
+
+   </li>
+   
+   <li>
+      <i class="no-toggle"></i>
+   
+
+      <a href="/dtdocs/fr-fr/module-reference/utility-modules/tethering/session/" class="">
+          session
+      </a>
+
+   </li>
+   
+   <li>
+      <i class="no-toggle"></i>
+   
+
+      <a href="/dtdocs/fr-fr/module-reference/utility-modules/tethering/live-view/" class="">
+          visée directe
+      </a>
+
+   </li>
+   </ul>
+   </li>
+   
+   <li class="parent">
+      <i class="fa fa-plus-square toggle"></i>
+   
+
+      <a href="/dtdocs/fr-fr/module-reference/utility-modules/map/" class="">
+          carte
+      </a>
+
+   <ul></ul>
+   </li>
+   
+   <li class="parent">
+      <i class="fa fa-plus-square toggle"></i>
+   
+
+      <a href="/dtdocs/fr-fr/module-reference/utility-modules/darkroom/" class="">
+          chambre noire
+      </a>
+
+   <ul></ul>
+   </li>
+   
+   <li class="parent">
+      <i class="fa fa-plus-square toggle"></i>
+   
+
+      <a href="/dtdocs/fr-fr/module-reference/utility-modules/print/" class="">
+          impression
+      </a>
+
+   <ul>
+   <li>
+      <i class="no-toggle"></i>
+   
+
+      <a href="/dtdocs/fr-fr/module-reference/utility-modules/print/print-settings/" class="">
+          paramètres d&#39;impression
+      </a>
+
+   </li>
+   </ul>
+   </li>
+   
+   <li class="parent">
+      <i class="fa fa-plus-square toggle"></i>
+   
+
+      <a href="/dtdocs/fr-fr/module-reference/utility-modules/shared/" class="">
+          partagé
+      </a>
+
+   <ul>
+   <li>
+      <i class="no-toggle"></i>
+   
+
+      <a href="/dtdocs/fr-fr/module-reference/utility-modules/shared/collections/" class="">
+          collections
+      </a>
+
+   </li>
+   
+   <li>
+      <i class="no-toggle"></i>
+   
+
+      <a href="/dtdocs/fr-fr/module-reference/utility-modules/shared/recent-collections/" class="">
+          collections récentes
+      </a>
+
+   </li>
+   
+   <li>
+      <i class="no-toggle"></i>
+   
+
+      <a href="/dtdocs/fr-fr/module-reference/utility-modules/shared/focus-peaking/" class="">
+          détection de focus
+      </a>
+
+   </li>
+   
+   <li>
+      <i class="no-toggle"></i>
+   
+
+      <a href="/dtdocs/fr-fr/module-reference/utility-modules/shared/geotagging/" class=" active">
+          géolocalisation
+      </a>
+
+   </li>
+   
+   <li>
+      <i class="no-toggle"></i>
+   
+
+      <a href="/dtdocs/fr-fr/module-reference/utility-modules/shared/histogram/" class="">
+          histogramme
+      </a>
+
+   </li>
+   
+   <li>
+      <i class="no-toggle"></i>
+   
+
+      <a href="/dtdocs/fr-fr/module-reference/utility-modules/shared/image-information/" class="">
+          informations de l&#39;image
+      </a>
+
+   </li>
+   
+   <li>
+      <i class="no-toggle"></i>
+   
+
+      <a href="/dtdocs/fr-fr/module-reference/utility-modules/shared/filmstrip/" class="">
+          pellicule
+      </a>
+
+   </li>
+   
+   <li>
+      <i class="no-toggle"></i>
+   
+
+      <a href="/dtdocs/fr-fr/module-reference/utility-modules/shared/metadata-editor/" class="">
+          éditeur de métadonnées
+      </a>
+
+   </li>
+   </ul>
+   </li>
+   
+   <li class="parent">
+      <i class="fa fa-plus-square toggle"></i>
+   
+
+      <a href="/dtdocs/fr-fr/module-reference/utility-modules/lighttable/" class="">
+          table lumineuse
+      </a>
+
+   <ul></ul>
+   </li>
+   </ul>
+   </li>
+   </ul>
+   </li>
+   
+   <li class="parent">
+      <i class="fa fa-plus-square toggle"></i>
+   
+
+      <a href="/dtdocs/fr-fr/preferences-settings/" class="">
+          Préférences et réglages
+      </a>
+
+   <ul>
+   <li>
+      <i class="no-toggle"></i>
+   
+
+      <a href="/dtdocs/fr-fr/preferences-settings/overview/" class="">
+          présentation
+      </a>
+
+   </li>
+   
+   <li>
+      <i class="no-toggle"></i>
+   
+
+      <a href="/dtdocs/fr-fr/preferences-settings/lighttable/" class="">
+          table lumineuse
+      </a>
+
+   </li>
+   
+   <li>
+      <i class="no-toggle"></i>
+   
+
+      <a href="/dtdocs/fr-fr/preferences-settings/other-views/" class="">
+          autres vues
+      </a>
+
+   </li>
+   
+   <li>
+      <i class="no-toggle"></i>
+   
+
+      <a href="/dtdocs/fr-fr/preferences-settings/storage/" class="">
+          stockage
+      </a>
+
+   </li>
+   
+   <li>
+      <i class="no-toggle"></i>
+   
+
+      <a href="/dtdocs/fr-fr/preferences-settings/miscellaneous/" class="">
+          divers
+      </a>
+
+   </li>
+   
+   <li>
+      <i class="no-toggle"></i>
+   
+
+      <a href="/dtdocs/fr-fr/preferences-settings/lua-options/" class="">
+          options lua
+      </a>
+
+   </li>
+   </ul>
+   </li>
+   
+   <li class="parent">
+      <i class="fa fa-plus-square toggle"></i>
+   
+
+      <a href="/dtdocs/fr-fr/guides-tutorials/" class="">
+          Guides &amp; Tutoriaux
+      </a>
+
+   <ul>
+   <li>
+      <i class="no-toggle"></i>
+   
+
+      <a href="/dtdocs/fr-fr/guides-tutorials/other-resources/" class="">
+          autres ressources
+      </a>
+
+   </li>
+   </ul>
+   </li>
+   
+   <li class="parent">
+      <i class="fa fa-plus-square toggle"></i>
+   
+
+      <a href="/dtdocs/fr-fr/special-topics/" class="">
+          Sujets spéciaux
+      </a>
+
+   <ul>
+   <li class="parent">
+      <i class="fa fa-plus-square toggle"></i>
+   
+
+      <a href="/dtdocs/fr-fr/special-topics/color-management/" class="">
+          gestion de la couleur
+      </a>
+
+   <ul></ul>
+   </li>
+   
+   <li class="parent">
+      <i class="fa fa-plus-square toggle"></i>
+   
+
+      <a href="/dtdocs/fr-fr/special-topics/opencl/" class="">
+          opencl
+      </a>
+
+   <ul>
+   <li>
+      <i class="no-toggle"></i>
+   
+
+      <a href="/dtdocs/fr-fr/special-topics/opencl/still-doesnt-work/" class="">
+          opencl ne fonctionne toujours pas pour moi
+      </a>
+
+   </li>
+   </ul>
+   </li>
+   
+   <li class="parent">
+      <i class="fa fa-plus-square toggle"></i>
+   
+
+      <a href="/dtdocs/fr-fr/special-topics/darktable-chart/" class="">
+          utilisation de darktable-chart
+      </a>
+
+   <ul>
+   <li>
+      <i class="no-toggle"></i>
+   
+
+      <a href="/dtdocs/fr-fr/special-topics/darktable-chart/usage/" class="">
+          usage
+      </a>
+
+   </li>
+   </ul>
+   </li>
+   
+   <li class="parent">
+      <i class="fa fa-plus-square toggle"></i>
+   
+
+      <a href="/dtdocs/fr-fr/special-topics/program-invocation/" class="">
+          appel du programme
+      </a>
+
+   <ul>
+   <li>
+      <i class="no-toggle"></i>
+   
+
+      <a href="/dtdocs/fr-fr/special-topics/program-invocation/darktable-generate-cache/" class="">
+          darktable-generate-cache
+      </a>
+
+   </li>
+   
+   <li>
+      <i class="no-toggle"></i>
+   
+
+      <a href="/dtdocs/fr-fr/special-topics/program-invocation/darktable-cltest/" class="">
+          darktable-cltest
+      </a>
+
+   </li>
+   
+   <li>
+      <i class="no-toggle"></i>
+   
+
+      <a href="/dtdocs/fr-fr/special-topics/program-invocation/darktable-cmstest/" class="">
+          darktable-cmstest
+      </a>
+
+   </li>
+   </ul>
+   </li>
+   
+   <li>
+      <i class="no-toggle"></i>
+   
+
+      <a href="/dtdocs/fr-fr/special-topics/variables/" class="">
+          variables
+      </a>
+
+   </li>
+   
+   <li>
+      <i class="no-toggle"></i>
+   
+
+      <a href="/dtdocs/fr-fr/special-topics/module-order/" class="">
+          ordre des modules par défaut
+      </a>
+
+   </li>
+   
+   <li>
+      <i class="no-toggle"></i>
+   
+
+      <a href="/dtdocs/fr-fr/special-topics/contributing/" class="">
+          contribuer à dtdocs
+      </a>
+
+   </li>
+   
+   <li>
+      <i class="no-toggle"></i>
+   
+
+      <a href="/dtdocs/fr-fr/special-topics/translating/" class="">
+          traduire dtdocs
+      </a>
+
+   </li>
+   </ul>
+   </li>
+   </ul>
+
+		</nav>
+		<div class="content col-sm-12 order-sm-1 col-md-9 mx-md-auto order-md-12">
+		    
+
+
+
+<div class="crumbs">
+    <span class="crumb">
+	
+
+
+
+<a href='/dtdocs/fr-fr/'>darktable 3.6 user manual</a> / <a href='/dtdocs/fr-fr/module-reference/'>Références des Modules</a> / <a href='/dtdocs/fr-fr/module-reference/utility-modules/'>modules techniques</a> / <a href='/dtdocs/fr-fr/module-reference/utility-modules/shared/'>partagé</a> / géolocalisation
+    </span>
+</div>
+
+<div class="prev-next row">
+    <div class="col-6">
+    
+	<a href="/dtdocs/fr-fr/module-reference/utility-modules/shared/focus-peaking/" class="next">&lt; détection de focus</a>
+	
+    </div>
+    <div class="col-6">
+    
+	<a href="/dtdocs/fr-fr/module-reference/utility-modules/shared/histogram/" class="prev">histogramme &gt;</a>
+	
+    </div>
+</div>
+
+
+<article role="main">
+
+    <h1 class="title">
+        géolocalisation
+    </h1>
+
+    
+
+    <p>Importe et applique les données de traces GPX à une sélection d&rsquo;images.</p>
+<p>Ce module est commun aux vues <a href="../../../lighttable/_index.md">table lumineuse</a> et <a href="../../../map/_index.md">carte</a>. La vue carte fournit un mode avancé qui vous permet de prévisualiser la position des images le long des traces GPS tout en ajustant la date/heure (décalage) et le fuseau horaire des images.</p>
+<h1 id="présentation-des-flux-de-travail"><a href="#pr%c3%a9sentation-des-flux-de-travail">🔗</a>présentation des flux de travail</h1>
+<p>Un récepteur GPS calcule sa position courante à partir des informations qu&rsquo;il reçoit des satellites et les enregistre – avec la date et l&rsquo;heure courante – dans un fichier GPX. Les données EXIF des images contiennent aussi une estampille temporelle définie par les paramètres de l&rsquo;appareil photo. darktable prend l&rsquo;estampille temporelle de l&rsquo;image, cherche la position dans le fichier GPX correspondant à cette heure, et stocke les coordonnées (latitude/longitude/altitude) dans sa base de données et dans le fichier XMP associé à l&rsquo;image.</p>
+<p>Deux problèmes peuvent survenir :</p>
+<ul>
+<li>Contrairement aux appareils GPS, la plupart des appareils photo n&rsquo;enregistrent pas l&rsquo;heure précise.</li>
+<li>L&rsquo;heure enregistrée dans les données EXIF ne contient pas de fuseau horaire. La plupart des gens règlent leur appareil photo en heure locale, alors que les appareils GPS stockent l&rsquo;heure en UTC (temps universel coordonné), c&rsquo;est-à-dire par rapport au fuseau horaire de Greenwich (Londres). Si les fuseaux horaires de l&rsquo;appareil photo et du fichier GPX diffèrent la position associée sera mauvaise.</li>
+</ul>
+<p>Si votre image comporte déjà une estampille temporelle UTC vous pouvez appliquer directement la trace GPX sans autres ajustements.</p>
+<p>Sinon, suivez la procédure ci-dessous pour corréler l&rsquo;heure des images et des fichiers de trace GPS :</p>
+<ol>
+<li>
+<p>Fix the camera time setting for a single image by manually entering the correct date/time for that image into the <em>date/time</em> field. A good way to do this accurately is to take a photograph of a reliable time source. This can be any precise clock or, even better, the time displayed on your GPS device (bearing in mind that GPS devices normally <em>show</em> the local time, even though they <em>store</em> universal time). The difference (offset) between the time entered and the time stored in the image&rsquo;s Exif data will be shown in the <em>date/time offset</em> field.</p>
+</li>
+<li>
+<p>Presser le bouton <em>cadenas</em> pour mémoriser le décalage calculé dans le module.</p>
+</li>
+<li>
+<p>Sélectionner les images que vous voulez ajuster et cliquer sur <em>appliquer décalage</em> pour appliquer celui-ci aux images.</p>
+</li>
+<li>
+<p>Si votre appareil photo ne gère pas l&rsquo;UTC, indiquer le fuseau horaire dans le champ <em>fuseau horaire</em>.</p>
+</li>
+</ol>
+<p>Une fois le réglage horaire corrigé, vous pouvez appliquer les données traces GPX en utilisant le bouton <em>appliquer un fichier GPX</em></p>
+<h1 id="les-contrôles-du-module-communs"><a href="#les-contr%c3%b4les-du-module-communs">🔗</a>les contrôles du module (communs)</h1>
+<dl>
+<dt>date/heure</dt>
+<dd>Ce champ est initialisé avec la date et l&rsquo;heure de la première image sélectionnée (format <code>aaaa:mm:jj hh:mm:ss</code>) et peut être modifié pour corriger la date et l&rsquo;heure de cette image. Chaque champ peut être modifié avec la roulette de votre souris. Si un champ atteint sa limite, les champs voisins sont automatiquement mis à jour. Par exemple, si vous dépassez 60 pour le champ des minutes, le champ heure est automatiquement incrémenté.</dd>
+<dt>data/heure originale</dt>
+<dd>La date et l&rsquo;heure originales de l&rsquo;image sont montrées pour référence.</dd>
+<dt>décalage date/heure</dt>
+<dd>La différence calculée entre la date/heure originale et celle saisie dans le champ <em>date/heure</em>. Si la différence calculée est plus grande que 99 jours 23 heures 59 minutes et 59 secondes, le décalage est invalidé.</dd>
+<dt>bouton cadenas</dt>
+<dd>Si le bouton cadenas est actif, la valeur du décalage est mémorisée. Si vous sélectez une(des) autre(s) image(s), la valeur de <em>date/heure</em> de la nouvelle image est mise à jour en appliquant le décalage mémorisé. Cela permet d&rsquo;appliquer le même décalage à un groupe d&rsquo;images sélectionné.</dd>
+<dt>appliquer décalage</dt>
+<dd>Applique le décalage aux images sélectionnées.</dd>
+<dt>appliquer date/heure</dt>
+<dd>Il est parfois utile de pouvoir affecter une valeur de date/heure absolue à une image, par exemple quand cette information est manquante. Ce bouton vous permet d&rsquo;appliquer la date et l&rsquo;heure saisies dans le champ <em>date/heure</em> aux images sélectionnées, sans tenir compte de la valeur précédente. Vous pouvez utiliser Ctrl+Z pour défaire toute modification non désirée.</dd>
+<dt>fuseau horaire du boîtier</dt>
+<dd>Sélectionne le fuseau horaire de l&rsquo;appareil photo. Commencez la saisie pour faire apparaître les valeurs autorisées.</dd>
+<dt>appliquer un fichier GPX&hellip; (seulement en table lumineuse)</dt>
+<dd>Applique un fichier de traces GPX. Cliquez sur le boutons et sélectionnez le fichier GPX. Vous pouvez utiliser Ctrl+Z pour annuler des changements non désirés. Dans la fenêtre de sélection de fichier, le bouton <em>aperçu</em> liste les traces du fichier GPX sélectionné avec les informations suivantes: nom de la trace, la date/heure de début et de fin (en heure locale), le nombre de points de trace et le nombre d&rsquo;images qui seront géolocalisées.</dd>
+</dl>
+<h1 id="les-contrôles-du-module-vue-carte"><a href="#les-contr%c3%b4les-du-module-vue-carte">🔗</a>les contrôles du module (vue carte)</h1>
+<dl>
+<dt>gpx file</dt>
+<dd>The path of the gpx file selected.</dd>
+<dt>liste de traces</dt>
+<dd>Cette table montre la date/heure de début de chaque trace, ainsi que son nombre de points et le nombre d&rsquo;images correspondantes. Lorsqu&rsquo;un bouton de contrôle est activé, la trace correspondante est affichée sur la carte. Un bouton de contrôle de l&rsquo;entête de la table vous permet de sélectionner ou désélectionner toutes les traces à la fois. Le survol d&rsquo;une ligne avec votre souris affiche les heures de début et de fin en heure locale (LT) et en UTC.</dd>
+<dt>images de prévisualisation</dt>
+<dd>Si cette case est cochée, les images correspondantes sont affichées sur la carte le long des pistes visibles.</dd>
+<dt>sélectionner des images</dt>
+<dd>Si vous ne souhaitez pas appliquer un décalage à toutes les images sélectionnées, mais seulement aux images correspondantes, utilisez ce bouton pour sélectionner les images. Si vous ne voulez pas perdre le décalage actuel, vous pouvez le verrouiller avant de modifier la sélection.</dd>
+<dt>comptes</dt>
+<dd>Un décompte du nombre d&rsquo;images correspondantes et du nombre sélectionné est affiché à droite du bouton <em>sélectionner les images</em>.</dd>
+<dt>applique géolocalisation</dt>
+<dd>Ce bouton apparaît quand le décalage est nul. Le bouton <em>applique géolocalisation</em> applique les données GPX aux images correspondantes sur les traces sélectionnées.</dd>
+<dt>applique décalage et géolocalisation</dt>
+<dd>Ce bouton apparaît quand un décalage est entré. Pour rappel, le bouton <em>applique décalage</em> applique le décalage à toutes les images sélectionnées. Au contraire, le bouton <em>applique décalage et géolocalisation</em> n&rsquo;applique le décalage et les données GPX qu&rsquo;aux images correspondantes aux traces sélectionnées.</dd>
+</dl>
+<p>Vous pouvez utiliser Ctrl+Z pour annuler les changements non désirés (deux fois dans le cas d'<em>applique décalage et géolocalisation</em>).</p>
+
+
+    
+    <h3>Translations</h3>
+    <ul>
+        
+        <li><a href="/dtdocs/module-reference/utility-modules/shared/geotagging/">
+            English: geotagging
+        </a></li>
+        
+        <li><a href="/dtdocs/de/module-reference/utility-modules/shared/geotagging/">
+            German: Geotagging
+        </a></li>
+        
+        <li><a href="/dtdocs/es/module-reference/utility-modules/shared/geotagging/">
+            Espanol: geoetiquetado
+        </a></li>
+        
+        <li><a href="/dtdocs/it/module-reference/utility-modules/shared/geotagging/">
+            Italian: geotagging
+        </a></li>
+        
+        <li><a href="/dtdocs/pt-br/module-reference/utility-modules/shared/geotagging/">
+            Portuguese: geoetiquetas
+        </a></li>
+        
+        <li><a href="/dtdocs/uk/module-reference/utility-modules/shared/geotagging/">
+            Ukrainian: геотегування
+        </a></li>
+        
+    </ul>
+    
+</article>
+
+<div class="prev-next row">
+    <div class="col-6">
+    
+	<a href="/dtdocs/fr-fr/module-reference/utility-modules/shared/focus-peaking/" class="next">&lt; détection de focus</a>
+	
+    </div>
+    <div class="col-6">
+    
+	<a href="/dtdocs/fr-fr/module-reference/utility-modules/shared/histogram/" class="prev">histogramme &gt;</a>
+	
+    </div>
+</div>
+
+
+
+      </div>
+	    </div>
+
+            
+
+        </div>
+
+
+    </body>
+</html>
+
+<script>
+(function($) {
+  
+
+  $.fn.scrollToMiddle = function(options) {
+    var settings = $.extend({
+        duration: 0
+    }, options );
+
+    return this.each(function() {
+      var $el = $(this);
+      var elOffset = $el.offset().top;
+      var elHeight = $el.height();
+      var windowHeight = $(window).height();
+      var offset;
+      if (elHeight < windowHeight) {
+        offset = elOffset - ((windowHeight / 2) - (elHeight / 2));
+      }
+      else {
+        offset = elOffset;
+      }
+      $('.navigation').scrollTop(offset);
+    });
+  };
+}(jQuery));
+
+$('.navigation').css('opacity', '0');
+ $(document).ready(function(){
+     $('.parent ul').hide();
+     $('.navigation').css('opacity', 1.0);
+     $('.active').parents('ul').show();
+     $('.active').siblings('ul').show();
+     $('.active').children('i.toggle').removeClass("fa-plus-squre").addClass("fa-minus-square-o");
+     $('.active').parents('li').children('.toggle').removeClass("fa-plus-square").addClass("fa-minus-square-o");
+     $('.active').scrollToMiddle();
+
+     $('.toggle').on('click', function (e) {
+       e.stopPropagation();
+       $(this).siblings('ul').slideToggle();
+
+       if($(this).hasClass("fa-plus-square")) {
+           $(this).addClass("fa-minus-square-o");
+           $(this).removeClass("fa-plus-square");
+       }
+       else {
+           $(this).addClass("fa-plus-square");
+           $(this).removeClass("fa-minus-square-o");
+       }
+     });
+ });
+
+</script>
+

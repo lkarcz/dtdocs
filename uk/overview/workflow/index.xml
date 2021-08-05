@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>базовий робочий процес on darktable 3.6 user manual</title>
+    <link>https://darktable-org.github.io/dtdocs/uk/overview/workflow/</link>
+    <description>Recent content in базовий робочий процес on darktable 3.6 user manual</description>
+    <generator>Hugo -- gohugo.io</generator><atom:link href="https://darktable-org.github.io/dtdocs/uk/overview/workflow/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>імпорт, рейтинг і теги зображень</title>
+      <link>https://darktable-org.github.io/dtdocs/uk/overview/workflow/import-rate-tag/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      
+      <guid>https://darktable-org.github.io/dtdocs/uk/overview/workflow/import-rate-tag/</guid>
+      <description>Коли ви хочете відредагувати кілька нових зображень у darktable, першим кроком є додавання їх до бібліотеки darktable за допомогою модуля світлого стола імпорт . Це створить записи для імпортованих зображень у базі даних бібліотеки darktable, щоб вона могла відстежувати внесені вами зміни. Існує три основні методи імпорту зображень:
+ додати зображення до бібліотеки Ви можете додавати зображення до бібліотеки, не копіюючи їх та не переміщуючи у вашій файловій системі, використовуючи кнопку &amp;ldquo;додати до бібліотеки&amp;rdquo; в модулі імпорту.</description>
+    </item>
+    
+    <item>
+      <title>редагування зображення: огляд робочого процесу</title>
+      <link>https://darktable-org.github.io/dtdocs/uk/overview/workflow/edit-overview/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      
+      <guid>https://darktable-org.github.io/dtdocs/uk/overview/workflow/edit-overview/</guid>
+      <description>Цей розділ проведе вас через основи обробки зображення в режимі темної кімнати, де є арсенал модулів, які допоможуть вам досягти ваших творчих цілей.
+Для початку відкрийте зображення в темній кімнаті, двічі клікнувши на його мініатюрі в режимі світлого стола.
+Кожне внесення змін до зображення в темній кімнаті перетворюється на елемент стека історії. Історія зберігається у базі даних та у файлі XMP для цього зображення. Усі зміни автоматично зберігаються, коли ви перемикаєтесь між зображеннями або переходите з одного режиму darktable до іншого.</description>
+    </item>
+    
+    <item>
+      <title>редагування зображення: робочий процес на основі сцен</title>
+      <link>https://darktable-org.github.io/dtdocs/uk/overview/workflow/edit-scene-referred/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      
+      <guid>https://darktable-org.github.io/dtdocs/uk/overview/workflow/edit-scene-referred/</guid>
+      <description>Робочий процес на основі сцен передбачає, що більша частина обробки зображень буде виконуватися в лінійній частині конвеєра. Це допомагає зменшити артефакти та кольорові зміщення, які можуть виникнути в результаті обробки нелінійних значень пікселів, і, відокремлюючи обробку зображення від характеристик конкретного дисплея, полегшує адаптацію вашої роботи в майбутньому до нових медійних носіїв, такі як дисплеї з високим динамічним діапазоном.
+Наразі робочий процес на основі сцен є рекомендованим способом використання darktable і тому цей розділ забезпечує набагато більш повний огляд, ніж наступний розділ з описом робочого процесу на основі відображення.</description>
+    </item>
+    
+    <item>
+      <title>редагування зображення: робочий процес на основі відображення</title>
+      <link>https://darktable-org.github.io/dtdocs/uk/overview/workflow/edit-display-referred/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      
+      <guid>https://darktable-org.github.io/dtdocs/uk/overview/workflow/edit-display-referred/</guid>
+      <description>Це застарілий режим, який зберігається, щоб забезпечити зворотну сумісність із редагуваннями у старих версіях darktable і дозволити користувачам продовжувати колишній спосіб роботи, не примушуючи їх використовувати новіший робочий процес на основі сцен. Не рекомендується для нових редагувань.
+Робочий процес на основі відображення передбачає, що більша частина обробки зображень буде виконуватися в нелінійній на основі відображення частині конвеєра. За замовчуванням він використовує модуль базова крива для відображення тонів зображень з лінійного простору на основі сцен у простір на основі відображення, хоча можуть бути використані й інші інструменти відображення тонів (наприклад, модуль тонова крива).</description>
+    </item>
+    
+    <item>
+      <title>експорт та вивантаження зображень з метаданими</title>
+      <link>https://darktable-org.github.io/dtdocs/uk/overview/workflow/export-metadata-upload/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      
+      <guid>https://darktable-org.github.io/dtdocs/uk/overview/workflow/export-metadata-upload/</guid>
+      <description>Зміни до зображення не зберігаються безпосередньо у файлі зображення, як це робиться у звичайному (растровому) редакторі зображень. darktable є неруйнівним редактором, що означає, що всі зміни записуються в базу даних бібліотеки darktable, а початкове зображення залишається недоторканим. Тому вам потрібно експортувати зображення, щоб внести параметри обробки та зміни метаданих у вихідний файл, який можна поширювати за межами darktable.
+Зображення експортуються за допомогою модуля експортувати, доступного в режимах світлого столу та темної кімнати.</description>
+    </item>
+    
+  </channel>
+</rss>

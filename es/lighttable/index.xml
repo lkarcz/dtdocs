@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Mesa de Luz on darktable 3.6 user manual</title>
+    <link>https://darktable-org.github.io/dtdocs/es/lighttable/</link>
+    <description>Recent content in Mesa de Luz on darktable 3.6 user manual</description>
+    <generator>Hugo -- gohugo.io</generator><atom:link href="https://darktable-org.github.io/dtdocs/es/lighttable/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Resumen</title>
+      <link>https://darktable-org.github.io/dtdocs/es/lighttable/overview/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      
+      <guid>https://darktable-org.github.io/dtdocs/es/lighttable/overview/</guid>
+      <description>La vista de mesa de luz le permite ver y administrar su colección de imágenes.
+La vista central contiene miniaturas de sus imágenes; la forma en que se muestran depende de en qué modo esté trabajando.
+Mientras el ratón está sobre una miniatura de imagen o se seleccionan imágenes, hay una serie de acciones que puede realizar con los atajos de teclado:
+0-5 establece la calificación de la imagen si una imagen tiene 1 estrella y presionas la tecla 1, la imagen quedará sin calificación R califica la imagen como &amp;quot;rechazada&amp;quot; F1 - F5 establece una etiqueta de color Ctrl+C copiar la pila del historial Ctrl+V pegar la pila de historial copiada D abre en la vista de cuarto oscuro para revelado W amplíe completamente la imagen actual mientras se presiona la tecla Ctrl+W amplía completamente la imagen actual y muestra las áreas enfocadas </description>
+    </item>
+    
+    <item>
+      <title>diseño de vista de mesa de luz</title>
+      <link>https://darktable-org.github.io/dtdocs/es/lighttable/lighttable-view-layout/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      
+      <guid>https://darktable-org.github.io/dtdocs/es/lighttable/lighttable-view-layout/</guid>
+      <description>🔗panel izquierdo De arriba a abajo:
+ importar Importe imágenes desde el sistema de archivos o una cámara conectada.  colecciones :Filtre las imágenes que se muestran en el panel central de la mesa de luz, que también se utiliza para controlar las imágenes que se muestran en la tira de película y timeline módulos.
+ colecciones usadas recientemente Vea colecciones de imágenes usadas recientemente. información de imagen Muestra la información de imagen.</description>
+    </item>
+    
+    <item>
+      <title>deshacer/rehacer</title>
+      <link>https://darktable-org.github.io/dtdocs/es/lighttable/undo-redo/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      
+      <guid>https://darktable-org.github.io/dtdocs/es/lighttable/undo-redo/</guid>
+      <description>La mayoría de los cambios realizados dentro de la mesa de luz se registran y se pueden revertir a un estado anterior. Esto incluye modificaciones a las etiquetas de color, calificaciones, geolocalización, etiquetas, metadatos, orientación, copiar/pegar del historial, duplicación de imágenes o aplicación de un estilo. Tenga en cuenta que la posibilidad de deshacer/rehacer acciones es ilimitada en el número de pasos en la vista de mesa de luz, pero se restablece cada vez que cambia a una vista diferente.</description>
+    </item>
+    
+  </channel>
+</rss>

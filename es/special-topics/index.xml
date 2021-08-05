@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Temas especiales on darktable 3.6 user manual</title>
+    <link>https://darktable-org.github.io/dtdocs/es/special-topics/</link>
+    <description>Recent content in Temas especiales on darktable 3.6 user manual</description>
+    <generator>Hugo -- gohugo.io</generator><atom:link href="https://darktable-org.github.io/dtdocs/es/special-topics/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>memoria</title>
+      <link>https://darktable-org.github.io/dtdocs/es/special-topics/memory/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      
+      <guid>https://darktable-org.github.io/dtdocs/es/special-topics/memory/</guid>
+      <description>Los requisitos de memoria de darktable son altos. Un simple cálculo aclara esto. Si tiene una imagen de 20MPx, por razones de precisión, darktable la almacenará internamente como una celda de punto flotante de 4 x 32 bits para cada píxel. Por tanto, cada imagen completa de este tamaño necesitará unos 300 MB de memoria. Como queremos procesar la imagen, necesitaremos al menos dos búferes para cada módulo, uno para la entrada y otro para la salida.</description>
+    </item>
+    
+    <item>
+      <title>variables</title>
+      <link>https://darktable-org.github.io/dtdocs/es/special-topics/variables/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      
+      <guid>https://darktable-org.github.io/dtdocs/es/special-topics/variables/</guid>
+      <description>darktable admite la sustitución de variables en varios módulos y configuraciones de preferencias. Por ejemplo:
+  Definición de nombres de fichero en el módulo exportar
+  Visualización de información de imagen en la línea de información de imagen del cuarto oscuro
+  Visualización de la información de la imagen en las superposiciones y la información sobre herramientas de la mesa de luz (consulte preferencias&amp;gt; mesa de luz)</description>
+    </item>
+    
+    <item>
+      <title>orden de módulo predeterminado</title>
+      <link>https://darktable-org.github.io/dtdocs/es/special-topics/module-order/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      
+      <guid>https://darktable-org.github.io/dtdocs/es/special-topics/module-order/</guid>
+      <description>Las siguientes secciones describen el orden predeterminado de los módulos en el nuevo flujo de trabajo referido a la escena y el flujo de trabajo heredado referido a la pantalla. Tenga en cuenta que en las siguientes secciones el orden de los módulos va de arriba (archivo de entrada) a abajo (imagen de salida).
+🔗orden de módulos referido a escena El orden predeterminado de los módulos cuando se usa el nuevo flujo de trabajo referido a escenas es el siguiente:</description>
+    </item>
+    
+    <item>
+      <title>tubería de color de darktable</title>
+      <link>https://darktable-org.github.io/dtdocs/es/special-topics/color-pipeline/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      
+      <guid>https://darktable-org.github.io/dtdocs/es/special-topics/color-pipeline/</guid>
+      <description>La mayoría de las aplicaciones de procesamiento de imágenes provienen de la década de 1990 y/o heredan un flujo de trabajo de la década de 1990. Estas aplicaciones procesaban imágenes codificadas con números enteros sin signo de 8 bits porque era más eficiente en memoria y computacionalmente. Sin embargo, debido al uso de un formato entero (que implica errores de redondeo) tuvieron que aplicar un &amp;ldquo;gamma&amp;rdquo; (esencialmente una función de transferencia aplicando una potencia 1 / 2.</description>
+    </item>
+    
+    <item>
+      <title>contribuyendo a dtdocs</title>
+      <link>https://darktable-org.github.io/dtdocs/es/special-topics/contributing/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      
+      <guid>https://darktable-org.github.io/dtdocs/es/special-topics/contributing/</guid>
+      <description>Esta página define la guía de estilo para dtdocs e información sobre cómo contribuir al proyecto.
+Se incluye en el manual del usuario para que pueda ver cómo se representa la página y cómo está escrita. Vaya a GitHub para ver la fuente de esta página.
+La estructura y el contenido del manual se han considerado cuidadosamente con base en los siguientes criterios:
+ El manual debe ser completo: debe describir todas las funciones disponibles en darktable.</description>
+    </item>
+    
+    <item>
+      <title>traduciendo dtdocs</title>
+      <link>https://darktable-org.github.io/dtdocs/es/special-topics/translating/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      
+      <guid>https://darktable-org.github.io/dtdocs/es/special-topics/translating/</guid>
+      <description>La traducción de la documentación de darktable se realiza a través de nuestra instancia de Weblate.
+Puede usar la interfaz de usuario web de Weblate para traducir la documentación o descargar la traducción de Weblate a su computadora, editarla y luego cargar los cambios.
+Haga todo el trabajo de traducción a través de Weblate. No aceptaremos solicitudes de extracción directamente en github para actualizar archivos PO.
+🔗Haciendo una nueva rama en git  Make a new branch to work on it in git.</description>
+    </item>
+    
+  </channel>
+</rss>

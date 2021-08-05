@@ -1,0 +1,867 @@
+<!doctype html>
+<html lang="pt-br">
+    <head>
+      <meta charset="utf-8">
+<meta http-equiv="x-ua-compatible" content="ie=edge">
+<title>darktable 3.6 user manual - etiquetagem</title>
+<meta name="description" content="">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+
+
+
+
+
+
+
+      <link rel="stylesheet" href="/dtdocs/css/style.min.0b9ee61b5ab5faa3c51fd0bbc0aea89a51f75f4945f6e6be8bea2f0095b74633.css">
+      
+
+<script src="/dtdocs/js/jquery.js"></script>
+<script src="/dtdocs/js/popper.js" type="module"></script>
+<script src="/dtdocs/js/bootstrap.js"></script>
+<script src="/dtdocs/js/lunr.js"></script>
+<script src="/dtdocs/js/app.js"></script>
+
+
+    </head>
+    <body>
+        
+
+        <header class="navbar navbar-expand-lg sticky-top  navbar-dark bg-dark">
+   <a class="navbar-brand" href="/dtdocs" rel="home" title="darktable 3.6 user manual">
+	darktable 3.6 user manual
+    </a>
+    <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <div class="collapse navbar-collapse" id="navbarSupportedContent">
+        <ul class="navbar-nav ml-auto">
+	    
+	      <li class="nav-item dropdown" aria-describedby="language-picker-description">
+		   <p class="sr-only" id="language-picker-description"></p>
+		   <a class="nav-link dropdown-toggle" href="#" data-toggle="dropdown" role="button" aria-haspopup="true" aria-expanded="false">
+             <img src="https://darktable-org.github.io/dtdocs//language-icons/icon20x24px-exported-transparent.png" alt="Language Icon" height="20" class="translation-icon"/>
+		     <span>Translations</span>
+		   </a>
+		   <div class="dropdown-menu dropdonw-trans" role="listbox">
+		      <a class="dropdown-item" aria-selected="true" hreflang="pt-br" role="option" lang="pt-br" href="https://darktable-org.github.io/dtdocs/pt-br/module-reference/utility-modules/shared/tagging/">Portuguese</a>
+		        
+		      <a class="dropdown-item" hreflang="en-us" role="option" lang="en-us" href="https://darktable-org.github.io/dtdocs/module-reference/utility-modules/shared/tagging/">English</a>
+		    
+		      <a class="dropdown-item" hreflang="de" role="option" lang="de" href="https://darktable-org.github.io/dtdocs/de/module-reference/utility-modules/shared/tagging/">German</a>
+		    
+		      <a class="dropdown-item" hreflang="eo" role="option" lang="eo" href="https://darktable-org.github.io/dtdocs/eo/module-reference/utility-modules/shared/tagging/">Esperanto</a>
+		    
+		      <a class="dropdown-item" hreflang="es" role="option" lang="es" href="https://darktable-org.github.io/dtdocs/es/module-reference/utility-modules/shared/tagging/">Espanol</a>
+		    
+		      <a class="dropdown-item" hreflang="it" role="option" lang="it" href="https://darktable-org.github.io/dtdocs/it/module-reference/utility-modules/shared/tagging/">Italian</a>
+		    
+		      <a class="dropdown-item" hreflang="uk" role="option" lang="uk" href="https://darktable-org.github.io/dtdocs/uk/module-reference/utility-modules/shared/tagging/">Ukrainian</a>
+		    
+		   </div>
+	       </li>
+	    
+	</ul>
+        <ul>
+           <form class="form-inline my-2 my-lg-0">
+                <input id="search-input" class="form-control mr-sm-2" type="search" placeholder="Search" autocomplete="off" aria-label="Search">
+           </form>
+        </ul>
+
+
+    </div>
+</header>
+
+<div id="search-results" class="search-results">
+</div>
+
+
+        <div class="container-fluid">
+	    <div class="row">
+		<nav class="navigation col-sm-12 order-sm-12 col-md-3 order-md-1">
+		    <ul>
+   <li class="parent">
+      <i class="fa fa-plus-square toggle"></i>
+   
+
+      <a href="/dtdocs/pt-br/print/" class="">
+          Impressão
+      </a>
+
+   <ul>
+   <li>
+      <i class="no-toggle"></i>
+   
+
+      <a href="/dtdocs/pt-br/print/overview/" class="">
+          visão geral
+      </a>
+
+   </li>
+   
+   <li>
+      <i class="no-toggle"></i>
+   
+
+      <a href="/dtdocs/pt-br/print/print-view-layout/" class="">
+          layout de visualização de impressão
+      </a>
+
+   </li>
+   </ul>
+   </li>
+   
+   <li class="parent">
+      <i class="fa fa-plus-square toggle"></i>
+   
+
+      <a href="/dtdocs/pt-br/lua/" class="">
+          Scripting com Lua
+      </a>
+
+   <ul></ul>
+   </li>
+   
+   <li class="parent">
+      <i class="fa fa-plus-square toggle"></i>
+   
+
+      <a href="/dtdocs/pt-br/guides-tutorials/" class="">
+          Guias e Tutoriais
+      </a>
+
+   <ul>
+   <li>
+      <i class="no-toggle"></i>
+   
+
+      <a href="/dtdocs/pt-br/guides-tutorials/monochrome/" class="">
+          desenvolver imagens monocromáticas
+      </a>
+
+   </li>
+   
+   <li>
+      <i class="no-toggle"></i>
+   
+
+      <a href="/dtdocs/pt-br/guides-tutorials/other-resources/" class="">
+          outros recursos
+      </a>
+
+   </li>
+   </ul>
+   </li>
+   
+   <li class="parent">
+      <i class="fa fa-plus-square toggle"></i>
+   
+
+      <a href="/dtdocs/pt-br/darkroom/" class="">
+          Darkrooms
+      </a>
+
+   <ul>
+   <li>
+      <i class="no-toggle"></i>
+   
+
+      <a href="/dtdocs/pt-br/darkroom/processing-modules/module-header/" class="">
+          cabeçalho de módulo
+      </a>
+
+   </li>
+   
+   <li class="parent">
+      <i class="fa fa-plus-square toggle"></i>
+   
+
+      <a href="/dtdocs/pt-br/darkroom/organization/" class="">
+          organização
+      </a>
+
+   <ul>
+   <li>
+      <i class="no-toggle"></i>
+   
+
+      <a href="/dtdocs/pt-br/darkroom/organization/overview/" class="">
+          visão geral
+      </a>
+
+   </li>
+   
+   <li>
+      <i class="no-toggle"></i>
+   
+
+      <a href="/dtdocs/pt-br/darkroom/organization/quick-access-panel/" class="">
+          painel de acesso rápido
+      </a>
+
+   </li>
+   </ul>
+   </li>
+   </ul>
+   </li>
+   
+   <li class="parent">
+      <i class="fa fa-plus-square toggle"></i>
+   
+
+      <a href="/dtdocs/pt-br/module-reference/" class="">
+          Module-references
+      </a>
+
+   <ul>
+   <li>
+      <i class="no-toggle"></i>
+   
+
+      <a href="/dtdocs/pt-br/module-reference/processing-modules/contrast-brightness-saturation/" class="">
+          contraste brilho saturação
+      </a>
+
+   </li>
+   
+   <li>
+      <i class="no-toggle"></i>
+   
+
+      <a href="/dtdocs/pt-br/module-reference/processing-modules/hot-pixels/" class="">
+          pixels quentes
+      </a>
+
+   </li>
+   </ul>
+   </li>
+   
+   <li class="parent">
+      <i class="fa fa-plus-square toggle"></i>
+   
+
+      <a href="/dtdocs/pt-br/special-topics/" class="">
+          Special-topics
+      </a>
+
+   <ul>
+   <li>
+      <i class="no-toggle"></i>
+   
+
+      <a href="/dtdocs/pt-br/special-topics/program-invocation/darktable-generate-cache/" class="">
+          darktable-generate-cache
+      </a>
+
+   </li>
+   
+   <li class="parent">
+      <i class="fa fa-plus-square toggle"></i>
+   
+
+      <a href="/dtdocs/pt-br/special-topics/opencl/" class="">
+          opencl
+      </a>
+
+   <ul>
+   <li>
+      <i class="no-toggle"></i>
+   
+
+      <a href="/dtdocs/pt-br/special-topics/opencl/activate-opencl/" class="">
+          ativando opencl no darktable
+      </a>
+
+   </li>
+   
+   <li>
+      <i class="no-toggle"></i>
+   
+
+      <a href="/dtdocs/pt-br/special-topics/opencl/setting-up/" class="">
+          configurar opencl
+      </a>
+
+   </li>
+   
+   <li>
+      <i class="no-toggle"></i>
+   
+
+      <a href="/dtdocs/pt-br/special-topics/opencl/problems-solutions/" class="">
+          possíveis problemas e soluções
+      </a>
+
+   </li>
+   
+   <li>
+      <i class="no-toggle"></i>
+   
+
+      <a href="/dtdocs/pt-br/special-topics/opencl/amd-ati/" class="">
+          dispositivos amd/ati
+      </a>
+
+   </li>
+   
+   <li>
+      <i class="no-toggle"></i>
+   
+
+      <a href="/dtdocs/pt-br/special-topics/opencl/still-doesnt-work/" class="">
+          opencl ainda não funciona para mim
+      </a>
+
+   </li>
+   </ul>
+   </li>
+   
+   <li>
+      <i class="no-toggle"></i>
+   
+
+      <a href="/dtdocs/pt-br/special-topics/program-invocation/darktable-cltest/" class="">
+          darktable-cltest
+      </a>
+
+   </li>
+   
+   <li>
+      <i class="no-toggle"></i>
+   
+
+      <a href="/dtdocs/pt-br/special-topics/module-order/" class="">
+          ordem padrão dos módulos
+      </a>
+
+   </li>
+   
+   <li>
+      <i class="no-toggle"></i>
+   
+
+      <a href="/dtdocs/pt-br/special-topics/contributing/" class="">
+          contribuindo para o dtdocs
+      </a>
+
+   </li>
+   
+   <li>
+      <i class="no-toggle"></i>
+   
+
+      <a href="/dtdocs/pt-br/special-topics/translating/" class="">
+          traduzindo dtdocs
+      </a>
+
+   </li>
+   </ul>
+   </li>
+   </ul>
+
+		</nav>
+		<div class="content col-sm-12 order-sm-1 col-md-9 mx-md-auto order-md-12">
+		    
+
+
+
+<div class="crumbs">
+    <span class="crumb">
+	
+
+
+<a href='/dtdocs/pt-br/'>darktable 3.6 user manual</a> / <a href='/dtdocs/pt-br/module-reference/'>Module-references</a> / <a href='/dtdocs/pt-br/module-reference/utility-modules/shared/'>compartilhado</a> / etiquetagem
+    </span>
+</div>
+
+<div class="prev-next row">
+    <div class="col-6">
+    
+	<a href="/dtdocs/pt-br/special-topics/translating/" class="next">&lt; traduzindo dtdocs</a>
+	
+    </div>
+    <div class="col-6">
+    
+    </div>
+</div>
+
+
+<article role="main">
+
+    <h1 class="title">
+        etiquetagem
+    </h1>
+
+    
+
+    <p>Gerenciar etiquetas anexadas às imagens.</p>
+<p>As etiquetas fornecem um meio de adicionar informações às imagens usando um dicionário de palavras-chave. Você também pode gerenciar as etiquetas como uma árvore hierárquica, o que pode ser útil quando aumenta a sua quantidade.</p>
+<p>As etiquetas são armazenadas fisicamente em <a href="../../../overview/sidecar-files/_index.md">arquivos auxiliares XMP</a>, bem como no banco de dados da biblioteca do darktable e podem ser incluídos em imagens <a href="/dtdocs/pt-br/module-reference/utility-modules/shared/export/">exportadas</a>.</p>
+<h1 id="definições"><a href="#defini%c3%a7%c3%b5es">🔗</a>definições</h1>
+<p>As seguintes definições assumem que você configurou uma única etiqueta chamada &ldquo;<code>locais|França|Nord|Lille</code>&rdquo;.</p>
+<dl>
+<dt>etiqueta</dt>
+<dd>Uma etiqueta é uma string descritiva que pode ser anexada a uma imagem. Uma etiqueta pode ser um único termo ou uma sequência de termos conectados formando um caminho, separados pelo símbolo de barra vertical. Por exemplo, &ldquo;<code>locais|França|Nord|Lille</code>&rdquo; define uma única etiqueta onde cada termo no caminho forma um subconjunto menor daqueles antes dele. Você pode anexar quantas etiquetas desejar a uma imagem.</dd>
+<dd>
+<p>Você pode atribuir propriedades (nome, privado, categoria, sinônimos e ordem da imagem) a uma etiqueta.</p>
+</dd>
+<dt>nó</dt>
+<dd>Qualquer caminho que faça parte de uma etiqueta é um nó. No exemplo acima, &ldquo;<code>locais</code>&rdquo;, &ldquo;<code>locais|França</code>&rdquo;, &ldquo;<code>locais|França|Nord</code>&rdquo; e &ldquo;<code>locais|França|Nord|Lille</code>&rdquo; são todos nós. Na visualização em árvore hierárquica os nós formam os ramos e folhas da árvore.</dd>
+<dt>free node</dt>
+<dd>Any node that is not explicitly defined as a tag is called a free node. In the above example, &ldquo;<code>places</code>&rdquo;, &ldquo;<code>places|France</code>&rdquo; and &ldquo;<code>places|France|Nord</code>&rdquo; are all free nodes. You cannot set any properties, except “name”, for a free node and you cannot add a free node to an image. See the “multiple tags” section below for more information.</dd>
+<dt>category</dt>
+<dd>Any tag can be flagged by the user as being a “category”.</dd>
+</dl>
+<h1 id="etiquetas-múltiplas"><a href="#etiquetas-m%c3%baltiplas">🔗</a>etiquetas múltiplas</h1>
+<p>The above definitions considered a simple example – a single tag and its properties. Consider instead the scenario where the following four pipe-delimited tags are each separately defined in darktable.</p>
+<pre><code>locais|França|Nord|Lille
+locais|França|Nord
+locais|França
+locais|England|Londres
+</code></pre><p>Neste caso, os nós são</p>
+<pre><code>locais
+locais|França
+locais|França|Nord
+locais|França|Nord|Lille
+locais|Inglaterra
+locais|Inglaterra|Londres
+</code></pre><p>Os únicos nós livres são &ldquo;<code>locais</code>&rdquo; e &ldquo;<code>locais|Inglaterra</code>&rdquo;. Ambos os nós livres também são (por implicação) categorias.</p>
+<p>Você pode anexar qualquer uma dessas etiquetas a qualquer imagem. Quaisquer marcas anexadas a uma imagem, exceto marcas de categoria, podem ser incluídas quando a imagem for <a href="/dtdocs/pt-br/module-reference/utility-modules/shared/export/">exportada</a>.</p>
+<p>If you attach the &ldquo;<code>places|France|Nord|Lille</code>&rdquo; tag to an image, the &ldquo;<code>places|France|Nord</code>&rdquo; and &ldquo;<code>places|France</code>&rdquo; tags are also implicitly attached to that image (you don’t need to attach them manually). Note that this is only true here because those additional tags have been separately defined &ndash; the &ldquo;<code>places</code>&rdquo; node is not included because it is a &ldquo;free node&rdquo; (not a tag).</p>
+<h1 id="seções-do-módulo"><a href="#se%c3%a7%c3%b5es-do-m%c3%b3dulo">🔗</a>seções do módulo</h1>
+<p>
+
+
+
+
+
+
+
+
+  
+    
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+<a href="/dtdocs/module-reference/utility-modules/shared/tagging/tagging-overview.png"><img src="/dtdocs/module-reference/utility-modules/shared/tagging/tagging-overview.png" alt="tagging-overview"  class="w33"    /></a>
+
+</p>
+<p>O módulo de etiquetamento consiste em duas seções</p>
+<ol>
+<li>
+<p>A seção superior <em>etiquetas anexadas</em> (com os botões <em>anexar/separar</em> abaixo)</p>
+</li>
+<li>
+<p>A seção inferior do <em>dicionário de etiquetas</em> (com os botões <em>novo/importar &hellip;/exportar &hellip;</em> abaixo)</p>
+</li>
+</ol>
+<h2 id="seção-de-etiquetas-anexadas"><a href="#se%c3%a7%c3%a3o-de-etiquetas-anexadas">🔗</a>seção de etiquetas anexadas</h2>
+<p>A seção <em>etiquetas anexadas</em> exibe etiqueta(s) anexada(s) às imagens, no local onde essas imagens estão armazenadas</p>
+<ul>
+<li>
+<p>sob o cursor do mouse (se estiver pairando sobre uma imagem na visualização da mesa de luz); ou</p>
+</li>
+<li>
+<p>atualmente selecionado (se não estiver pairando sobre uma imagem)</p>
+</li>
+</ul>
+<p>Na parte inferior da seção <em>etiquetas anexadas</em> estão os seguintes botões, da esquerda para a direita:</p>
+<dl>
+<dt>anexar</dt>
+<dd>Se uma etiqueta for selecionada na seção <em>dicionário de etiquetas</em>, anexe esta etiqueta às imagens selecionadas.</dd>
+<dt>remover</dt>
+<dd>Se uma etiqueta for selecionada na lista <em>etiquetas anexadas</em>, remove essa etiqueta das imagens selecionadas. Uma etiqueta também pode ser desanexada se você clicar com o botão direito no nome da etiqueta e selecionar <em>separar</em> no menu pop-up.</dd>
+</dl>
+<p>
+
+
+
+
+
+
+
+
+  
+    
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+<a href="/dtdocs/module-reference/utility-modules/shared/tagging/check-icon.png"><img src="/dtdocs/module-reference/utility-modules/shared/tagging/check-icon.png" alt="check-icon"  class="icon"    /></a>
+
+ etiquetas ocultas
+:Escolha se deseja visualizar as etiquetas ocultas que o darktable anexou automaticamente às imagens selecionadas.</p>
+<dl>
+<dt>
+
+
+
+
+
+
+
+
+  
+    
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+<a href="/dtdocs/module-reference/utility-modules/shared/tagging/sort-icon.png"><img src="/dtdocs/module-reference/utility-modules/shared/tagging/sort-icon.png" alt="sort-icon"  class="icon"    /></a>
+
+ ordenar</dt>
+<dd>Escolha se deseja classificar a lista <em>etiquetas anexadas</em> em ordem alfabética ou pela contagem mostrada entre colchetes ao lado da tag (esta contagem indica quantas das imagens selecionadas têm aquela etiqueta anexada a elas).</dd>
+<dt>
+
+
+
+
+
+
+
+
+  
+    
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+<a href="/dtdocs/module-reference/utility-modules/shared/tagging/minus-icon.png"><img src="/dtdocs/module-reference/utility-modules/shared/tagging/minus-icon.png" alt="minus-icon"  class="icon"    /></a>
+
+ pais</dt>
+<dd>Escolha se deseja ou não mostrar as categorias pai da etiqueta.</dd>
+</dl>
+<p>Você pode ajustar a altura da janela <em>etiquetas anexadas</em> segurando Ctrl e girando a roda do mouse.</p>
+<h2 id="seção-de-dicionário-de-etiquetas"><a href="#se%c3%a7%c3%a3o-de-dicion%c3%a1rio-de-etiquetas">🔗</a>seção de dicionário de etiquetas</h2>
+<p>A seção <em>dicionário de etiquetas</em> exibe todas as etiquetas que estão disponíveis no banco de dados do darktable. No topo da seção <em>dicionário de etiquetas</em> há uma caixa de texto onde os seus nomes podem ser inseridos. Abaixo está uma lista das etiquetas, que também pode incluir símbolos indicadores à sua esquerda. Os significados desses símbolos são os seguintes:</p>
+<ul>
+<li>
+<p>a check mark [✓] indicates that the tag is attached to all of the selected images</p>
+</li>
+<li>
+<p>um sinal de menos [&ndash;] indica que a etiqueta está anexada a pelo menos uma das imagens selecionadas. Se o símbolo estiver próximo a um nome de nó na visualização <em>árvore</em> hierárquica, significa que uma das etiquetas filhas sob esse nó está anexada a pelo menos uma das imagens selecionadas.</p>
+</li>
+<li>
+<p>se nenhum símbolo indicador estiver presente, isso significa que a etiqueta não está anexada a nenhuma das imagens selecionadas, ou que o nó não tem etiquetas filhas anexadas a qualquer uma das imagens selecionadas.</p>
+</li>
+</ul>
+<p>Na visualização <em>árvore</em> hierárquica, um nome em itálico representa um nó livre ou uma categoria.</p>
+<p>Abaixo da lista <em>dicionário de etiquetas</em> estão os seguintes botões, da esquerda para a direita:</p>
+<dl>
+<dt>nova</dt>
+<dd>Crie uma nova etiqueta usando o nome que foi inserido na caixa de entrada de texto no topo da seção <em>dicionário de etiquetas</em>.</dd>
+<dt>importar&hellip;</dt>
+<dd>Importar etiquetas de um arquivo de palavras-chave do Lightroom.</dd>
+<dt>exportar&hellip;</dt>
+<dd>Exportar todas as etiquetas para um arquivo de palavra-chave do Lightroom.</dd>
+<dt>
+
+
+
+
+
+
+
+
+  
+    
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+<a href="/dtdocs/module-reference/utility-modules/shared/tagging/plus-icon.png"><img src="/dtdocs/module-reference/utility-modules/shared/tagging/plus-icon.png" alt="plus-icon"  class="icon"    /></a>
+
+ subconjunto</dt>
+<dd>Mostra uma lista de etiquetas que foram anexadas a algumas das imagens selecionadas, mas não a todas elas. Isso pode ser útil para ajudá-lo a decidir se deseja aplicar qualquer uma dessas etiquetas ao restante das imagens selecionadas.</dd>
+<dt>
+
+
+
+
+
+
+
+
+  
+    
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+<a href="/dtdocs/module-reference/utility-modules/shared/tagging/list-tree-icon.png"><img src="/dtdocs/module-reference/utility-modules/shared/tagging/list-tree-icon.png" alt="list-tree-icon"  class="icon"    /></a>
+
+ lista/árvore</dt>
+<dd>Alterna a exibição de etiquetas entre a visualização <em>lista</em> direta e a visualização <em>árvore</em> hierárquica.</dd>
+</dl>
+<p>Você pode ajustar a altura da janela do <em>dicionário de etiquetas</em> mantendo pressionada a tecla Ctrl enquanto gira a roda do mouse.</p>
+<h1 id="uso"><a href="#uso">🔗</a>uso</h1>
+<p>As seções a seguir descrevem as operações que podem ser realizadas com etiquetas.</p>
+<h2 id="entrada-de-texto"><a href="#entrada-de-texto">🔗</a>entrada de texto</h2>
+<p>A caixa de entrada de texto (mostrada nos botões <em>anexar</em> /<em>separar</em>) tem várias finalidades.</p>
+<ul>
+<li>
+<p>If the <em>tag dictionary</em> list is in <em>list</em> view mode (rather than <em>tree</em> view mode), then typing the first few characters of a tag will bring up a list of suggestions. You can then scroll down with the arrow keys and press Enter to select one of the suggestions. Pressing Enter a second time will attach it to the selected images. You can also edit the name of the tag before pressing Enter &ndash; in this case the tag will be created if it doesn&rsquo;t already exist in the database.</p>
+</li>
+<li>
+<p>Além das sugestões de preenchimento automático, digitar algum texto parcial na caixa de entrada de texto permite que você filtre o conjunto de etiquetas mostrado na janela <em>dicionário de etiquetas</em> para aquelas cujo nome ou sinônimo corresponda ao texto digitado. Pressione Enter para anexar uma etiqueta com o nome inserido às imagens selecionadas. Se essa etiqueta ainda não existir no banco de dados, ela será criada antes de ser anexada.</p>
+</li>
+<li>
+<p>The pop-up menu entry “copy to entry” can be used to copy a selected tag to the text entry box. You can then edit this name and press Enter to create a new tag with that name, making it easy to create multiple tags with similar names.</p>
+</li>
+</ul>
+<hr>
+<p><strong>Nota:</strong> Se o comportamento de preenchimento automático te irrita, ele pode ser desativado em [preferências &gt; diversos &gt; etiquetas &gt; desativar o preenchimento de entrada] (../../../preferences-settings/miscellaneous.md#tags).</p>
+<hr>
+<h2 id="criar-etiqueta"><a href="#criar-etiqueta">🔗</a>criar etiqueta</h2>
+<p>Existem várias maneiras de criar uma nova etiqueta:</p>
+<ul>
+<li>
+<p><em>Importar um arquivo de texto</em>. Você pode importar um ou mais arquivos de texto no formato de arquivo de marcação do Lightroom. Você também pode exportar suas etiquetas, editar o arquivo exportado e importá-lo novamente. A função de importação atualiza as etiquetas existentes e cria novas, conforme necessário. Se você alterar o nome de uma etiqueta em um arquivo importado, ela será tratada como uma nova etiqueta.</p>
+</li>
+<li>
+<p><em>Importar imagens etiquetadas</em>. Este método não oferece nenhuma flexibilidade para alterar nomes ou categorias de etiquetas durante o processo de importação.</p>
+</li>
+<li>
+<p><em>Use the “create tag” sub-menu</em>. A tag can be created manually, under an existing one (hierarchical) or at the root level.</p>
+</li>
+<li>
+<p><em>Use the “set as a tag“ sub-menu</em>. You can set a free node (e.g. ”<code>places|England</code>”) as a tag so that it gets implicitly attached to all images tagged with its sub-tags (e.g. ”<code>places|England|London</code>”).</p>
+</li>
+<li>
+<p><em>Type into the text box and press the “new” button</em>. Hierarchical tags are created using the pipe symbol “<code>|</code>” to separate nodes. Note that the entered tag is also attached to any selected images.</p>
+</li>
+</ul>
+<p>A number of tags are automatically generated by darktable when certain actions are undertaken. For example, the tags “<code>darktable|exported</code>” and “<code>darktable|styles|your_style</code>” can be used to identify images that have been exported and had styles applied, respectively.</p>
+<h2 id="editarrenomear-etiqueta"><a href="#editarrenomear-etiqueta">🔗</a>editar/renomear etiqueta</h2>
+<p>The <em>tag dictionary</em> can be maintained via the &ldquo;edit&hellip;&rdquo; and &ldquo;change path&hellip;&rdquo; items in the right-click pop-up menu.</p>
+<p>A operação &ldquo;editar&hellip;&rdquo; permite que você altere o nome de uma etiqueta, embora você não possa alterar a qual nó ela pertence (você não pode usar o símbolo de barra vertical &ldquo;|&rdquo; no campo de nome da etiqueta). O comando é abortado se você tentar inserir um nome existente. Você pode definir os sinalizadores <em>privado</em> e <em>categoria</em> e definir <em>sinônimos</em> para a etiqueta (veja abaixo). Esses atributos são registrados nas entradas de metadados <code>XMP-dc Subject</code> e<code> XMP-lr Hierarchical Subject</code>, respectivamente. Você pode controlar quais etiquetas são incluídas nas exportações alterando as configurações no módulo [exportar] (./export.md).</p>
+<ul>
+<li>
+<p>A tag set as “private” is, by default, not exported.</p>
+</li>
+<li>
+<p>A tag set as “category” is not exported in <code>XMP-dc Subject</code>. However it is exported in <code>XMP-lr Hierarchical Subject</code> as this XMP metadata holds the organization of your tags.</p>
+</li>
+<li>
+<p>“synonyms” enrich the tag information and are mainly used to assist search engines. For example “juvenile”, “kid” or “youth” can be set as synonyms of “child”. Synonyms can also be used to translate tag names to other languages.</p>
+</li>
+</ul>
+<p>A operação &ldquo;alterar caminho &hellip;&rdquo; está disponível apenas no modo de visualização <em>árvore</em> e mostra o número de imagens marcadas que seriam afetadas por uma mudança no nome deste nó. A janela de mudança de caminho permite que o usuário mude o caminho completo do nó, incluindo os nós aos quais ele pertence (os nós podem ser especificados usando o símbolo de barra vertical &ldquo;<code>|</code>&quot;). Esta operação é poderosa, mas tome cuidado, pois ela pode ter um impacto significativo nos metadados de suas imagens. A operação será abortada se a alteração solicitada causar um conflito com uma etiqueta existente.</p>
+<p>Uma maneira rápida de organizar a estrutura da etiqueta é arrastar e soltar os nós. No modo de visualização <em>árvore</em>, você pode arrastar qualquer nó e soltá-lo sobre qualquer outro nó. O primeiro nó e seus descendentes, se houver, tornam-se descendentes do segundo nó. Arrastar sobre um nó causa a sua abertura automatica. Para colocar um nó no nível raiz, arraste-o para o topo da janela de marcação. Se a mudança solicitada causar um conflito com uma etiqueta existente, a operação é abortada.</p>
+<h2 id="anexar-etiqueta"><a href="#anexar-etiqueta">🔗</a>anexar etiqueta</h2>
+<p>Existem várias maneiras de anexar uma etiqueta existente a um grupo de imagens selecionadas:</p>
+<ul>
+<li>
+<p>clique em uma etiqueta na janela <em>dicionário de etiquetas</em> para selecioná-la e, a seguir, clique no botão <em>atribuir</em>.</p>
+</li>
+<li>
+<p>right-click on a tag in the <em>tag dictionary</em> window, to show a pop-up menu, then select the “attach tag” menu item.</p>
+</li>
+<li>
+<p>clique duas vezes em uma etiqueta na janela <em>dicionário de etiquetas</em>.</p>
+</li>
+<li>
+<p>clique com o botão direito em uma etiqueta exibida na visualização <em>etiquetas anexadas</em> para mostrar um menu flutuante. Se algumas das imagens selecionadas não tiverem essa etiqueta no momento, o item de menu &ldquo;anexar etiqueta a todas&rdquo; pode ser usado para anexar essa etiqueta a todas as imagens selecionadas.</p>
+</li>
+<li>
+<p>Digite na caixa de texto e pressione o botão &ldquo;novo&rdquo; ou a tecla Enter. Isso criará a etiqueta, se ainda não existir, e a anexará às imagens selecionadas.</p>
+</li>
+<li>
+<p>Pressione Ctrl+T para abrir uma pequena caixa de texto na parte inferior da visualização central da mesa de luz. Digite o nome de uma etiqueta e pressione Enter. A etiqueta será criada, se não existir, e anexada a todas as imagens selecionadas.</p>
+</li>
+<li>
+<p>Arraste uma imagem ou grupo de imagens e solte-o na etiqueta desejada.</p>
+</li>
+</ul>
+<p>Ao passar o mouse sobre as imagens na mesa de luz, você pode verificar quais etiquetas estão anexadas à imagem, olhando para a janela <em>etiquetas anexadas</em> no módulo <em>etiquetar</em> ou no atributo <em>etiquetas</em> do módulo [informações da imagem] (./image-information.md).</p>
+<h2 id="desanexar-etiqueta"><a href="#desanexar-etiqueta">🔗</a>desanexar etiqueta</h2>
+<p>Existem várias maneiras de remover uma etiqueta de um grupo de imagens selecionadas:</p>
+<ul>
+<li>
+<p>clique em uma etiqueta na janela <em>etiqueta anexada</em> do módulo <em>etiquetar</em> para selecioná-la e, a seguir, clique no botão <em>desanexar</em>.</p>
+</li>
+<li>
+<p>clique duas vezes em uma etiqueta na janela <em>etiqueta anexada</em>.</p>
+</li>
+<li>
+<p>clique com o botão direito do mouse em uma etiqueta na janela <em>etiqueta anexada</em> para mostrar um menu flutuante e selecione &ldquo;desanexar&rdquo;.</p>
+</li>
+</ul>
+<h2 id="excluir-etiqueta"><a href="#excluir-etiqueta">🔗</a>excluir etiqueta</h2>
+<p>É possível remover completamente uma etiqueta de todas as imagens (selecionadas ou não) e a excluir do banco de dados. Como isso pode afetar um grande número de imagens, um aviso será exibido indicando quantas imagens atualmente têm essa etiqueta anexada. Leve esse aviso em conta, pois não há como desfazer essa ação (exceto restaurando seu banco de dados ou os arquivos auxiliares XMP de um backup). Uma etiqueta na janela <em>dicionário de etiquetas</em> pode ser excluída das seguintes maneiras:</p>
+<ul>
+<li>
+<p>clique com o botão direito do mouse em uma etiqueta na janela <em>dicionário de etiquetas</em> para mostrar um menu flutuante e escolha &ldquo;excluir etiqueta&rdquo;.</p>
+</li>
+<li>
+<p>clique com o botão direito em um nó de ramificação na janela <em>dicionário de tags</em> para mostrar um menu flutuante e escolha &ldquo;excluir nó&rdquo; para excluir o nó selecionado junto com quaisquer nós filhos.</p>
+</li>
+</ul>
+<h2 id="importar--exportar"><a href="#importar--exportar">🔗</a>importar / exportar</h2>
+<p>The “import” button allows you to choose a text file (which must comply with the Lightroom tag text file format) and import its content. If a tag in the imported file already exists, its properties will be updated, otherwise a new tag will be created.</p>
+<p>The “export” button exports your entire tag dictionary into a text file of your choice (Lightroom tag text file format).</p>
+<h2 id="navegação"><a href="#navega%c3%a7%c3%a3o">🔗</a>navegação</h2>
+<p>Para ver as imagens que contêm uma etiqueta específica na janela <em>dicionário de etiquetas</em>, clique com o botão direito do mouse no nome da etiqueta e escolha &ldquo;ir para a coleção de etiquetas&rdquo; no menu flutuante exibido. Isso abre uma coleção no módulo [coleções] (./collections.md) exibindo todas as imagens contendo esta etiqueta. Você também pode selecionar outras etiquetas no módulo <em>coleções</em> clicando duas vezes na coleção para a outra etiqueta.</p>
+<p>Para retornar à coleção que foi selecionada antes de abrir uma coleção de etiquetas, selecione o item &ldquo;voltar ao trabalho&rdquo; no menu flutuante. Isso permitirá que você volte à coleção original, desde que não tenha selecionado nenhuma outra coleção nesse meio tempo.</p>
+
+
+    
+    <h3>Translations</h3>
+    <ul>
+        
+        <li><a href="/dtdocs/module-reference/utility-modules/shared/tagging/">
+            English: tagging
+        </a></li>
+        
+        <li><a href="/dtdocs/de/module-reference/utility-modules/shared/tagging/">
+            German: Verschlagwortung
+        </a></li>
+        
+        <li><a href="/dtdocs/eo/module-reference/utility-modules/shared/tagging/">
+            Esperanto: etikedado
+        </a></li>
+        
+        <li><a href="/dtdocs/es/module-reference/utility-modules/shared/tagging/">
+            Espanol: etiquetado
+        </a></li>
+        
+        <li><a href="/dtdocs/it/module-reference/utility-modules/shared/tagging/">
+            Italian: etichettatura
+        </a></li>
+        
+        <li><a href="/dtdocs/uk/module-reference/utility-modules/shared/tagging/">
+            Ukrainian: теги
+        </a></li>
+        
+    </ul>
+    
+</article>
+
+<div class="prev-next row">
+    <div class="col-6">
+    
+	<a href="/dtdocs/pt-br/special-topics/translating/" class="next">&lt; traduzindo dtdocs</a>
+	
+    </div>
+    <div class="col-6">
+    
+    </div>
+</div>
+
+
+
+      </div>
+	    </div>
+
+            
+
+        </div>
+
+
+    </body>
+</html>
+
+<script>
+(function($) {
+  
+
+  $.fn.scrollToMiddle = function(options) {
+    var settings = $.extend({
+        duration: 0
+    }, options );
+
+    return this.each(function() {
+      var $el = $(this);
+      var elOffset = $el.offset().top;
+      var elHeight = $el.height();
+      var windowHeight = $(window).height();
+      var offset;
+      if (elHeight < windowHeight) {
+        offset = elOffset - ((windowHeight / 2) - (elHeight / 2));
+      }
+      else {
+        offset = elOffset;
+      }
+      $('.navigation').scrollTop(offset);
+    });
+  };
+}(jQuery));
+
+$('.navigation').css('opacity', '0');
+ $(document).ready(function(){
+     $('.parent ul').hide();
+     $('.navigation').css('opacity', 1.0);
+     $('.active').parents('ul').show();
+     $('.active').siblings('ul').show();
+     $('.active').children('i.toggle').removeClass("fa-plus-squre").addClass("fa-minus-square-o");
+     $('.active').parents('li').children('.toggle').removeClass("fa-plus-square").addClass("fa-minus-square-o");
+     $('.active').scrollToMiddle();
+
+     $('.toggle').on('click', function (e) {
+       e.stopPropagation();
+       $(this).siblings('ul').slideToggle();
+
+       if($(this).hasClass("fa-plus-square")) {
+           $(this).addClass("fa-minus-square-o");
+           $(this).removeClass("fa-plus-square");
+       }
+       else {
+           $(this).addClass("fa-plus-square");
+           $(this).removeClass("fa-minus-square-o");
+       }
+     });
+ });
+
+</script>
+

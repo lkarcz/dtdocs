@@ -1,0 +1,675 @@
+<!doctype html>
+<html lang="pt-br">
+    <head>
+      <meta charset="utf-8">
+<meta http-equiv="x-ua-compatible" content="ie=edge">
+<title>darktable 3.6 user manual - exportar</title>
+<meta name="description" content="">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+
+
+
+
+
+
+
+      <link rel="stylesheet" href="/dtdocs/css/style.min.0b9ee61b5ab5faa3c51fd0bbc0aea89a51f75f4945f6e6be8bea2f0095b74633.css">
+      
+
+<script src="/dtdocs/js/jquery.js"></script>
+<script src="/dtdocs/js/popper.js" type="module"></script>
+<script src="/dtdocs/js/bootstrap.js"></script>
+<script src="/dtdocs/js/lunr.js"></script>
+<script src="/dtdocs/js/app.js"></script>
+
+
+    </head>
+    <body>
+        
+
+        <header class="navbar navbar-expand-lg sticky-top  navbar-dark bg-dark">
+   <a class="navbar-brand" href="/dtdocs" rel="home" title="darktable 3.6 user manual">
+	darktable 3.6 user manual
+    </a>
+    <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <div class="collapse navbar-collapse" id="navbarSupportedContent">
+        <ul class="navbar-nav ml-auto">
+	    
+	      <li class="nav-item dropdown" aria-describedby="language-picker-description">
+		   <p class="sr-only" id="language-picker-description"></p>
+		   <a class="nav-link dropdown-toggle" href="#" data-toggle="dropdown" role="button" aria-haspopup="true" aria-expanded="false">
+             <img src="https://darktable-org.github.io/dtdocs//language-icons/icon20x24px-exported-transparent.png" alt="Language Icon" height="20" class="translation-icon"/>
+		     <span>Translations</span>
+		   </a>
+		   <div class="dropdown-menu dropdonw-trans" role="listbox">
+		      <a class="dropdown-item" aria-selected="true" hreflang="pt-br" role="option" lang="pt-br" href="https://darktable-org.github.io/dtdocs/pt-br/module-reference/utility-modules/shared/export/">Portuguese</a>
+		        
+		      <a class="dropdown-item" hreflang="en-us" role="option" lang="en-us" href="https://darktable-org.github.io/dtdocs/module-reference/utility-modules/shared/export/">English</a>
+		    
+		      <a class="dropdown-item" hreflang="de" role="option" lang="de" href="https://darktable-org.github.io/dtdocs/de/module-reference/utility-modules/shared/export/">German</a>
+		    
+		      <a class="dropdown-item" hreflang="es" role="option" lang="es" href="https://darktable-org.github.io/dtdocs/es/module-reference/utility-modules/shared/export/">Espanol</a>
+		    
+		      <a class="dropdown-item" hreflang="it" role="option" lang="it" href="https://darktable-org.github.io/dtdocs/it/module-reference/utility-modules/shared/export/">Italian</a>
+		    
+		      <a class="dropdown-item" hreflang="uk" role="option" lang="uk" href="https://darktable-org.github.io/dtdocs/uk/module-reference/utility-modules/shared/export/">Ukrainian</a>
+		    
+		   </div>
+	       </li>
+	    
+	</ul>
+        <ul>
+           <form class="form-inline my-2 my-lg-0">
+                <input id="search-input" class="form-control mr-sm-2" type="search" placeholder="Search" autocomplete="off" aria-label="Search">
+           </form>
+        </ul>
+
+
+    </div>
+</header>
+
+<div id="search-results" class="search-results">
+</div>
+
+
+        <div class="container-fluid">
+	    <div class="row">
+		<nav class="navigation col-sm-12 order-sm-12 col-md-3 order-md-1">
+		    <ul>
+   <li class="parent">
+      <i class="fa fa-plus-square toggle"></i>
+   
+
+      <a href="/dtdocs/pt-br/print/" class="">
+          Impressão
+      </a>
+
+   <ul>
+   <li>
+      <i class="no-toggle"></i>
+   
+
+      <a href="/dtdocs/pt-br/print/overview/" class="">
+          visão geral
+      </a>
+
+   </li>
+   
+   <li>
+      <i class="no-toggle"></i>
+   
+
+      <a href="/dtdocs/pt-br/print/print-view-layout/" class="">
+          layout de visualização de impressão
+      </a>
+
+   </li>
+   </ul>
+   </li>
+   
+   <li class="parent">
+      <i class="fa fa-plus-square toggle"></i>
+   
+
+      <a href="/dtdocs/pt-br/lua/" class="">
+          Scripting com Lua
+      </a>
+
+   <ul></ul>
+   </li>
+   
+   <li class="parent">
+      <i class="fa fa-plus-square toggle"></i>
+   
+
+      <a href="/dtdocs/pt-br/guides-tutorials/" class="">
+          Guias e Tutoriais
+      </a>
+
+   <ul>
+   <li>
+      <i class="no-toggle"></i>
+   
+
+      <a href="/dtdocs/pt-br/guides-tutorials/monochrome/" class="">
+          desenvolver imagens monocromáticas
+      </a>
+
+   </li>
+   
+   <li>
+      <i class="no-toggle"></i>
+   
+
+      <a href="/dtdocs/pt-br/guides-tutorials/other-resources/" class="">
+          outros recursos
+      </a>
+
+   </li>
+   </ul>
+   </li>
+   
+   <li class="parent">
+      <i class="fa fa-plus-square toggle"></i>
+   
+
+      <a href="/dtdocs/pt-br/darkroom/" class="">
+          Darkrooms
+      </a>
+
+   <ul>
+   <li>
+      <i class="no-toggle"></i>
+   
+
+      <a href="/dtdocs/pt-br/darkroom/processing-modules/module-header/" class="">
+          cabeçalho de módulo
+      </a>
+
+   </li>
+   
+   <li class="parent">
+      <i class="fa fa-plus-square toggle"></i>
+   
+
+      <a href="/dtdocs/pt-br/darkroom/organization/" class="">
+          organização
+      </a>
+
+   <ul>
+   <li>
+      <i class="no-toggle"></i>
+   
+
+      <a href="/dtdocs/pt-br/darkroom/organization/overview/" class="">
+          visão geral
+      </a>
+
+   </li>
+   
+   <li>
+      <i class="no-toggle"></i>
+   
+
+      <a href="/dtdocs/pt-br/darkroom/organization/quick-access-panel/" class="">
+          painel de acesso rápido
+      </a>
+
+   </li>
+   </ul>
+   </li>
+   </ul>
+   </li>
+   
+   <li class="parent">
+      <i class="fa fa-plus-square toggle"></i>
+   
+
+      <a href="/dtdocs/pt-br/module-reference/" class="">
+          Module-references
+      </a>
+
+   <ul>
+   <li>
+      <i class="no-toggle"></i>
+   
+
+      <a href="/dtdocs/pt-br/module-reference/processing-modules/contrast-brightness-saturation/" class="">
+          contraste brilho saturação
+      </a>
+
+   </li>
+   
+   <li>
+      <i class="no-toggle"></i>
+   
+
+      <a href="/dtdocs/pt-br/module-reference/processing-modules/hot-pixels/" class="">
+          pixels quentes
+      </a>
+
+   </li>
+   </ul>
+   </li>
+   
+   <li class="parent">
+      <i class="fa fa-plus-square toggle"></i>
+   
+
+      <a href="/dtdocs/pt-br/special-topics/" class="">
+          Special-topics
+      </a>
+
+   <ul>
+   <li>
+      <i class="no-toggle"></i>
+   
+
+      <a href="/dtdocs/pt-br/special-topics/program-invocation/darktable-generate-cache/" class="">
+          darktable-generate-cache
+      </a>
+
+   </li>
+   
+   <li class="parent">
+      <i class="fa fa-plus-square toggle"></i>
+   
+
+      <a href="/dtdocs/pt-br/special-topics/opencl/" class="">
+          opencl
+      </a>
+
+   <ul>
+   <li>
+      <i class="no-toggle"></i>
+   
+
+      <a href="/dtdocs/pt-br/special-topics/opencl/activate-opencl/" class="">
+          ativando opencl no darktable
+      </a>
+
+   </li>
+   
+   <li>
+      <i class="no-toggle"></i>
+   
+
+      <a href="/dtdocs/pt-br/special-topics/opencl/setting-up/" class="">
+          configurar opencl
+      </a>
+
+   </li>
+   
+   <li>
+      <i class="no-toggle"></i>
+   
+
+      <a href="/dtdocs/pt-br/special-topics/opencl/problems-solutions/" class="">
+          possíveis problemas e soluções
+      </a>
+
+   </li>
+   
+   <li>
+      <i class="no-toggle"></i>
+   
+
+      <a href="/dtdocs/pt-br/special-topics/opencl/amd-ati/" class="">
+          dispositivos amd/ati
+      </a>
+
+   </li>
+   
+   <li>
+      <i class="no-toggle"></i>
+   
+
+      <a href="/dtdocs/pt-br/special-topics/opencl/still-doesnt-work/" class="">
+          opencl ainda não funciona para mim
+      </a>
+
+   </li>
+   </ul>
+   </li>
+   
+   <li>
+      <i class="no-toggle"></i>
+   
+
+      <a href="/dtdocs/pt-br/special-topics/program-invocation/darktable-cltest/" class="">
+          darktable-cltest
+      </a>
+
+   </li>
+   
+   <li>
+      <i class="no-toggle"></i>
+   
+
+      <a href="/dtdocs/pt-br/special-topics/module-order/" class="">
+          ordem padrão dos módulos
+      </a>
+
+   </li>
+   
+   <li>
+      <i class="no-toggle"></i>
+   
+
+      <a href="/dtdocs/pt-br/special-topics/contributing/" class="">
+          contribuindo para o dtdocs
+      </a>
+
+   </li>
+   
+   <li>
+      <i class="no-toggle"></i>
+   
+
+      <a href="/dtdocs/pt-br/special-topics/translating/" class="">
+          traduzindo dtdocs
+      </a>
+
+   </li>
+   </ul>
+   </li>
+   </ul>
+
+		</nav>
+		<div class="content col-sm-12 order-sm-1 col-md-9 mx-md-auto order-md-12">
+		    
+
+
+
+<div class="crumbs">
+    <span class="crumb">
+	
+
+
+<a href='/dtdocs/pt-br/'>darktable 3.6 user manual</a> / <a href='/dtdocs/pt-br/module-reference/'>Module-references</a> / <a href='/dtdocs/pt-br/module-reference/utility-modules/shared/'>compartilhado</a> / exportar
+    </span>
+</div>
+
+<div class="prev-next row">
+    <div class="col-6">
+    
+	<a href="/dtdocs/pt-br/special-topics/translating/" class="next">&lt; traduzindo dtdocs</a>
+	
+    </div>
+    <div class="col-6">
+    
+    </div>
+</div>
+
+
+<article role="main">
+
+    <h1 class="title">
+        exportar
+    </h1>
+
+    
+
+    <p>Exportar imagens selecionadas.</p>
+<p>Quando usado na visualização da sala escura, a imagem editada no momento será exportada se nenhuma outra imagem for selecionada na tira de filme.</p>
+<p>Os arquivos podem ser exportados para um arquivo em disco, e-mail, vários locais de armazenamento online, um álbum da web ou um modelo de livro.</p>
+<h1 id="controles-de-módulo"><a href="#controles-de-m%c3%b3dulo">🔗</a>controles de módulo</h1>
+<h2 id="opções-de-armazenamento"><a href="#op%c3%a7%c3%b5es-de-armazenamento">🔗</a>opções de armazenamento</h2>
+<dl>
+<dt>local de armazenamento</dt>
+<dd>O tipo de local para armazenar as imagens selecionadas. Várias formas diferentes são implementados, incluindo arquivo em disco, modelo de livro LaTeX e vários álbuns da web. Dependendo do destino selecionado, você será solicitado a fornecer informações adicionais, como nomes de arquivos ou nome de conta e senha.</dd>
+<dt>modelo de nome de arquivo</dt>
+<dd>Defina a pasta e o arquivo para o qual a imagem será exportada. Isso pode ser gerado automaticamente usando várias variáveis predefinidas. Consulte a seção [variáveis] (../../../special-topics/variables.md) para obter detalhes.</dd>
+<dt>seletor de diretório de saída</dt>
+<dd>O botão ao lado da entrada do modelo de nome de arquivo abre uma caixa de diálogo para selecionar o diretório pai para exportação.</dd>
+<dt>em conflito</dt>
+<dd>Escolha o que fazer se o nome do arquivo gerado entrar em conflito com um arquivo existente na exportação:</dd>
+<dd>
+<ul>
+<li><em>criar nome de arquivo exclusivo</em>: Escolha automaticamente um novo nome de arquivo exclusivo anexando um número inteiro ao nome do arquivo conflitante.</li>
+</ul>
+</dd>
+<dd>
+<ul>
+<li><em>sobrescrever</em>: sobrescreve automaticamente os arquivos existentes. Esta opção apresentará uma caixa de diálogo de confirmação para protegê-lo da perda acidental de dados - você pode desativar isso em [preferências&gt; segurança&gt; perguntar antes de exportar no modo de substituição] (../../../preferences-settings/security.md). _ ** Nota: ** Esta caixa de diálogo não é apresentada por arquivo, mas como uma confirmação única antes do início do trabalho de exportação.</li>
+</ul>
+</dd>
+<dd>
+<ul>
+<li><em>pular</em>: Não exportar imagens onde o nome do arquivo de destino já existe.</li>
+</ul>
+</dd>
+</dl>
+<h2 id="opções-de-formato"><a href="#op%c3%a7%c3%b5es-de-formato">🔗</a>opções de formato</h2>
+<dl>
+<dt>formato de arquivo</dt>
+<dd>Escolha o formato de arquivo para a imagem exportada. Opções adicionais aparecerão (abaixo) dependendo do formato selecionado.</dd>
+<dt>quality</dt>
+<dd>The quality of the exported file. Higher values lead to larger file sizes. The default quality (95) is a good setting for very high quality exports (e.g. for archiving or printing purposes). If you need a good compromise between size and quality (e.g. for online image display or uploads) you should consider a value of “90” instead.</dd>
+<dt>profundidade de bits</dt>
+<dd>O número de bits usados para cada canal de cor. Mais bits significa menos posterização/faixas de cores.</dd>
+<dt>compressão</dt>
+<dd>O tipo de compactação a ser usado.</dd>
+<dt>nível de compressão</dt>
+<dd>Para formatos de exportação onde <em>compressão</em> pode ser especificada, o <em>nível de compressão</em> especifica quanta compressão aplicar. Quanto mais alto o nível, mais os dados serão compactados, ao custo de mais ciclos de CPU.</dd>
+<dt>imagem p&amp;b</dt>
+<dd>Para o formato de exportação TIFF, é possível salvar uma imagem monocromática. Esta configuração controla se o arquivo resultante codifica os tons de cinza como canais RGB separados ou como um único canal em tons de cinza. A última opção resultará em arquivos menores.</dd>
+</dl>
+<h2 id="opções-globais"><a href="#op%c3%a7%c3%b5es-globais">🔗</a>opções globais</h2>
+<dl>
+<dt>definir o tamanho</dt>
+<dd>Escolha como medir o tamanho máximo de sua imagem exportada</dd>
+<dd>
+<ul>
+<li>_em pixels (para arquivo) _: Insira a largura e altura máximas em pixels.</li>
+</ul>
+</dd>
+<dd>
+<ul>
+<li>_em cm (para impressão) _: Insira a largura e altura máximas em cm e defina o dpi da imagem. O tamanho equivalente em pixels será calculado automaticamente.</li>
+</ul>
+</dd>
+<dd>
+<ul>
+<li>_em polegadas (para impressão) _: Insira a largura e altura máximas em polegadas e defina o dpi da imagem. O tamanho equivalente em pixels será calculado automaticamente.</li>
+</ul>
+</dd>
+<dd>
+<ul>
+<li>_por escala (para arquivo) _: Insira um multiplicador para especificar em quanto a imagem exportada deve ser redimensionada em comparação com a imagem de entrada. Por exemplo, inserir um valor de 0,5 resultará em uma imagem de saída com metade da largura e altura (em pixels) da imagem original.</li>
+</ul>
+</dd>
+<dt>dpi</dt>
+<dd>Se unidades de cm ou polegadas forem escolhidas, defina o dpi da imagem de saída. O dpi também será armazenado nos dados Exif da imagem exportada. Será definido automaticamente para 300 se &ldquo;em pixels&rdquo; ou &ldquo;em escala&rdquo; for escolhido.</dd>
+<dt>tamanho máximo</dt>
+<dd>Defina a largura e altura máximas das imagens exportadas em pixels, cm ou polegadas (dependendo da unidade selecionada) - zero significa que nenhuma restrição será definida nessa dimensão. As imagens exportadas serão restringidas de modo a não exceder nenhum desses valores, mantendo a proporção correta. Defina ambos como zero para exportar com as dimensões originais (após o corte). Se os valores inseridos excederem as dimensões originais, o darktable exportará com as dimensões originais ou aumentará a imagem, dependendo do parâmetro &ldquo;permitir aumento da escala&rdquo;.</dd>
+<dt>allow upscaling</dt>
+<dd>Set to “yes” to perform an upscaling step if the user-defined maximum width and height exceed the original dimensions of the image. If set to “no” the exported image&rsquo;s dimensions will not exceed the dimensions of the original image (after cropping).</dd>
+<dt>reamostragem de alta qualidade</dt>
+<dd>Defina como &lsquo;sim&rsquo; para realizar uma reamostragem de alta qualidade na imagem. A imagem será processada em resolução total e reduzida apenas no final. Isso às vezes pode resultar em melhor qualidade, mas sempre será mais lento.</dd>
+<dt>profile</dt>
+<dd>The output color profile. Select “image settings” if you want the settings in the <a href="../../processing-modules/output-color-profile.md"><em>output color profile</em></a> module of the individual images to be respected.</dd>
+<dt>intenção</dt>
+<dd>Esta opção permite definir a intenção - a maneira como o darktable lidará com as cores fora da gama. Veja <a href="../../../special-topics/color-management/rendering-intent">tentativa de renderização</a> para uma descrição mais detalhada das opções disponíveis.</dd>
+<dt>estilo</dt>
+<dd>Escolha um [estilo] (../lighttable/styles.md) que o darktable combinará com a pilha de históricos existente para gerar a imagem de saída. Esses itens de histórico são adicionados apenas temporariamente - a pilha de histórico original não é sobrescrita. Você pode usar este recurso para adicionar etapas de processamento e parâmetros que deseja aplicar especificamente às imagens antes da exportação. Por exemplo, você pode definir um estilo que adiciona um nível mais forte de nitidez ao produzir arquivos JPEG reduzidos para a Internet ou adiciona um certo nível de compensação de exposição a todas as imagens de saída.</dd>
+<dt>modo</dt>
+<dd>Ao aplicar um estilo durante a exportação, esta opção define se os itens da pilha de histórico desse estilo substituem a pilha de histórico original da imagem ou são anexados a ela. Tecnicamente falando, no modo anexo, os itens da pilha de histórico do estilo constituirão instâncias separadas dos respectivos módulos em cima de quaisquer outros existentes (ver também <a href="../../../darkroom/processing-modules/multiple-instances.md">instâncias múltiplas</a>). Como consequência, a pilha de histórico original permanecerá em vigor com os novos itens sendo aplicados adicionalmente. Dessa forma, você pode aplicar um ajuste geral (por exemplo, exposição) a uma série de imagens exportadas, respeitando as configurações de cada imagem individual.</dd>
+<dt>exportar</dt>
+<dd>Pressione este botão para iniciar um trabalho em segundo plano para exportar todas as imagens selecionadas. Uma barra na parte inferior do painel esquerdo exibe o andamento do trabalho de exportação. Além disso, uma mensagem de notificação aparece informando a conclusão de cada exportação individual. Você pode clicar no pop-up para fazê-lo desaparecer e pode abortar o trabalho de exportação clicando no ícone &ldquo;x&rdquo; localizado próximo à barra de progresso.</dd>
+</dl>
+<h1 id="preferências-de-metadados"><a href="#prefer%c3%aancias-de-metadados">🔗</a>preferências de metadados</h1>
+<p>The “preferences…” option in the presets menu brings up a dialog where you can configure what metadata to include in exported files:</p>
+<p>
+
+
+
+
+
+
+
+
+  
+    
+  
+
+  
+
+  
+
+  
+
+  
+
+<a href="/dtdocs/module-reference/utility-modules/shared/export/metadata-config.png"><img src="/dtdocs/module-reference/utility-modules/shared/export/metadata-config.png" alt="configuração dos metadados"   /></a>
+
+</p>
+<p>Os parâmetros inseridos nesta caixa de diálogo são salvos junto com outros parâmetros de exportação para predefinições do usuário e os últimos valores inseridos são retidos quando o darktable é fechado.</p>
+<h2 id="configurações-gerais"><a href="#configura%c3%a7%c3%b5es-gerais">🔗</a>configurações gerais</h2>
+<p>O lado esquerdo desta caixa de diálogo permite que você escolha quais grupos de metadados devem ser exportados com a imagem. As seguintes opções estão disponíveis:</p>
+<dl>
+<dt>dados exif</dt>
+<dd>Exportar os dados Exif da imagem de origem.</dd>
+<dt>metadados</dt>
+<dd>Exporta metadados definidos no módulo [editor de metadados] (../shared/metadata-editor.md). Os campos de metadados marcados como <em>privado</em> ou <em>oculto</em> não serão exportados.</dd>
+<dt>geoetiquetas</dt>
+<dd>Exportar geoetiquetas.</dd>
+<dt>etiquetas</dt>
+<dd>Exporta etiquetas criadas no módulo [etiquetar](../shared/ tagging.md) (para <code>Xmp.dc.Subject</code>). Três opções adicionais também podem ser selecionadas:</dd>
+<dd><ul>
+<li><em>etiquetas privadas</em>: Exportar etiquetas privadas</li>
+</ul>
+</dd>
+<dd><ul>
+<li><em>sinônimos</em>: Exportar sinônimos de etiquetas</li>
+</ul>
+</dd>
+<dd><ul>
+<li>_omitir hierarquia _: exportar apenas a última parte das tags hierárquicas</li>
+</ul>
+</dd>
+<dt>etiquetas hierárquicas</dt>
+<dd>Exportar tags hierárquicas (para <code>Xmp.lr.Hierarchical Subject</code>)</dd>
+<dt>histórico de desenvolvimento</dt>
+<dd>Exporte todo o histórico de desenvolvimento (pilha de histórico e formas) onde houver suporte (por exemplo, JPEG, JPEG2000, TIFF). O histórico de desenvolvimento será armazenado como tags XMP no arquivo de saída. Essas informações podem ser usadas posteriormente para reconstruir os parâmetros e configurações que foram usados para produzir a imagem exportada.</dd>
+</dl>
+<hr>
+<p>** Atenção: ** por vários motivos, a incorporação de tags XMP em arquivos de saída pode falhar sem aviso prévio, por exemplo, se certos limites de tamanho forem excedidos. Portanto, os usuários são aconselhados a não confiar neste recurso para sua estratégia de backup. Para fazer backup de seus dados, sempre certifique-se de salvar seu arquivo de entrada (bruto), bem como todos os arquivos auxiliares XMP do darktable.</p>
+<hr>
+<h2 id="configurações-por-metadados"><a href="#configura%c3%a7%c3%b5es-por-metadados">🔗</a>configurações por metadados</h2>
+<p>O lado direito desta caixa de diálogo permite definir fórmulas para preencher os metadados da imagem. As fórmulas definidas aqui têm prioridade sobre as configurações no lado esquerdo da caixa de diálogo. A primeira coluna identifica a entrada a ser editada. A segunda coluna permite definir como calcular o valor dessa entrada de metadados usando uma fórmula.</p>
+<p>Veja a seção <a href="../../../special-topics/variables.md">variáveis</a> para detalhes das variáveis que você pode usar em sua fórmula de metadados. Pressione Enter para validar a fórmula. Deixe a fórmula vazia para evitar que uma determinada entrada de metadados seja exportada (<code>Exif.GPSInfo.GPSVersionID</code> no exemplo acima).</p>
+<p>Use the “&ndash;” icon to remove a metadata entry from the list and the “+” icon to add a new one from a predefined list of available metadata tags.</p>
+<p>Clique no botão &ldquo;adicionar&rdquo; para adicionar uma entrada de metadados à lista.</p>
+<p>As fórmulas permitem que você defina virtualmente todos os metadados que precisa para qualificar suas imagens na marcação e exportar os valores nas tags XMP ou IPTC de sua escolha. As etiquetas exportadas podem ser diferentes de uma exportação para a outra, dependendo do destino das imagens. Marcas e categorias são exibidas separadamente nas informações da imagem.</p>
+<p><em>Lembre-se de que uma etiqueta configurada como uma categoria nunca é exportada.</em></p>
+<h2 id="tips"><a href="#tips">🔗</a>tips</h2>
+<ul>
+<li>
+<p>To prevent a specific metadata field from being exported, add it to the list and leave the formula empty.</p>
+</li>
+<li>
+<p>To force a specific exif metadata field to be exported when exif export is disabled, add it to the list and enter <code>=</code> into the formula.</p>
+</li>
+</ul>
+<h2 id="exemplos"><a href="#exemplos">🔗</a>exemplos</h2>
+<dl>
+<dt>exemplo 1</dt>
+<dd>Uma etiqueta de primeiro nível chamada locais é definida como uma categoria e é seguida por quatro níveis de informação (ou palavras-chave): país, região, cidade e local (por exemplo, <code>locais|França|Nord|Lille|rue Nationale</code>). Cada nível pode ser recuperado (quando é definido) por uma das variáveis <code>$(CATEGORY0(places))</code>, <code>$(CATEGORY1(places))</code>, <code>$(CATEGORY2(places))</code> e <code>$(CATEGORY3(places))</code>. Neste exemplo, os valores retornados são &ldquo;França&rdquo;, &ldquo;Nord&rdquo;, &ldquo;Lille&rdquo; e &ldquo;rue Nationale&rdquo;, respectivamente. Essas palavras-chave também podem ser obtidas como etiquetas simples usando a variável <code>$(TAGS)</code>. O último nível de palavra-chave definido (a folha) é exibido em [informações da imagem] (../shared/image-information.md), aqui &ldquo;rue Nationale&rdquo;.</dd>
+<dt>exemplo 2</dt>
+<dd>Uma etiqueta de primeiro nível chamada criador é seguida pelo nome do fotógrafo, ambos definidos como categorias: <code>creator|firstname lastname</code>. A fórmula copyrights (<code>$(YEAR) $(CATEGORY0(creator))</code>) constrói o texto associado aos direitos de imagem. Aqui, <a href="/dtdocs/pt-br/module-reference/utility-modules/shared/image-information/">informações da imagem</a> exibe &ldquo;criador: nome sobrenome&rdquo; como categorias. Nem o criador nem o &ldquo;nome e sobrenome&rdquo; aparecem na lista de etiquetas e não são exportados como etiquetas simples.</dd>
+</dl>
+<hr>
+<p><strong>Observação:</strong> a marcação não é apropriada para definir metadados de texto livre, como um título ou uma descrição, que podem ser específicos para cada imagem. Use o <a href="/dtdocs/pt-br/module-reference/utility-modules/shared/metadata-editor/">editor de metadados</a> para este tipo de informação.</p>
+<hr>
+
+
+    
+    <h3>Translations</h3>
+    <ul>
+        
+        <li><a href="/dtdocs/module-reference/utility-modules/shared/export/">
+            English: export
+        </a></li>
+        
+        <li><a href="/dtdocs/de/module-reference/utility-modules/shared/export/">
+            German: Exportieren
+        </a></li>
+        
+        <li><a href="/dtdocs/es/module-reference/utility-modules/shared/export/">
+            Espanol: exportar
+        </a></li>
+        
+        <li><a href="/dtdocs/it/module-reference/utility-modules/shared/export/">
+            Italian: esporta
+        </a></li>
+        
+        <li><a href="/dtdocs/uk/module-reference/utility-modules/shared/export/">
+            Ukrainian: експорт
+        </a></li>
+        
+    </ul>
+    
+</article>
+
+<div class="prev-next row">
+    <div class="col-6">
+    
+	<a href="/dtdocs/pt-br/special-topics/translating/" class="next">&lt; traduzindo dtdocs</a>
+	
+    </div>
+    <div class="col-6">
+    
+    </div>
+</div>
+
+
+
+      </div>
+	    </div>
+
+            
+
+        </div>
+
+
+    </body>
+</html>
+
+<script>
+(function($) {
+  
+
+  $.fn.scrollToMiddle = function(options) {
+    var settings = $.extend({
+        duration: 0
+    }, options );
+
+    return this.each(function() {
+      var $el = $(this);
+      var elOffset = $el.offset().top;
+      var elHeight = $el.height();
+      var windowHeight = $(window).height();
+      var offset;
+      if (elHeight < windowHeight) {
+        offset = elOffset - ((windowHeight / 2) - (elHeight / 2));
+      }
+      else {
+        offset = elOffset;
+      }
+      $('.navigation').scrollTop(offset);
+    });
+  };
+}(jQuery));
+
+$('.navigation').css('opacity', '0');
+ $(document).ready(function(){
+     $('.parent ul').hide();
+     $('.navigation').css('opacity', 1.0);
+     $('.active').parents('ul').show();
+     $('.active').siblings('ul').show();
+     $('.active').children('i.toggle').removeClass("fa-plus-squre").addClass("fa-minus-square-o");
+     $('.active').parents('li').children('.toggle').removeClass("fa-plus-square").addClass("fa-minus-square-o");
+     $('.active').scrollToMiddle();
+
+     $('.toggle').on('click', function (e) {
+       e.stopPropagation();
+       $(this).siblings('ul').slideToggle();
+
+       if($(this).hasClass("fa-plus-square")) {
+           $(this).addClass("fa-minus-square-o");
+           $(this).removeClass("fa-plus-square");
+       }
+       else {
+           $(this).addClass("fa-plus-square");
+           $(this).removeClass("fa-minus-square-o");
+       }
+     });
+ });
+
+</script>
+

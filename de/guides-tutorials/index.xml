@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Leitfaden &amp; Lernprogramme on darktable 3.6 user manual</title>
+    <link>https://darktable-org.github.io/dtdocs/de/guides-tutorials/</link>
+    <description>Recent content in Leitfaden &amp; Lernprogramme on darktable 3.6 user manual</description>
+    <generator>Hugo -- gohugo.io</generator><atom:link href="https://darktable-org.github.io/dtdocs/de/guides-tutorials/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Bearbeitung von Monochrom Bildern</title>
+      <link>https://darktable-org.github.io/dtdocs/de/guides-tutorials/monochrome/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      
+      <guid>https://darktable-org.github.io/dtdocs/de/guides-tutorials/monochrome/</guid>
+      <description>Die Fotografie hat eine lange Geschichte mit der Erstellung von monochromen Bildern, und viele erfreuen sich immer noch an diesem Aspekt der Fotografie. Während es gewisse spezialisierte/modifizierte Kameras mit einem echten Monochrom-Sensor gibt, nutzen die meisten eine reguläre Kamera, nehmen ein -Farbbild auf und transformieren dieses während der Nachbearbeitung.
+There are two main approaches to this conversion:
+  Einen physikalischen Ansatz, wo wir versuchen zu simulieren wie eine silberbasierte fotografische Filmemulsion reagieren würde auf das Licht mit dem die Szene aufgenommen wurde.</description>
+    </item>
+    
+    <item>
+      <title>Andere Ressourcen</title>
+      <link>https://darktable-org.github.io/dtdocs/de/guides-tutorials/other-resources/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      
+      <guid>https://darktable-org.github.io/dtdocs/de/guides-tutorials/other-resources/</guid>
+      <description>Die offiziellen Plattformen um Informationen über darktable zu erhalten sind die Folgenden:
+  darktable.org
+  GitHub wiki
+  Die folgenden Artikel geben nützliche Hintergrund-Informationen über den auf Anzeige-bezogenen Arbeitsablauf von darktable:
+  darktable 3.0 for dummies in 3 modules
+  darktable 3.0 for dummies &amp;ndash; hardcore edition
+  darktable 3.0: RGB or Lab? Which modules? Help!
+  darktable&amp;rsquo;s filmic FAQ
+  Introducing color calibration module</description>
+    </item>
+    
+  </channel>
+</rss>

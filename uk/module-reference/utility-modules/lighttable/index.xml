@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>світлий стіл on darktable 3.6 user manual</title>
+    <link>https://darktable-org.github.io/dtdocs/uk/module-reference/utility-modules/lighttable/</link>
+    <description>Recent content in світлий стіл on darktable 3.6 user manual</description>
+    <generator>Hugo -- gohugo.io</generator><atom:link href="https://darktable-org.github.io/dtdocs/uk/module-reference/utility-modules/lighttable/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>lua scripts installer</title>
+      <link>https://darktable-org.github.io/dtdocs/uk/module-reference/utility-modules/lighttable/lua-scripts-installer/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      
+      <guid>https://darktable-org.github.io/dtdocs/uk/module-reference/utility-modules/lighttable/lua-scripts-installer/</guid>
+      <description>Цей модуль забезпечує інтерфейс для встановлення сценаріїв lua в darktable. При першому запуску інструкції відображаються в модулі.
+Його можна вимкнути, вибравши параметр у налаштування &amp;gt; опції lua.</description>
+    </item>
+    
+    <item>
+      <title>вибрати</title>
+      <link>https://darktable-org.github.io/dtdocs/uk/module-reference/utility-modules/lighttable/select/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      
+      <guid>https://darktable-org.github.io/dtdocs/uk/module-reference/utility-modules/lighttable/select/</guid>
+      <description>Вибирайте зображення на світловому столі відповідно до простих критеріїв.
+🔗елементи керування модулем  вибрати всі Вибирає всі зображення з поточної колекції. скасувати вибір Знімає вибір усіх зображень. інвертувати вибір Вибирає всі ті зображення з поточної колекції, які наразі не вибрано. вибрати плівку Вибирає всі зображення з поточної колекції, які знаходяться в тій же плівці, що й вибрані в даний час зображення. вибрати необроблені Вибирає всі зображення з поточної колекції, які ще не були оброблені.</description>
+    </item>
+    
+    <item>
+      <title>дії з вибраними зображеннями</title>
+      <link>https://darktable-org.github.io/dtdocs/uk/module-reference/utility-modules/lighttable/selected-image/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      
+      <guid>https://darktable-org.github.io/dtdocs/uk/module-reference/utility-modules/lighttable/selected-image/</guid>
+      <description>Виконує дії над зображеннями, які були вибрані в режимі світлого стола.
+🔗елементи керування модулем Елементи керування модулем розподілені по двох вкладках для роботи з файлами зображень та відповідними метаданими.
+🔗вкладка &amp;ldquo;зображення&amp;rdquo;  видалити Видаляє вибрані зображення з бібліотеки darktable, не видаляючи їх фізично. Видалені зображення більше не можна переглядати або редагувати в darktable, але файли зображень залишаються у файловій системі разом із файлами XMP. Оскільки darktable постійно оновлює файли XMP останньою історією обробки, ви можете повністю відновити свою роботу пізніше, повторно імпортувавши зображення.</description>
+    </item>
+    
+    <item>
+      <title>стилі</title>
+      <link>https://darktable-org.github.io/dtdocs/uk/module-reference/utility-modules/lighttable/styles/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      
+      <guid>https://darktable-org.github.io/dtdocs/uk/module-reference/utility-modules/lighttable/styles/</guid>
+      <description>Створює іменовані стилі із стеку історії змін вибраних зображень та застосовує стилі до вибраних зображень.
+Стилі можна створити на цій панелі або в модулі історія в темній кімнаті.
+У модулі відображається список усіх доступних стилів. Поле пошуку над списком дозволяє знайти стиль за іменем або описом. Цей модуль також дозволяє редагувати та видаляти стилі.
+Двічі клікніть на імені стилю, щоб застосувати цей стиль до всіх вибраних зображень. Стиль також можна застосувати до всіх вибраних зображень, натиснувши призначений йому клавіатурний прискорювачу (див.</description>
+    </item>
+    
+    <item>
+      <title>шкала часу</title>
+      <link>https://darktable-org.github.io/dtdocs/uk/module-reference/utility-modules/lighttable/timeline/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      
+      <guid>https://darktable-org.github.io/dtdocs/uk/module-reference/utility-modules/lighttable/timeline/</guid>
+      <description>Переглядайте свої зображення за датою/часом їх створення.
+  У розкладці менеджера файлів режиму світлого стола ви можете показати/приховати модуль шкали часу на нижній панелі за допомогою комбінації клавіш Ctrl+F.
+В шкалі часу ви можете показати наступну та попередню дату, прокручуючи мишу; Ctrl+прокрутка для збільшення/зменшення масштабу шкали.
+Ви також можете використовувати шкалу часу для вибору зображень за діапазоном дат, клікнувши та перетягуючи мишу.</description>
+    </item>
+    
+    <item>
+      <title>імпорт</title>
+      <link>https://darktable-org.github.io/dtdocs/uk/module-reference/utility-modules/lighttable/import/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      
+      <guid>https://darktable-org.github.io/dtdocs/uk/module-reference/utility-modules/lighttable/import/</guid>
+      <description>Додає зображення до бібліотеки darktable, з можливістю за бажанням скопіювати їх з іншого місця у файловій системі або з підключеної камери.
+Докладнішу інформацію див. у розділі підтримувані формати файлів.
+🔗елементи керування модулем Наступні кнопки відображаються в інтерфейсі модуля за замовчуванням:
+ додати до бібліотеки Додає наявні зображення до бібліотеки darktable без копіювання чи переміщення файлів. копіювати й імпортувати Створює копії зображень із файлової системи, а потім додає ці копії до бібліотеки darktable.</description>
+    </item>
+    
+    <item>
+      <title>історія змін</title>
+      <link>https://darktable-org.github.io/dtdocs/uk/module-reference/utility-modules/lighttable/history-stack/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      
+      <guid>https://darktable-org.github.io/dtdocs/uk/module-reference/utility-modules/lighttable/history-stack/</guid>
+      <description>Маніпуляції стеком історії змін одного або кількох вибраних зображень.
+🔗елементи керування модулем  вибірково копіювати&amp;hellip; Копіювати частини стека історії з вибраного зображення. З&amp;rsquo;явиться діалогове вікно, в якому ви можете вибрати елементи для копіювання зі стеку історії. Якщо вибрано більше одного зображення, стек історії береться із зображення, яке було вибрано першим. Двічі клікніть на елементі історії змін, щоб скопіювати лише цей елемент і негайно закрити діалогове вікно. копіювати Копіювати повний стек історії з вибраного зображення.</description>
+    </item>
+    
+  </channel>
+</rss>

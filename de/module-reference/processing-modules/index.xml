@@ -1,0 +1,824 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Bearbeitungsmodule on darktable 3.6 user manual</title>
+    <link>https://darktable-org.github.io/dtdocs/de/module-reference/processing-modules/</link>
+    <description>Recent content in Bearbeitungsmodule on darktable 3.6 user manual</description>
+    <generator>Hugo -- gohugo.io</generator><atom:link href="https://darktable-org.github.io/dtdocs/de/module-reference/processing-modules/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>3D LUT</title>
+      <link>https://darktable-org.github.io/dtdocs/de/module-reference/processing-modules/lut-3d/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      
+      <guid>https://darktable-org.github.io/dtdocs/de/module-reference/processing-modules/lut-3d/</guid>
+      <description>Transformiere RGB Werte mit einer 3D LUT Datei.
+Eine 3D LUT ist eine dreidimensionale Tabelle, die es ermöglicht, jeden RGB-Wert in einen anderen RGB-Wert zu transformieren. Dieser wird normalerweise für die Filmsimulation und Farbkorrektur verwendet wird.
+Das Modul akzeptiert .cube, .3dl, .png (haldclut) und .gmzDateien. Unkomprimierte 3D LUT-Daten werden weder in der Datenbank noch in der XMP-Datei gespeichert, sondern nur der Pfad der 3D LUT-Datei im Wurzel-Ordner. Das bedeutet, dass es wichtig ist, den 3D LUT Ordner zuverlässig zu sichern &amp;ndash; ein Bild mit seinen XMP&amp;rsquo;s zu teilen bringt nichts, solange der Empfänger nicht auch die gleichen 3D LUT Dateien in seinem 3D LUT Ordner hat.</description>
+    </item>
+    
+    <item>
+      <title>Astrofoto Entrauschen</title>
+      <link>https://darktable-org.github.io/dtdocs/de/module-reference/processing-modules/astrophoto-denoise/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      
+      <guid>https://darktable-org.github.io/dtdocs/de/module-reference/processing-modules/astrophoto-denoise/</guid>
+      <description>Entferne Bildrauschen und behalte die Struktur.
+Das wird erreicht durch Bilden eines Durchschnittswertes für jedes Pixels mit einigen umgebenden Pixeln im Bild. Der Wert eines solchen Pixels im Prozess der Durchschnittsbildung hängt von der Ähnlichkeit der benachbarten Pixel ab. Eine Fläche mit einer definierten Größe wird für die Bestimmung dieser Ähnlichkeit benutzt.
+Entrauschen ist ein speicherintensiver Prozess, es verlangsamt den Pixelpipe-Prozess beträchtlich. Es soll also erst spät im Arbeitsablauf gemacht werden.</description>
+    </item>
+    
+    <item>
+      <title>Ausgabe Farbprofil</title>
+      <link>https://darktable-org.github.io/dtdocs/de/module-reference/processing-modules/output-color-profile/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      
+      <guid>https://darktable-org.github.io/dtdocs/de/module-reference/processing-modules/output-color-profile/</guid>
+      <description>Dieses Modul verwaltet die Ausgabeprofile für den Export sowie die Rendering Intent, die beim Mapping zwischen den verschiedenen Farbräumen verwendet werden sollen.
+darktable comes with pre-defined profiles sRGB, Adobe RGB, XYZ and linear RGB. You can provide additional profiles by placing them in $DARKTABLE/share/darktable/color/out and $HOME/.config/darktable/color/out (where $DARKTABLE is the darktable installation directory and $HOME is your home directory).
+Das Ausgabefarbprofil kann auch im Modul Export definiert werden.
+🔗Moduleinstellungen  Ausgabebedingung Legt den Rendering Intent für Ausgabe/Export fest.</description>
+    </item>
+    
+    <item>
+      <title>Basiskurve</title>
+      <link>https://darktable-org.github.io/dtdocs/de/module-reference/processing-modules/base-curve/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      
+      <guid>https://darktable-org.github.io/dtdocs/de/module-reference/processing-modules/base-curve/</guid>
+      <description>Simuliere das JPEG, das die Kamera für das Bild erstellt mit der Basiskurve.
+In darktable gibt eine Anzahl Vorgaben für Basiskurven, die versuchen die Kurven der verschiedenen Kamera-Hersteller zu nachmachen. Diese Vorgabe werden automatisch angewendet nach der Hersteller ID aus den Exifdaten des Bildes. Es gibt auch Kamera-spezifische Vorgaben für diverse Modelle.
+Dieses Modul wird standardmäßig aktiviert, wenn in darktable-Voreinstellungen&amp;gt;Bearbeitung auf &amp;ldquo;Anzeige bezogen&amp;rdquo; gesetzt ist. Eine zweite Option in den Voreinstellungen erlaubt es dir zu wählen, ob darktable die Kamera-spezifische Basiskurve (falls vorhanden) oder die generische anwenden soll.</description>
+    </item>
+    
+    <item>
+      <title>Belichtung</title>
+      <link>https://darktable-org.github.io/dtdocs/de/module-reference/processing-modules/exposure/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      
+      <guid>https://darktable-org.github.io/dtdocs/de/module-reference/processing-modules/exposure/</guid>
+      <description>Erhöhe oder verkleinere die Gesamtbelichtung des Bildes.
+Dieses Modul hat zwei Arten der Bedienung:
+ Manuell setze die Belichtung, Schwarzpunkt und Abschneidewert manuell.  Automatisch (nur RAW) . ES nutzt eine Analyse des Histogramms um die Belichtung a^zu korrigieren. Darktable wählt automatisch die nötige Belichtungskompensation um die gewählte perzentile um den Zielwert (siehe unten die Definitionen). Dieser Modus eignet sich besonders, um eine große Anzahl Bilder zu korrigieren, um die gleiche Belichtung zu erreichen.</description>
+    </item>
+    
+    <item>
+      <title>Beschnitt</title>
+      <link>https://darktable-org.github.io/dtdocs/de/module-reference/processing-modules/crop/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      
+      <guid>https://darktable-org.github.io/dtdocs/de/module-reference/processing-modules/crop/</guid>
+      <description>Beschneide ein Bild mit Bildschirm-Linien.
+Dieses Modul erscheint später in der Pixelpipe als das Modul Zuschneiden und Drehen, was bedeutet, dass das gesamte Bild für Quellenbereiche im Modul Retusche zur Verfügung steht. Für die besten Resultate ist es das Beste das Modul Zuschneiden und Drehen für die Drehungen und Eckpositions-Korrekturen (falls nötig), um dann den letzten Schliff mit diesem Modul zu geben.
+Wenn immer dieses Moduls im Fokus ist, wird das unbeschnittene Bild mit überlagerten Griffen und Hilfslinien zum Beschneiden des Bildes angezeigt.</description>
+    </item>
+    
+    <item>
+      <title>Chromatische Aberrationen</title>
+      <link>https://darktable-org.github.io/dtdocs/de/module-reference/processing-modules/chromatic-aberrations/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      
+      <guid>https://darktable-org.github.io/dtdocs/de/module-reference/processing-modules/chromatic-aberrations/</guid>
+      <description>Mit diesem Modul können Sie chromatische Aberration korrigieren.
+Im Kontrast zum Modul RAW chromatische Aberrationen, verlangt dieses Modul keine RAW Daten als Eingabe.
+🔗Arbeitsablauf Um das beste Resultat zu erreichen, dann sollst du wie folgt vorgehen:
+ Schwäche die chromatischen Aberrationen so gut wie möglich ab im Modul Objektiv - Korrectur mit dem TCA Schieber. Erhöhe den Stärke-Schieber in diesem Modul, um den Effekt besser zu sehen. Erhöhe den Radius bis die chromatischen Aberrationen verschwinden.</description>
+    </item>
+    
+    <item>
+      <title>Dithering</title>
+      <link>https://darktable-org.github.io/dtdocs/de/module-reference/processing-modules/dithering/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      
+      <guid>https://darktable-org.github.io/dtdocs/de/module-reference/processing-modules/dithering/</guid>
+      <description>Dieses Modul eliminiert einige verbindende Artefakte, die aus der internen 32-bit Gleitkomma resultieren und verschiebt sie ins diskrete 8-bit oder 16-bit Anzeigeformat, um sie am Bildschirm anzuzeigen.
+Obwohl es nicht ein inhärentes Problem in irgendeinem der darktable Module ist, können gewisse Bearbeitungen können ein Zusammenballen verursachen, falls diese einen Helligkeitsverlauf produzieren. Um mögliche Artefakte zu mildern, solltest du in Betracht ziehen das Dithering zu aktivieren beim Gebrauch der Module Vignettierung oder Verlaufs-Filter.</description>
+    </item>
+    
+    <item>
+      <title>Drehung</title>
+      <link>https://darktable-org.github.io/dtdocs/de/module-reference/processing-modules/orientation/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      
+      <guid>https://darktable-org.github.io/dtdocs/de/module-reference/processing-modules/orientation/</guid>
+      <description>Drehe das Bild um 90 Grad.
+Das Modul ist standardmäßig eingeschaltet und die Orientierung wird automatisch anhand der Exif Daten gewählt.
+Die Drehung kann auch gesetzt werden Modul ausgewählte Bilder in der Ansicht Leuchttisch.
+🔗Moduleinstellungen  Drehe Mit Doppelklick auf das Label um die Drehung des Bildes zurückzusetzen. Gegen den Uhrzeigersinn Drehe das Bild um 90 Grad gegen den Uhrzeigersinn. Uhrzeigersinn Drehe das Bild um 90 Grad im Uhrzeigersinn.  </description>
+    </item>
+    
+    <item>
+      <title>Dunstentfernung</title>
+      <link>https://darktable-org.github.io/dtdocs/de/module-reference/processing-modules/haze-removal/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      
+      <guid>https://darktable-org.github.io/dtdocs/de/module-reference/processing-modules/haze-removal/</guid>
+      <description>Das Dunstentfernungsmodul ist so konzipiert, dass es automatisch die Wirkung von Staub und Dunst in der Luft reduziert. Dieses Modul eingesetzt auch werden, um Bilder speziell in kontrastarmen Bildbereichen farbintensiver zu gestalten.
+Der Dunst absorbiert das Licht, welches sich von den Objekten in Richtung Kamera nähert, ist aber auch eine Quelle für diffuses Hintergrundlicht. Das Modul zur Dunstentfernung schätzt für jeden Bildbereich die Dunstmenge der Szene ab und entfernt anschließend das diffuse Hintergrundlicht entsprechend seiner lokalen Stärke und stellt das ursprüngliche Objektlicht wieder her.</description>
+    </item>
+    
+    <item>
+      <title>Einfärben</title>
+      <link>https://darktable-org.github.io/dtdocs/de/module-reference/processing-modules/colorize/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      
+      <guid>https://darktable-org.github.io/dtdocs/de/module-reference/processing-modules/colorize/</guid>
+      <description>Füge eine solide Schicht Farbe in das Bild.
+🔗Moduleinstellungen  Farbton Der Farbton der Farbschicht. Sättigung Die Sättigung von Schatten Tonwerten. Helligkeit Die Helligkeit der Farbschicht. Quellen Mix Kontrolliert wie die Helligkeit des Inputs mit der Farbschicht gemischt wird. Bei null ergibt es eine gleichmäßig gefärbte Ebene.  </description>
+    </item>
+    
+    <item>
+      <title>Eingabefarbprofil</title>
+      <link>https://darktable-org.github.io/dtdocs/de/module-reference/processing-modules/input-color-profile/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      
+      <guid>https://darktable-org.github.io/dtdocs/de/module-reference/processing-modules/input-color-profile/</guid>
+      <description>Definiere, wie darktable die Farben im Bild interpretiert.
+Die Eingabe in dieses nimmt als Basis den Farbraum aus den Daten der Kamera (oder Scanner) und konvertiert diese in einen standardisierten Arbeits-Farbraum. Sie haben die Möglichkeit, Farben auf einen bestimmten Farbraum zu beschränken. Das bedeutet auch, dass nachfolgende Module in der Pipeline sich nicht kümmern müssen um das Spezifische der Eingabe und konvertieren können zu/weg von einem normalen Farbraum.
+Wenn ein Bild in RAW aufgenommen wird, dann wird das Eingabefarbprofil normalerweise entweder eine Standard- oder verbesserte Farbmatrix für dieses Kamera-Modell anwenden, das genutzt wird, die Farben in den Arbeits-Farbraum einzustufen.</description>
+    </item>
+    
+    <item>
+      <title>Entrastern</title>
+      <link>https://darktable-org.github.io/dtdocs/de/module-reference/processing-modules/demosaic/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      
+      <guid>https://darktable-org.github.io/dtdocs/de/module-reference/processing-modules/demosaic/</guid>
+      <description>Mit diesem Modul können Sie die Verarbeitung des Entrastern steuern.
+🔗Bayer Filter Kurz gesagt, die Sensorzellen einer Digitalkamera sind nur in der Lage unterschiedliche Helligkeitsstufen, nicht aber unterschiedliche Farben zu erfassen. Um ein Farbbild zu erhalten, wird jede Zelle mit einem Farbfilter abgedeckt, entweder in Rot, Grün oder Blau, die hauptsächlich Licht dieser Farbe durchlassen, was bedeutet, dass jedes Pixel eines RAW-Bildes ausschließlich Informationen einer Farbe enthalten.
+Farb-Filter sind in einem bestimmten Mosaik angeordnet, dem sogenannten Bayer-Muster.</description>
+    </item>
+    
+    <item>
+      <title>Entrauschen (Profil)</title>
+      <link>https://darktable-org.github.io/dtdocs/de/module-reference/processing-modules/denoise-profiled/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      
+      <guid>https://darktable-org.github.io/dtdocs/de/module-reference/processing-modules/denoise-profiled/</guid>
+      <description>Dieses Modul wird verwendet, um hochauflösende ISO-Bilder zu entrauschen, angelehnt an individuelle Rausch-Profile einer großen Anzahl Kameras.
+Ein Resultat einer großen Reihe von Entrauschungs-Algorithmen ist es, dass die Abweichung des Rauschens unabhängig der Helligkeit des Signals ist. Beim Erstellen der Rauschcharakteristiken einer Kamera bei unterschiedlichen ISO Werten, kann die Abweichung verschiedener Helligkeiten beurteilt werden und der Entrauschungs-Algorithmus kann so eingestellt werden, dass das Rauschen gleichmäßiger geglättet werden kann.
+Gegenwärtig hat darktable Rauschprofile von über 300 populären Kameras aller Marken.</description>
+    </item>
+    
+    <item>
+      <title>Farb Rekonstruktion</title>
+      <link>https://darktable-org.github.io/dtdocs/de/module-reference/processing-modules/color-reconstruction/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      
+      <guid>https://darktable-org.github.io/dtdocs/de/module-reference/processing-modules/color-reconstruction/</guid>
+      <description>Das Farbrekonstruktionsmodul ist in der Lage, Farbe in ausgebrannten Spitzlichtern zurückzubringen.
+Aufgrund der Beschaffenheit digitaler Sensoren fehlt es bei überbelichteten Lichtern an validen Farbinformationen. Meistens erscheinen sie neutralweiß oder weisen einen Farbstich auf, je nachdem, welche weiteren Bildverarbeitungsschritte erforderlich sind. Dieses Modul kann benutzt werden, um überbelichtete Lichter zu „heilen“, indem es ihre Farben durch besser passende ersetzt. Das Modul wirkt auf Spitzlicht-Pixel, deren Luminanzwerte einen benutzerdefinierten Schwellenwert überschreiten. Die Ersatzfarben stammen aus der Nachbarschaft.</description>
+    </item>
+    
+    <item>
+      <title>Farb-Lookup-Tabelle</title>
+      <link>https://darktable-org.github.io/dtdocs/de/module-reference/processing-modules/color-look-up-table/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      
+      <guid>https://darktable-org.github.io/dtdocs/de/module-reference/processing-modules/color-look-up-table/</guid>
+      <description>Eine generische Farbzuordnungstabelle implementiert im Lab Raum.
+Die Eingabe in dieses Modul von Quell- und Zielpunkten, das komplette Mapping wird mit Splines interpoliert. Die resultierenden Zuordnungstabellen (LUTS) sind von Hand editierbar und können mithilfe der darktable-chart Utilities erstellt werden, um den gegebenen Eingaben zu entsprechen (wie z. B. Hald-cluts und RAW/JPEG mit kamerainternen Verarbeitungspaaren). Für Details siehe using darktable-chart.
+🔗Moduleinstellungen  Farbtafel Wenn du das Modul im Dunkelkammer-Modus auswählst, zeigt es eine Tabelle mit Farbmustern.</description>
+    </item>
+    
+    <item>
+      <title>Farbbalance</title>
+      <link>https://darktable-org.github.io/dtdocs/de/module-reference/processing-modules/color-balance/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      
+      <guid>https://darktable-org.github.io/dtdocs/de/module-reference/processing-modules/color-balance/</guid>
+      <description>Dieses Modul bietet ein vielseitiges Werkzeug zur Einstellung der Farbbalance eines Bildes.
+Es kann verwendet werden, um parasitäre Farbstiche rückgängig zu machen oder die visuelle Atmosphäre eines Bildes durch Farbkorrekturen zu verbessern, eine in der Kinoindustrie beliebte Technik. Für auf Aufnahme bezogenen Arbeitsablauf solltest du stattdessen das verbesserte Modul Farbbalance RGB nutzen.
+🔗Übersicht Das Modul Farbbalance erlaubt es dir, die Farben selektiv zu verändern in den Helligkeitsbereichen (Schatten, Mitten und Lichter).</description>
+    </item>
+    
+    <item>
+      <title>Farbbalance RGB</title>
+      <link>https://darktable-org.github.io/dtdocs/de/module-reference/processing-modules/color-balance-rgb/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      
+      <guid>https://darktable-org.github.io/dtdocs/de/module-reference/processing-modules/color-balance-rgb/</guid>
+      <description>Ein fortschrittliches Modul bringt Farbkorrektur-Werkzeuge der Filmindustrie in die fotografische auf Aufnahme bezogene Pipeline.
+Dieses Modul ist für Anfänger ohne Kenntnisse der Farbtheorie nicht geeignet, die eher bei globales Chroma und globale Lebendigkeit bleiben sollten, bis sie ein gutes Verständnis der Farb-Dimensionen haben.
+🔗Einführung Farbkorrekturen sind ein wichtiger Teil der Bildbearbeitung. Es kann helfen unerwünschte Farbstiche und kann auch kreative Wendungen, die ihren Bildern Atmosphäre geben können. In den Tagen der Film-Fotografie wurden die meiste Farbatmosphäre durch die Film-Emulsion und die Entwicklungschemikalien verliehen, mit einigem mit der Zeit mit Farbköpfen der Vergrößerer.</description>
+    </item>
+    
+    <item>
+      <title>Farbbereiche</title>
+      <link>https://darktable-org.github.io/dtdocs/de/module-reference/processing-modules/color-zones/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      
+      <guid>https://darktable-org.github.io/dtdocs/de/module-reference/processing-modules/color-zones/</guid>
+      <description>Dieses Modul modifiziert selektiv die Helligkeit, Sättigung und Farbton von Pixeln Farben in Ihrem Bild, basierend auf deren Helligkeit, Sättigung und Farbton.
+Dieses Modul arbeitet in LCh-Farbraum, welcher Pixel separiert in die Komponenten Helligkeit, Chroma (Sättigung) und Farbton. Es erlaubt die Helligkeit, Sättigung und den Farbton in gezielte Gruppen von Pixeln zu manipulieren durch Kurven.
+Du musst zuerst wählen, ob du die Pixel wählen/bearbeiten willst auf der Basis ihrer Helligkeit, Sättigung oder Farbton.</description>
+    </item>
+    
+    <item>
+      <title>Farbeinstellung</title>
+      <link>https://darktable-org.github.io/dtdocs/de/module-reference/processing-modules/color-mapping/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      
+      <guid>https://darktable-org.github.io/dtdocs/de/module-reference/processing-modules/color-mapping/</guid>
+      <description>Transferiere das Aussehen und Feeling von einem Bild auf das andere.
+Dieses Modul analysiert statistisch die Farbeigenschaften eines Quellbildes und eines Zielbildes. Die Farben des Quellbildes werden dann auf die entsprechenden Farben des Zielbildes abgebildet.
+Um dieses Modul zu verwenden, sind zwei Schritte erforderlich.
+  Zuerst öffnen Sie das Quellbild in der Ansicht Dunkelkammer und erhalten seine Farbeigenschaften, indem Sie die Taste &amp;ldquo;Als Quelle berechnen&amp;rdquo; drücken. Ein Satz von Farbclustern wird generiert und im Bereich „Quell-Cluster“ angezeigt.</description>
+    </item>
+    
+    <item>
+      <title>Farbkalibrierung</title>
+      <link>https://darktable-org.github.io/dtdocs/de/module-reference/processing-modules/color-calibration/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      
+      <guid>https://darktable-org.github.io/dtdocs/de/module-reference/processing-modules/color-calibration/</guid>
+      <description>Eine vollwertige Farbraum-Korrektur, Weißabgleich einstellen und das Modul Kanalmixer.
+Dieses einfache, aber mächtige Modul kann wie folgt gebraucht werden:
+  Um den Weißabgleich einzustellen (chromatische Adaption), das im Tandem mit dem Modul Weißabgleich arbeitet. Hier macht das Modul Weißabgleich gewisse erste Anpassungen (immer erforderlich für das Modul Entrasterung um effizient zu sein). Und das Modul _Farbkalibrierung _ kalkuliert dann einen genauer wahrgenommenen Weißabgleich, nachdem das Input Farbprofil angewendet wurde.</description>
+    </item>
+    
+    <item>
+      <title>Farbkontrast</title>
+      <link>https://darktable-org.github.io/dtdocs/de/module-reference/processing-modules/color-contrast/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      
+      <guid>https://darktable-org.github.io/dtdocs/de/module-reference/processing-modules/color-contrast/</guid>
+      <description>Das Farbkontrastmodul bietet eine vereinfachte Steuerung zur Änderung des Kontrasts oder der Farbtrennung zwischen den Achsen Grün/Magenta oder Blau/Gelb im Farbraum Lab. Höhere Werte erhöhen, niedrigere Werte verringern den Kontrast.
+🔗Moduleinstellungen  Grün / Magenta Kontrast Ändert den Farbkontrast zwischen Grün und Magenta. Das ist gleichwertig zu erhöhen oder verringern die Steilheit der a* Kurve in Lab. Geringere Werte entsättigen Grün und Magenta, währen höhere Werte deren Sättigung erhöhen. Blau / Gelb Kontrast Ändert den Farbkontrast zwischen blau und Gelb.</description>
+    </item>
+    
+    <item>
+      <title>Farbkorrektur</title>
+      <link>https://darktable-org.github.io/dtdocs/de/module-reference/processing-modules/color-correction/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      
+      <guid>https://darktable-org.github.io/dtdocs/de/module-reference/processing-modules/color-correction/</guid>
+      <description>Dieses Modul kann verwendet werden, um die globale Sättigung zu verändern, dem Bild einen Farbton zu geben oder es zu teilen.
+🔗Moduleinstellungen  Farbtafel Für die Teiltonung bewegen Sie den weißen Punkt auf den gewünschten Highlight-Ton und wählen Sie dann einen Farbton für Schatten mit dem dunklen Punkt. Für eine einfache globale Tönung setzen Sie beide Punkte auf die gleiche Farbe. Sättigung Verwenden Sie den Schieberegler Sättigung, um die globale Sättigung zu korrigieren.</description>
+    </item>
+    
+    <item>
+      <title>Farbsaum-Entfernung (veraltet)</title>
+      <link>https://darktable-org.github.io/dtdocs/de/module-reference/processing-modules/defringe/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      
+      <guid>https://darktable-org.github.io/dtdocs/de/module-reference/processing-modules/defringe/</guid>
+      <description>Bitte beachte, dass dieses Modul seit darktable 3.6 veraltet ist, und für neue Bearbeitungen nicht mehr gebraucht werden sollte. Stattdessen nutze das Modul chromatische Aberrationen.
+ Dieses Modul wurde entwickelt, um Abbildungsfehler optischer Linsen zu entfernen, die häufig aus dem Farblängsfehler (Achsenabweichung, oder longitudinale/axiale chromatische Aberration) in Form unterschiedlicher Verfärbungen vor und hinter der Fokusebene entstehen.
+Dieses Modul hilft beim Entfernen von Fransen durch Kantenerkennung. Wenn Pixel als Rand erkannt werden, baut es die Farbe aus den weniger gesättigten Nachbarpixeln wieder auf.</description>
+    </item>
+    
+    <item>
+      <title>Filmic RGB</title>
+      <link>https://darktable-org.github.io/dtdocs/de/module-reference/processing-modules/filmic-rgb/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      
+      <guid>https://darktable-org.github.io/dtdocs/de/module-reference/processing-modules/filmic-rgb/</guid>
+      <description>Erneuere den Tonwertumfang eines HDR Bildes durch Reproduktion der Ton- und Farbe-Ansprechbarkeit von klassischen Filmen.
+Dieses Modul kann verwendet werden, um den Dynamikumfang entweder zu erhöhen oder erniedrigen, um dem Dynamikumfang der Darstellung zu genügen. Es schützt die Farben und Kontraste den Mitteltönen, stellt die Schatten wieder her und komprimiert helle Lichter. Spitzlichter müssen extra behandelt werden, um Details (z.B. Wolken) zu erhalten.
+Das Modul stammt von einem anderen Modul mit gleichem Namen Blender 3D modeller by T.</description>
+    </item>
+    
+    <item>
+      <title>Fleckenentfernung (veraltet)</title>
+      <link>https://darktable-org.github.io/dtdocs/de/module-reference/processing-modules/spot-removal/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      
+      <guid>https://darktable-org.github.io/dtdocs/de/module-reference/processing-modules/spot-removal/</guid>
+      <description>Beachte bitte, dass dieses Modul seit darktable 3.6 veraltet ist und für neue Bearbeitungen nicht länger gebraucht werden sollte. Bitte nutze stattdessen [Klonen] im Modul Retusche.
+ Mit der Fleckentfernung können Sie einen Bereich in Ihrem Bild korrigieren, indem Sie einen anderen Bereich als Modell verwenden (Quelle).
+Dieses Modul verwendet einige der Formen, die in gezeichneten Masken enthalten sind, nämlich Kreise, Ellipsen und Bahnformen. Die Benutzeroberfläche und die Bedienelemente sind die gleichen wie in der gezeichneten Maske.</description>
+    </item>
+    
+    <item>
+      <title>Flächenweichzeichner</title>
+      <link>https://darktable-org.github.io/dtdocs/de/module-reference/processing-modules/surface-blur/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      
+      <guid>https://darktable-org.github.io/dtdocs/de/module-reference/processing-modules/surface-blur/</guid>
+      <description>Dieses Modul reduziert das Rauschen in Ihrem Bild, bewahrt aber scharfe Kanten.
+Dieses Modul kann zum Entrauschen von Bildern genutzt werden, doch solltest du wissen, dass bilaterale Filter zum Überschießen neigen, und dass darktable viel bessere Alternativen hat. Zum Beispiel das Modul Astrofotografie-Entrauschen braucht einen nichtlokalen Entrauschungs-Algorithmus und im Modul Entrauschen (Profil) gibt es eine Wahl zwischen nichtlokalen Mitteln und Wavelet Algorithmen zur Entrauschung.
+Das Modul Flächenweichzeichner verwischt das Rauschen in der Oberfläche eines Bildes durch Mittelwertbildung mit den benachbarten Pixeln, mit Einbezug nicht nur der geometrischen Distanz, sondern auch deren Distanz in der Bereichsskala (z.</description>
+    </item>
+    
+    <item>
+      <title>Fülllicht (veraltet)</title>
+      <link>https://darktable-org.github.io/dtdocs/de/module-reference/processing-modules/fill-light/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      
+      <guid>https://darktable-org.github.io/dtdocs/de/module-reference/processing-modules/fill-light/</guid>
+      <description>Bitte beachte, dass dieses Modul seit darktable 3.4 überholt ist und in neuen Bearbeitungen nicht länger angewendet werden sollte. Bitte benutze eines der Module Tonwert-Equalizer oder Belichtung mit einer gezeichneten Maske.
+ Verändere die Helligkeit lokal auf der Basis der Pixel-Helligkeit.
+Dieses Modul verschiebt die Belichtung durch Erhöhen der Helligkeit mit einer Gaußschen Kurve einer spezifischen Breite innerhalb einer gegebenen Helligkeit.
+🔗Moduleinstellungen  Belichtung Die Fülllicht-Belichtung (EV) Zentrum Die mediane Helligkeit verursacht durch das Fülllicht.</description>
+    </item>
+    
+    <item>
+      <title>Globales Tonemapping (veraltet)</title>
+      <link>https://darktable-org.github.io/dtdocs/de/module-reference/processing-modules/global-tonemap/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      
+      <guid>https://darktable-org.github.io/dtdocs/de/module-reference/processing-modules/global-tonemap/</guid>
+      <description>Beachte, dass dieses Modul veraltet ist und in darktable 3.4 für neue Bearbeitungen nicht mehr gebraucht werden sollte. Nutze stattdessen das Modul Filmic RGB.
+ Komprimiere den Tonwertumfang eines HDR Bildes in den limitierten Tonwertumfang einer typischen LDR Ausgabe-Datei.
+Globales Tonemap bearbeitet jedes Pixel eines HDR Bildes, ohne die umgebenden zu berücksichtigen. Das ist normalerweise schneller als lokale tone mapping (veraltet), aber es führt zu weniger aussagekräftigen Resultaten in ausgeprägten HDR Szenen.</description>
+    </item>
+    
+    <item>
+      <title>Grundlegende Anpassungen (veraltet)</title>
+      <link>https://darktable-org.github.io/dtdocs/de/module-reference/processing-modules/basic-adjustments/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      
+      <guid>https://darktable-org.github.io/dtdocs/de/module-reference/processing-modules/basic-adjustments/</guid>
+      <description>Beachte, dass dieses Modul seit darktable 3.4 veraltet ist und für neue Entwicklungen nicht länger gebraucht werden sollte. Brauche stattdessen das quick access panel.
+ Ein Alles-Modul, das Einstellmöglichkeiten für Belichtung, Spitzlicht rekonstruktion, erhalte Farben und Lebendigkeit in einem Modul vereinigt.
+Obwohl das Modul einen schnellen und einfachen weg für einfache Anpassungen vorsieht, sollte es mit Bedacht benutzt werden. Normalerweise Einstellungen für die Belichtung sollten mit dem Modul Eingabe Farbprofil früher in der Pipeline gemacht werden und Farbanpassungen sollten nachher kommen.</description>
+    </item>
+    
+    <item>
+      <title>Hochpass</title>
+      <link>https://darktable-org.github.io/dtdocs/de/module-reference/processing-modules/highpass/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      
+      <guid>https://darktable-org.github.io/dtdocs/de/module-reference/processing-modules/highpass/</guid>
+      <description>Ein Hochpass-Filter.
+Dieses Modul soll hauptsächlich in Kombination mit einem Misch-Modus. z.B. Versuche das Modul mit einem Misch-Modus für &amp;ldquo;weiches Licht&amp;rdquo; zur Hochpass-Schärfung zu nutzen.
+🔗Modul Einstellungen  Schärfe Die Schärfe des Filters Kontrastverstärkung Die Verstärkung des Kontrastes  </description>
+    </item>
+    
+    <item>
+      <title>Input Profil brechen</title>
+      <link>https://darktable-org.github.io/dtdocs/de/module-reference/processing-modules/unbreak-input-profile/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      
+      <guid>https://darktable-org.github.io/dtdocs/de/module-reference/processing-modules/unbreak-input-profile/</guid>
+      <description>Füge eine Korrekturkurve zu den Bilddaten. Das wird notwendig, falls du ein Input-Profil angewählt hast im Modul Eingabe Farbprofil.
+Falls du entscheidest ein ICC Profil des Kameraherstellers im Modul Eingabe Farbprofil zu nutzen, wird es häufig nötig vorgängig eine Korrekturkurve den Bilddaten, um zu verhindern, dass das Ausgangsbild zu dunkel wird. Das wird nicht nötig sein, wenn du die Standard- Matrizen von darktable nutzest.
+Die Korrekturkurve wird definiert mit einem linearen Teil aus den Schatten zu einer oberen Grenze und einer Gamme-Kurve, welche die mittleren Bereiche abdeckt.</description>
+    </item>
+    
+    <item>
+      <title>Invertieren (veraltet)</title>
+      <link>https://darktable-org.github.io/dtdocs/de/module-reference/processing-modules/invert/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      
+      <guid>https://darktable-org.github.io/dtdocs/de/module-reference/processing-modules/invert/</guid>
+      <description>Beachte bitte, dass dieses Modul seit darktable 3.4 veraltet ist, und für neue Bearbeitungen nicht länger gebraucht werden sollte. Bitte nutze stattdessen das Modul Negadoctor.
+ Der Hauptzweck dieses Moduls ist es, gescannte Negative zu invertieren.
+🔗Moduleinstellungen  Farbe des Filmmaterials Das einzige Steuerelement dieses Moduls ist ein Farbauswahlschalter, der es ermöglicht, verschiedene Farben Ihres Filmmaterials einzustellen. Wenn Sie auf das Farbfeld klicken, öffnet sich ein Farbauswahldialog, der Ihnen eine Auswahl der am häufigsten verwendeten Farben bietet oder Sie können eine Farbe im RGB-Farbraum definieren.</description>
+    </item>
+    
+    <item>
+      <title>Kanalmixer (veraltet)</title>
+      <link>https://darktable-org.github.io/dtdocs/de/module-reference/processing-modules/channel-mixer/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      
+      <guid>https://darktable-org.github.io/dtdocs/de/module-reference/processing-modules/channel-mixer/</guid>
+      <description>Bitte beachte, dass dieses Modul seit darktable 3.4 veraltet ist, und für neue Bearbeitungen nicht mehr gebraucht werden sollte. Stattdessen nutze das Modul Farbkalibrierung.
+ Dieses Modul ist ein leistungsfähiges Werkzeug zur Verwaltung von Kanälen.
+Er akzeptiert rote, grüne und blaue Kanäle als Eingang. Als Ausgang stehen Rot-, Grün-, Blau-, Grau-, Farbton-, Sättigungs- und Helligkeitskanäle zur Verfügung. Damit kannst du die Inputs der einzelnen Kanäle im Verhältnis zu den einzelnen Output-Kanälen einstellen.</description>
+    </item>
+    
+    <item>
+      <title>Kontrast Equalizer</title>
+      <link>https://darktable-org.github.io/dtdocs/de/module-reference/processing-modules/contrast-equalizer/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      
+      <guid>https://darktable-org.github.io/dtdocs/de/module-reference/processing-modules/contrast-equalizer/</guid>
+      <description>Passe die Luminanz und Chroma Kontrast in der Wavelet-Domäne an.
+Dieses vielseitige Modul kann gebraucht werden, um eine Vielzahl von Effekten zu erreichen, inklusive Blooming, Entrauschen, Klarheit und Kontrastanhebung.
+Es arbeitet in der wavelet Domäne und seine Parameter können für jedes Frequenzband separat eingestellt werden. Das Modul arbeitet im CIE LCH Farbraum, der es möglich macht Leuchtstärke und unabhängig voneinander zu bearbeiten.
+Es gibt eine Anzahl von Voreinstellungen, der dir helfen sollten, ein besseres Verständnis der Möglichkeiten des Moduls zu geben.</description>
+    </item>
+    
+    <item>
+      <title>Kontrast Helligkeit Sättigung</title>
+      <link>https://darktable-org.github.io/dtdocs/de/module-reference/processing-modules/contrast-brightness-saturation/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      
+      <guid>https://darktable-org.github.io/dtdocs/de/module-reference/processing-modules/contrast-brightness-saturation/</guid>
+      <description>Dieses Modul bietet ein sehr einfaches Werkzeug zur Einstellung von Kontrast,_ Helligkeit_ und _Sättigung_ eines Bildes. Beachte, dass eine Anzahl anderer Module differenziertere Methoden der Steuerung dieser Parameter ergeben.
+Alle Schieberegler mit der Grundposition (null) geben die Möglichkeit die entsprechenden Parameter zu erhöhen oder verkleinern.
+🔗Moduleinstellungen  Kontrast Den Kontrast Helligkeit Die Helligkeit Sättigung Die Sättigung  </description>
+    </item>
+    
+    <item>
+      <title>Körnung</title>
+      <link>https://darktable-org.github.io/dtdocs/de/module-reference/processing-modules/grain/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      
+      <guid>https://darktable-org.github.io/dtdocs/de/module-reference/processing-modules/grain/</guid>
+      <description>Simuliere die Körnung analoger Filme. Das Korn wird im L Kanal des Lab Farbraumes bearbeitet.
+🔗Moduleinstellungen  Korngröße setzt die Korngröße, abgestuft um eine ISO Zahl zu simulieren. Stärke Die Stärke des Effektes.  </description>
+    </item>
+    
+    <item>
+      <title>Lebendigkeit (veraltet)</title>
+      <link>https://darktable-org.github.io/dtdocs/de/module-reference/processing-modules/vibrance/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      
+      <guid>https://darktable-org.github.io/dtdocs/de/module-reference/processing-modules/vibrance/</guid>
+      <description> Bitte beachte, dass dieses Modul seit darktable 3.4 überholt ist und nicht mehr für neue Bearbeitungen verwendet werden soll. Bitte benutze stattdessen das Modul Farbbalance RGB.
+ Sättige und reduziere die Helligkeit bei den am meisten gesättigten Farben um die Farben lebendiger zu machen.
+🔗Moduleinstellungen  Lebendigkeit Der Betrag an Lebendigkeit, der auf das Bild angewendet wird.  </description>
+    </item>
+    
+    <item>
+      <title>Lokaler Kontrast</title>
+      <link>https://darktable-org.github.io/dtdocs/de/module-reference/processing-modules/local-contrast/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      
+      <guid>https://darktable-org.github.io/dtdocs/de/module-reference/processing-modules/local-contrast/</guid>
+      <description>Erhöhe den lokalen Kontrast des Bildes.
+Dies wird erreicht mit der Nutzung entweder mit der Nutzung eines lokalen Laplace (Standard) oder nicht normalisierten bilateralen Filter. Beide arbeiten ausschließlich auf dem L-Kanal vom Lab-Farbraum. Der lokalen Laplace-Filter wurde erstellt, weil er robust gegen ungewollte Halo-Effekte und Gradienten-Umkehr entlang der Kanten ist.
+🔗Moduleinstellungen  Modus Wahlweise lokaler Laplace-Filter oder bilaterales Gitter. Die folgenden Abschnitte zeigen die Einstellmöglichkeiten für diese Modi.  🔗Bilaterales Gitter  Korngröße Größe der Details, die Sie feiner oder gröber einstellen möchten.</description>
+    </item>
+    
+    <item>
+      <title>Monochrome</title>
+      <link>https://darktable-org.github.io/dtdocs/de/module-reference/processing-modules/monochrome/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      
+      <guid>https://darktable-org.github.io/dtdocs/de/module-reference/processing-modules/monochrome/</guid>
+      <description>Wandle schnell ein Bild in Schwarz/Weiß mit Benutzen eines variablen Farbfilters.
+To use this module, first reduce the filter size (to concentrate its effect) and move it across the hue palette to find the best filter value for your desired image rendition. Then gradually expand the filter to include more hues and achieve more natural tonality.
+ Beachte: Unter gewissen Umständen, speziell bei hoch gesättigten blauen Lichtquellen im Bild, kann dieses Modul schwarze Pixel-Artefakte bilden.</description>
+    </item>
+    
+    <item>
+      <title>Nachtsicht</title>
+      <link>https://darktable-org.github.io/dtdocs/de/module-reference/processing-modules/lowlight-vision/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      
+      <guid>https://darktable-org.github.io/dtdocs/de/module-reference/processing-modules/lowlight-vision/</guid>
+      <description>Simuliere das menschliche Lowlight-Sehen. Es kann auch verwendet werden, um eine Tag-zu-Nacht Konvertierung durchzuführen.
+The idea is to calculate a scotopic vision image, which is perceived by the rods rather than the cones in the eyes under low light. Scotopic lightness is then mixed with photopic value (regular color image pixel) using some blending function. This module can also simulate the Purkinje effect by adding some blueness to the dark parts of the image.</description>
+    </item>
+    
+    <item>
+      <title>Negadoctor</title>
+      <link>https://darktable-org.github.io/dtdocs/de/module-reference/processing-modules/negadoctor/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      
+      <guid>https://darktable-org.github.io/dtdocs/de/module-reference/processing-modules/negadoctor/</guid>
+      <description>Bearbeite gescannte Film Negative:
+Negadoctor is a module designed to help you process a scanned film negative. Whether the negative was scanned on a film scanner, held up to a white light source like a computer screen, or back lit with off-camera flash is irrelevant.
+🔗Vorbereitung Falls das Negativ durch eine digitale Kamera gemacht wurde, dann musst du folgendes berücksichtigen, um im Bild korrekte Farben zu erhalten:
+  Nutze bei der Aufnahme, den vollen Dynamikbereich des Kamerasensors &amp;ndash; also &amp;ldquo;Belichte nach rechts&amp;rdquo;, sodass das Histogramm der Kamera den rechten Rand berührt, ohne Beschnitt des Bildes.</description>
+    </item>
+    
+    <item>
+      <title>Objektiv-Korrektur</title>
+      <link>https://darktable-org.github.io/dtdocs/de/module-reference/processing-modules/lens-correction/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      
+      <guid>https://darktable-org.github.io/dtdocs/de/module-reference/processing-modules/lens-correction/</guid>
+      <description>Korrigiert (und simuliert) automatisch für Objektiv-Verzerrungen, chromatische Abweichungen (TCA) und Vignettierung.
+Die Kameramarke und das Modell werden durch Exif-Daten bestimmt. Sie nutzen die externe lensfun library, um die Korrekturparameter vorzusehen.
+Wenn ihr System der lensfun-library keine Korrekturprofile hat für die automatisch erkannte Kamera-Objektiv-Kombination für die drei fotometrischen Parameter (unten) erhalten Sie einen Warnhinweis. Du kannst immer noch das Profil im Menü suchen.
+Falls das Objektiv in der Liste vorhanden, aber nicht korrekt identifiziert ist, kann das einige Einstellungen im exiv2 Programm erfordern (siehe Details this post).</description>
+    </item>
+    
+    <item>
+      <title>Perspektiv-Korrektur</title>
+      <link>https://darktable-org.github.io/dtdocs/de/module-reference/processing-modules/perspective-correction/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      
+      <guid>https://darktable-org.github.io/dtdocs/de/module-reference/processing-modules/perspective-correction/</guid>
+      <description>Dieses Modul korrigiert automatisch konvergierende Linien, eine Form von perspektivischen Verzerrungen, die häufig in Architekturfotografien zu sehen sind. Der zugrundeliegende Mechanismus ist inspiriert vom Programm von Markus Hebel&amp;rsquo;s ShiftN.
+Perspektivische Verzerrungen sind ein natürlicher Effekt bei der Projektion einer dreidimensionalen Szene auf eine zweidimensionale Ebene und bewirken, dass Objekte in der Nähe des Betrachters größer erscheinen als Objekte in größerer Entfernung. Konvergierende Linien sind ein Sonderfall von perspektivischen Verzerrungen, wie sie in Architekturfotografien häufig vorkommen.</description>
+    </item>
+    
+    <item>
+      <title>Pixel Drehung</title>
+      <link>https://darktable-org.github.io/dtdocs/de/module-reference/processing-modules/rotate-pixels/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      
+      <guid>https://darktable-org.github.io/dtdocs/de/module-reference/processing-modules/rotate-pixels/</guid>
+      <description>Die Sensoren einiger Kameras wie der Fujifilm FinePix S2Pro, F700 und E550 haben ein diagonal orientiertes Bayer-Muster anstelle des üblichen orthogonalen Layouts.
+Ohne Korrektur würde dies zu einem gekippten Bild mit schwarzen Ecken führen. Dieses Modul wendet die erforderliche Rotation an.
+Darktable erkennt korrigierungsbedürftige Bilder anhand ihrer Exif-Daten und aktiviert dieses Modul automatisch. Bei anderen Bildern bleibt das Modul immer deaktiviert.
+Das Modul hat keine Parameter.</description>
+    </item>
+    
+    <item>
+      <title>Pixelskalierung</title>
+      <link>https://darktable-org.github.io/dtdocs/de/module-reference/processing-modules/scale-pixels/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      
+      <guid>https://darktable-org.github.io/dtdocs/de/module-reference/processing-modules/scale-pixels/</guid>
+      <description>Einige Kameras wie die Nikon D1X haben rechteckige statt der üblichen quadratischen Sensorzellen. Ohne Korrektur würde dies zu verzerrten Bildern führen. Dieses Modul wendet die erforderliche Skalierung an.
+darktable erkennt korrigierungsbedürftige Bilder anhand ihrer Exif-Daten und aktiviert dieses Modul automatisch. Bei anderen Bildern bleibt das Modul immer deaktiviert. Die Module haben keine Parameter.
+Das Modul hat keine Parameter.</description>
+    </item>
+    
+    <item>
+      <title>Rahmen</title>
+      <link>https://darktable-org.github.io/dtdocs/de/module-reference/processing-modules/framing/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      
+      <guid>https://darktable-org.github.io/dtdocs/de/module-reference/processing-modules/framing/</guid>
+      <description>Mache einen Rahmen um das Bild.
+Der Rahmen besteht aus einem Rahmen mit einer benutzerdefinierten Farbe und einer Rahmenlinie innerhalb dieses Rahmens, die eine andere benutzerdefinierte Farbe hat. Es gibt verschiedene Möglichkeiten, wie du die Geometrie und Farbe deines Rahmens steuern kannst.
+🔗Moduleinstellungen  Rahmengröße Dieser Schieberegler steuert die Größe des Rahmens in Prozent des zugrunde liegenden Vollbildes. Abbildung Das Bildformat für die endgültige Ausgabe dieses Moduls wählen (z.B. darunter liegendes Bild plus Rahmen).</description>
+    </item>
+    
+    <item>
+      <title>RAW chromatische Aberrationen</title>
+      <link>https://darktable-org.github.io/dtdocs/de/module-reference/processing-modules/raw-chromatic-aberrations/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      
+      <guid>https://darktable-org.github.io/dtdocs/de/module-reference/processing-modules/raw-chromatic-aberrations/</guid>
+      <description>Korrigiere chromatische Aberrationen von RAW Bildern.
+Da dieses Modul an nicht entrasterten RAW Daten arbeitet, nimmt das zugrunde liegende Modell ein unbeschnittenes fotografisches Bild als Eingabe. Deshalb wird es wohl scheitern, wenn du hineinzoomst, da es nur in den sichtbaren Teilen des Bildes arbeiten kann. Das Modul wird deshalb, falls eine große Zoomstufe eingestellt ist umgangen und eine Meldung dieser &amp;ldquo;Umgehung&amp;rdquo; wird oben im Modul eingeblendet. Diese Einschränkung gilt nur bei interaktivem Arbeiten und nicht beim Export.</description>
+    </item>
+    
+    <item>
+      <title>RAW Entrauschen</title>
+      <link>https://darktable-org.github.io/dtdocs/de/module-reference/processing-modules/raw-denoise/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      
+      <guid>https://darktable-org.github.io/dtdocs/de/module-reference/processing-modules/raw-denoise/</guid>
+      <description>Mit Raw-Entrauschen kann die Rauschunterdrückung vor dem Demosaicing.
+Dieses Modul wurde von dcraw portiert.
+🔗Moduleinstellungen  Rausch-Schwellwert Stellen Sie den Schwellwert für die Rauscherkennung ein. Höhere Werte führen zu einer stärkeren Rauschunterdrückung und einem höheren Verlust an Bilddetails. Grobe/feine Kurven Das Rauschen eines Bildes ist in der Regel nicht nur feinkörnig, sondern auch mehr oder weniger grob. Abhängig der Stärke des sichtbaren Rauschens ermöglichen diese Kurven das Bild mehr oder weniger zu entrauschen.</description>
+    </item>
+    
+    <item>
+      <title>RAW Schwarz-/Weißpunkt</title>
+      <link>https://darktable-org.github.io/dtdocs/de/module-reference/processing-modules/raw-black-white-point/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      
+      <guid>https://darktable-org.github.io/dtdocs/de/module-reference/processing-modules/raw-black-white-point/</guid>
+      <description>Definiere den Kamera-spezifischen Schwarz- und Weißpunkt.
+Dieses Modul wird automatisch für alle RAW-Bilder aktiviert. Es gibt Standard-Einstellungen für alle unterstützten Kameras. Veränderungen zu den Standards sind normalerweise nicht nötig.
+🔗Moduleinstellungen  Schwarzwert 0 - 3 Die Kamera-spezifischen Schwarzwerte der vier Pixel im RGGB Bayern-Muster. Pixels mit geringerem als diesem Wert werden nicht so angesehen, als dass sie gültigen Daten enthalten. Weißpunkt Der Kamera-spezifische Weißpunkt. Alle Pixel mit höheren Werten als die definierten werden wahrscheinlich beschnitten und sollten also behandelt werden im Modul highlight Spitzlicht-Rekonstruction.</description>
+    </item>
+    
+    <item>
+      <title>Retusche</title>
+      <link>https://darktable-org.github.io/dtdocs/de/module-reference/processing-modules/retouch/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      
+      <guid>https://darktable-org.github.io/dtdocs/de/module-reference/processing-modules/retouch/</guid>
+      <description>Retusche ermöglicht es, bestimmte Bereiche des Bildes zu heilen, zu klonen, zu füllen und zu verwischen.
+Dieses Modul erweitert die Möglichkeiten des veralteten Moduls Fleckenentfernung (äquivalent zu &amp;ldquo;Klonen&amp;rdquo; diese Moduls) mit Einführen eines Werkzeuges &amp;ldquo;heilen&amp;rdquo;, das auf dem Heilen-Werkzeug von Gimp basiert, wie auch die &amp;ldquo;Füllen&amp;rdquo; und &amp;ldquo;Unscharf&amp;rdquo; Modi. Es gibt auch die Vorteile der Wavelet Dekomposition, die es erlaubt, das Bild in feine Lagen von unterschiedlicher Detailgröße (von fein bis grob), diese können selektiv retuschiert werden, vor sie wieder für die Ausgabe zusammengesetzt werden.</description>
+    </item>
+    
+    <item>
+      <title>RGB Kurve</title>
+      <link>https://darktable-org.github.io/dtdocs/de/module-reference/processing-modules/rgb-curve/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      
+      <guid>https://darktable-org.github.io/dtdocs/de/module-reference/processing-modules/rgb-curve/</guid>
+      <description>This module is a classic digital photography tool. darktable&amp;rsquo;s RGB curve works on RGB color space.
+Dieses Modul ist sehr ähnlich zum Modul Farbkurve, arbeitet aber im RGB Farbraum.
+Wähle den Farbprober links, um die Werte in der Grafik anzuzeigen (Mit Crtl+Klick kann ein Flächenmuster gewählt werden). Die numerischen (Lab) Werte des Inputs und Outputs (siehe unten) beim gewählten Punkt werden ganz oben links angezeigt.
+Ein zweiter Farbprober rechts kann verwendet werden um automatisch neue Knoten basierend auf der gewählten Fläche.</description>
+    </item>
+    
+    <item>
+      <title>RGB Stufen</title>
+      <link>https://darktable-org.github.io/dtdocs/de/module-reference/processing-modules/rgb-levels/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      
+      <guid>https://darktable-org.github.io/dtdocs/de/module-reference/processing-modules/rgb-levels/</guid>
+      <description>Ein Werkzeug zum Einstellen von schwarzen, weißen und mittelgrauen Punkten im RGB Farbraum. Dieses Modul ist ähnlich zum Modul Werte, das im Lab Farbraum arbeitet.
+Das Werkzeug RGB Stufen zeigt ein Histogramm des Bildes und zeigt drei senkrecht weiße Striche mit Anfassern an. Ziehe an den Anfassern, um den Schwarz-, Mittelgrau- und Weißpunkt anzupassen (im &amp;ldquo;RGB verbundene Kanäle&amp;rdquo; Modus) oder unabhängig für jeden Kanal R, G und B (Im Modus &amp;ldquo;RGB unabhängige Kanäle&amp;rdquo;).</description>
+    </item>
+    
+    <item>
+      <title>Schatten und Spitzlichter</title>
+      <link>https://darktable-org.github.io/dtdocs/de/module-reference/processing-modules/shadows-and-highlights/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      
+      <guid>https://darktable-org.github.io/dtdocs/de/module-reference/processing-modules/shadows-and-highlights/</guid>
+      <description>Das Modul ermöglicht die Anpassung des Tonwertumfanges in den Schatten und Lichter; es kann Details in Schatten und Lichter wiederherstellen, indem es den lokalen Kontrast verstärkt.
+🔗Moduleinstellungen  Schatten Dieser Schieberegler steuert den Effekt auf Schatten; positive Werte hellen Schatten auf, während negative Werte sie verdunkeln. Spitzlichter Dieser Schieberegler steuert den Effekt auf die Lichter; negative Werte verdunkeln die Lichter, positive Werte hellen sie auf. Weißpunktanpassung Standardmäßig lässt der Algorithmus dieses Moduls Schwarz- und Weißpunkt unberührt.</description>
+    </item>
+    
+    <item>
+      <title>Schärfen</title>
+      <link>https://darktable-org.github.io/dtdocs/de/module-reference/processing-modules/sharpen/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      
+      <guid>https://darktable-org.github.io/dtdocs/de/module-reference/processing-modules/sharpen/</guid>
+      <description>Schärfe die Details im Bild mit der Benutzung einer Unschärfe-Maske.
+Das Modul vergrößert den Kontrast bei den Kanten und bewirkt so eine Zunahme des Eindruckes von Schärfe eines Bildes. Das Modul wird an den L Kanal im Lab Farbraum angewendet.
+🔗Moduleinstellungen  Radius Die Unschärfe-Maske fügt eine gaußsche Unschärfe zum Bild als Teil des Algorithmus. Dieser Parameter kontrolliert den Radius dieser Unschärfe und, als Resultat definiert es die räumliche Ausdehnung der Kantenhervorhebung.</description>
+    </item>
+    
+    <item>
+      <title>Spitzlicht Rekonstruktion</title>
+      <link>https://darktable-org.github.io/dtdocs/de/module-reference/processing-modules/highlight-reconstruction/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      
+      <guid>https://darktable-org.github.io/dtdocs/de/module-reference/processing-modules/highlight-reconstruction/</guid>
+      <description>Dieses Modul versucht, Farbinformationen zu rekonstruieren, die normalerweise wegen unvollständiger Informationen in einigen Kanälen abgeschnitten werden.
+Wenn Sie nichts tun, werden Ihre beschnittenen Bereiche oft auf den nicht beschnittenen Kanal getont. Wenn zum Beispiel Ihre grünen und blauen Kanäle beschnitten sind, erscheint Ihr Bild in den beschnittenen Bereichen rot.
+Die drei Methoden der Rekonstruktion sind:
+ Spitzlichter abschneiden Setzt einfach alle Pixel auf den Weißwert. Damit werden alle abgeschnittenen Lichter effektiv in neutrale Grautöne umgewandelt.</description>
+    </item>
+    
+    <item>
+      <title>Teiltonung</title>
+      <link>https://darktable-org.github.io/dtdocs/de/module-reference/processing-modules/split-toning/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      
+      <guid>https://darktable-org.github.io/dtdocs/de/module-reference/processing-modules/split-toning/</guid>
+      <description>Teiltonung erzeugt einen zweifarbigen linearen Tonungseffekt, bei dem die Schatten und Spitzlichter durch zwei unterschiedliche Farben repräsentiert werden.
+Das Modul Ton-Splitting konvertiert Bilder in Schwarz/Weiß und hat für Farbbilder nur einen limitierten Vorteil. Um das traditionelle Ton-Splitting zu machen, sollten die Inputs in dieses Modul monochrom sein.
+🔗Moduleinstellungen  Schatten- und Spitzlichtfarbe Diese Regler dienen dazu, die Farbe des Teiltonung-Effekts einzustellen. Sie können die gewünschte Farbe und Sättigung sowohl für die Schatten als auch für die Spitzlichter wählen.</description>
+    </item>
+    
+    <item>
+      <title>Tiefpass</title>
+      <link>https://darktable-org.github.io/dtdocs/de/module-reference/processing-modules/lowpass/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      
+      <guid>https://darktable-org.github.io/dtdocs/de/module-reference/processing-modules/lowpass/</guid>
+      <description>Ein Tiefpassfilter (z. B. Gaußscher Weichzeichner) mit zusätzlicher Kontrolle des Ergebnisses von Kontrast und Sättigung.  Die primäre Verwendung des Tiefpassfilters erfolgt in Kombination mit einem Mischmodus. Probieren Sie die Voreinstellung mit dem Namen lokale Kontrast-Maske mit einem überlagern Mischmodus aus.
+  🔗Moduleinstellungen  Radius Stellen Sie den Radius der Unschärfe ein. Weichzeichnen mit Mit folgenden Weichzeichnungs-Algorithmus :  gaußscher Weichzeichner: verwische alle Bild-Kanäle (L,a,b)    bilateraler Filter: Nur den L Kanal weichzeichnen führt zu einer kantenschonenden Unschärfe.</description>
+    </item>
+    
+    <item>
+      <title>Tonemapping (veraltet)</title>
+      <link>https://darktable-org.github.io/dtdocs/de/module-reference/processing-modules/tone-mapping/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      
+      <guid>https://darktable-org.github.io/dtdocs/de/module-reference/processing-modules/tone-mapping/</guid>
+      <description>Beachte, dass dieses Modul seit darktable 3.4 veraltet ist und nicht länger gebraucht werden sollte. Bitte gebrauche stattdessen das Modul Tonwert-Equalizer..
+ Dieses Modul komprimiert den Tonwertumfang von HDR-Bildern, sodass sie mit Hilfe des Durand-Algorithmus von 2002.
+Der zugrundeliegende Algorithmus verwendet einen bilateralen Filter, um ein Bild in eine grobe Basisschicht und eine Detailschicht zu zerlegen. Der Kontrast der Basisschicht wird komprimiert, während die Detailschicht erhalten bleibt, dann werden beide Schichten neu kombiniert.</description>
+    </item>
+    
+    <item>
+      <title>Tonwert Kurve</title>
+      <link>https://darktable-org.github.io/dtdocs/de/module-reference/processing-modules/tone-curve/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      
+      <guid>https://darktable-org.github.io/dtdocs/de/module-reference/processing-modules/tone-curve/</guid>
+      <description>Ein klassisches Werkzeug der digitalen Fotografie, um die Tonwerte eines Bildes zu ändern, mittels Kurven.
+Dieses Modul ist sehr ähnlich zum Modul RGB Kurve, aber es arbeitet im Lab Farbraum.
+Aktiviere die Farb-Pipette, um die angewählten Werte im angezeigten Histogramm anzuzeigen (Ctrl+klick, um dem Farb-Pipette im Flächenmodus zu nutzen). Numerische (Lab) Werte der Eingabe und Ausgabe (siehe unten) am angewählten Punkt oder der Fläche werden oben links der Grafik angezeigt.</description>
+    </item>
+    
+    <item>
+      <title>Tonwert-Equalizer</title>
+      <link>https://darktable-org.github.io/dtdocs/de/module-reference/processing-modules/tone-equalizer/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      
+      <guid>https://darktable-org.github.io/dtdocs/de/module-reference/processing-modules/tone-equalizer/</guid>
+      <description>Abwedeln und dabei den lokalen Kontrast bewahren.
+Wenn es zusammen mit Filmic RGB genutzt wird, dann ersetzt dieses Modul andere Tone Mapping Module wie die Module Basiskurve, sSchatten und Spitzlichter, Ton Kurve und Zonen System (veraltet). Das Modul arbeitet im linearen RGB Farbraum und nutzt eine benutzerdefinierte Maske für Anpassungen beim Abwedeln, was hilft, den lokalen Kontrast im Bild beizubehalten.
+Das folgende Diagramm beschreibt wie der Ton-Equalizer arbeitet:
+    Kreiere eine monochrome geführte Maske, die das Bild in Regionen mit gleicher Helligkeit aufteilt.</description>
+    </item>
+    
+    <item>
+      <title>Tote Pixel</title>
+      <link>https://darktable-org.github.io/dtdocs/de/module-reference/processing-modules/hot-pixels/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      
+      <guid>https://darktable-org.github.io/dtdocs/de/module-reference/processing-modules/hot-pixels/</guid>
+      <description>Dieses Modul ist in der Lage, tote Pixel automatisch zu erkennen und zu eliminieren.
+Tote Pixel sind Pixel, bei denen es nicht gelungen ist, die Helligkeit korrekt zu erfassen. Erkannte tote Pixel werden durch einen Durchschnittswert ihrer Nachbarn ersetzt.
+🔗Moduleinstellungen  Schwellenwert Die Schwelle der Erkennung, d.h. wie stark der Wert eines Pixels von seinen Nachbarn abweichen muss, um als totes Pixel betrachtet zu werden. Stärke Die Stärke der Verschmelzung von toten Pixeln mit ihrer Umgebung.</description>
+    </item>
+    
+    <item>
+      <title>Velvia</title>
+      <link>https://darktable-org.github.io/dtdocs/de/module-reference/processing-modules/velvia/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      
+      <guid>https://darktable-org.github.io/dtdocs/de/module-reference/processing-modules/velvia/</guid>
+      <description>Sättige Pixel wieder in einer gewichteten Art, die mehr Gewicht dem schwarz und Weiß und den weniger gesättigten Pixeln gibt.
+🔗Moduleinstellungen  Stärke Dieser Regler kontrolliert die Stärke des Effekts. Mittenbetonung Reduziere den Effekt bei Mitteltönen, um unnatürliche Hauttöne zu vermeiden. Der Bias-Schieberegler für die Mitteltöne verringert Mitteltonschutz und verstärkt den Velvia-Effekt insgesamt.  </description>
+    </item>
+    
+    <item>
+      <title>Verflüssigen</title>
+      <link>https://darktable-org.github.io/dtdocs/de/module-reference/processing-modules/liquify/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      
+      <guid>https://darktable-org.github.io/dtdocs/de/module-reference/processing-modules/liquify/</guid>
+      <description>Das Modul Verflüssigen bietet eine vielseitige Möglichkeit, Pixel zu bewegen, indem es freie Stilverzerrungen auf Teile des Bildes anwendet. Dafür gibt es drei Werkzeuge: Punkte, Linien und Kurven.
+🔗Knoten Jedes Werkzeug zum Verflüssigen basiert auf Knotenpunkten. Ein Punkt besteht aus einem einzelnen Knoten, eine Linie oder eine Kurve, die aus einer Sequenz von verbundenen Knoten besteht, die einen Pfad definieren.
+Jede Instanz des Moduls Verflüssigen ist limitiert bei einem Maximum von 100 Knoten &amp;ndash; für mehr Knoten verwende mehrere Instanzen des Verflüssigung-Moduls.</description>
+    </item>
+    
+    <item>
+      <title>Verlaufsfilter</title>
+      <link>https://darktable-org.github.io/dtdocs/de/module-reference/processing-modules/graduated-density/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      
+      <guid>https://darktable-org.github.io/dtdocs/de/module-reference/processing-modules/graduated-density/</guid>
+      <description>Simuliere einen abgestuften Dichte-Filter um die korrekte Belichtung und die Farben in einer progressiven Art zu korrigieren.
+Eine Linie wird am Bildschirm angezeigt, mit welcher die Position und die Drehung des Verlaufes mit der Maus eingestellt werden können.
+Dieses Modul ist dafür bekannt, dass es unter bestimmten Bedingungen Banding-Artefakte hervorruft; Sie sollten in Betracht ziehen, das Modul dithering zu aktivieren, um die Folgen etwas abzumildern.
+🔗Moduleinstellungen  Dichte Stellen Sie die Dichte des Filters in [EV] ein.</description>
+    </item>
+    
+    <item>
+      <title>Vignettierung</title>
+      <link>https://darktable-org.github.io/dtdocs/de/module-reference/processing-modules/vignetting/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      
+      <guid>https://darktable-org.github.io/dtdocs/de/module-reference/processing-modules/vignetting/</guid>
+      <description>Erzeugt eine Vignettierung (Veränderung der Helligkeit/Sättigung an den Rändern).
+Die Vignettierung ist eine Modifizierung der Helligkeit und Sättigung an den Rändern eines Bildes in einer spezifizierten Form. Das Modul verfügt über einen umfangreichen Satz von Parametern, mit denen die Wirkung präzise eingestellt werden kann.
+ Beachte: Dieses Modul ist dafür bekannt, dass es unter bestimmten Bedingungen Banding-Artefakte hervorruft; Sie sollten in Betracht ziehen, das Modul Dithering zu aktivieren, um das abzuschwächen.</description>
+    </item>
+    
+    <item>
+      <title>Wasserzeichen</title>
+      <link>https://darktable-org.github.io/dtdocs/de/module-reference/processing-modules/watermark/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      
+      <guid>https://darktable-org.github.io/dtdocs/de/module-reference/processing-modules/watermark/</guid>
+      <description>Das Wasserzeichenmodul bietet eine Möglichkeit, ein vektorbasiertes Überlagerungsbild auf Ihr Bild zu rendern. Wasserzeichen sind Standard-SVG-Dokumente und können z. B. mit Hilfe von Inkscape.
+Der SVG-Prozessor in darktable ersetzt auch Zeichenketten innerhalb des SVG-Dokuments, der es erlaubt, bildabhängige Informationen wie Blende, Belichtungszeit und andere Metadaten in das Wasserzeichen einzubinden.
+Benutzerdefinierte Wasserzeichen werden in das Verzeichnis $HOME/.config/darktable/watermarks gestellt. Wenn Sie die Liste der verfügbaren Wasserzeichen aktualisiert haben, klicken Sie auf die Schaltfläche&amp;quot;Reload&amp;quot; rechts neben dem Dateinamen des Wasserzeichens.</description>
+    </item>
+    
+    <item>
+      <title>Weichzeichnen</title>
+      <link>https://darktable-org.github.io/dtdocs/de/module-reference/processing-modules/soften/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      
+      <guid>https://darktable-org.github.io/dtdocs/de/module-reference/processing-modules/soften/</guid>
+      <description>Dieses Modul ist ein künstlerisches Element, das ein weiches Bild erzeugt, das allgemein als Orton-Effekt bekannt ist.
+Michael Orton erzielte seine Ergebnisse auf dem Dia-Film, indem er zwei Aufnahmen derselben Szene verwendete: Eine gut belichtete und eine überbelichtete; er benutzte dann eine Dunkelkammertechnik, um diese zu einem endgültigen Bild zu verschmelzen, in dem das überbelichtete Bild verschwommen war.
+Dieses Modul ist fast eine Kopie von Ortons analogem Prozess in die digitale Domäne.</description>
+    </item>
+    
+    <item>
+      <title>Weißabgleich</title>
+      <link>https://darktable-org.github.io/dtdocs/de/module-reference/processing-modules/white-balance/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      
+      <guid>https://darktable-org.github.io/dtdocs/de/module-reference/processing-modules/white-balance/</guid>
+      <description>Stelle den Weißabgleich des Bildes durch Verändern von Temperatur und Farbton, und so einen Koeffizienten für jeden RGB-Kanal definieren, oder von einer Liste mit vordefinierten Weißabgleichs auszuwählen,
+Der Standardwert für dieses Modul wird aus den Exifdaten der Kamera gelesen.
+Der Weißabgleich ist nicht wirklich gedacht als &amp;ldquo;kreatives&amp;rdquo; Modul &amp;ndash; das primäre Ziel ist es, den Weißabgleich des Bildes technisch so zu korrigieren, dass neutrale Objekte im Bild mit neutralen Farbe dargestellt werden.</description>
+    </item>
+    
+    <item>
+      <title>Werte</title>
+      <link>https://darktable-org.github.io/dtdocs/de/module-reference/processing-modules/levels/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      
+      <guid>https://darktable-org.github.io/dtdocs/de/module-reference/processing-modules/levels/</guid>
+      <description>Ein Werkzeug zum Einstellen von schwarzen, weißen und mittelgrauen Punkten.
+Das Werte-Werkzeug bietet die zwei Betriebsarten:
+ Manuell Im manuellen Modus zeigt das Werte-Werkzeug ein Histogramm des Bildes und drei Balken mit Griffen an. Durch Ziehen der Griffe werden die Töne im Bild verändert. Die Balken steuern die schwarzen, mittleren Grau- und Weißpunkte in absoluten Werten der Bildhelligkeit (der L-Wert von Lab).  Verschiebe den schwarzen und weißen Balken so, dass sie mit dem linken und rechten Rand des Histogramms übereinstimmen, sodass das Ausgabebild den gesamten verfügbaren Tonwertumfang abdeckt, und den Kontrast des Bildes erhöht.</description>
+    </item>
+    
+    <item>
+      <title>Zensurieren</title>
+      <link>https://darktable-org.github.io/dtdocs/de/module-reference/processing-modules/censorize/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      
+      <guid>https://darktable-org.github.io/dtdocs/de/module-reference/processing-modules/censorize/</guid>
+      <description>Degradiert Teile des Bildes in einer ästhetischen gefälligen Art, um Leute/Objekte zu anonymisieren, oder um Körperteile zu verstecken.
+Zensurieren arbeitet in linearen RGB Farbraum, um eine physikalisch korrekte gaußsche Unschärfe und gaußsches Lichter-rauschen einzubringen.
+Neben der Anonymisierung kann dieses Modul für deine breite Palette kreativer Verwendungen angewendet werden, z.B.:
+  Kombiniere eine einfache Unschärfe mit einem mehrfachen Misch-Modus, um ein realistisches Ausblühen zu erzielen (Orton-Effekt).
+  Kombiniere ein simples Verwischen mit einem subtrahierenden Misch-Modus und niedriger Opazität um unscharfe Maske, wie sie gebraucht wird im Modul schärfen, aber in einem RGB Szene-referierten Raum.</description>
+    </item>
+    
+    <item>
+      <title>Zonensystem (veraltet)</title>
+      <link>https://darktable-org.github.io/dtdocs/de/module-reference/processing-modules/zone-system/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      
+      <guid>https://darktable-org.github.io/dtdocs/de/module-reference/processing-modules/zone-system/</guid>
+      <description>Bitte beachte, dass dieses Modul seit darktable 3.4 veraltet ist und für neue Bearbeitungen nicht mehr gebraucht werden sollte. Bitte nutze das Modul Teonwert Equalizer oder mehrere Instanzen des Moduls Belichtung zusammen mit parametrischen Masken, um in eine Zone zu kommen.
+ Dieses Modul ist eine weitere Möglichkeit, die Helligkeit Ihres Bildes zu verändern, basierend auf Ansel Adams Zonen System.
+Nach dem Konzept von Ansel Adams ist die Helligkeit (basierend auf dem L-Kanal von Lab) in mehrere Zonen unterteilt, die von reinem Schwarz bis zu reinem Weiß reichen.</description>
+    </item>
+    
+    <item>
+      <title>Zuschneiden und drehen</title>
+      <link>https://darktable-org.github.io/dtdocs/de/module-reference/processing-modules/crop-rotate/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      
+      <guid>https://darktable-org.github.io/dtdocs/de/module-reference/processing-modules/crop-rotate/</guid>
+      <description>In diesem Modul kann das Bild beschnitten, gedreht und die Perspektive korrigiert werden. Es beinhaltet auch viele nützliche Hilfslinien, die beim Benutzen des Werkzeuges unterstützen.
+Wenn die Benutzeroberfläche dieses Moduls im Fokus ist, wird das unbeschnittene Bild mit überlagerten Griffen und Hilfslinien zum Beschneiden des Bildes angezeigt.
+  Passe die Größe durch Ziehen der Kanten- und Eckangriffe.
+Passe den Beschnitt an durch Ziehen der Rahmen- und Eckpunkte innerhalb der Kanten- und Eckangriffe.</description>
+    </item>
+    
+    <item>
+      <title>Überstrahlung</title>
+      <link>https://darktable-org.github.io/dtdocs/de/module-reference/processing-modules/bloom/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      
+      <guid>https://darktable-org.github.io/dtdocs/de/module-reference/processing-modules/bloom/</guid>
+      <description>Kreiere einen weichen Bloom-Effekt.
+Dieses Modul nimmt Highlights auf, verwischt sie und mischt das Resultat dann mit dem Original-Bild
+🔗Moduleinstellungen  Größe Stellt die räumliche Ausdehnung des Bloom-Effekts dar. Schwellenwert Stelle die Schwelle für die Erhöhung der Helligkeit ein. Stärke die Stärke der Überbelichtung.  </description>
+    </item>
+    
+  </channel>
+</rss>

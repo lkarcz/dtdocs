@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>máscaras on darktable 3.6 user manual</title>
+    <link>https://darktable-org.github.io/dtdocs/pt-br/darkroom/masking-and-blending/masks/</link>
+    <description>Recent content in máscaras on darktable 3.6 user manual</description>
+    <generator>Hugo -- gohugo.io</generator><atom:link href="https://darktable-org.github.io/dtdocs/pt-br/darkroom/masking-and-blending/masks/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>visão geral</title>
+      <link>https://darktable-org.github.io/dtdocs/pt-br/darkroom/masking-and-blending/masks/overview/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      
+      <guid>https://darktable-org.github.io/dtdocs/pt-br/darkroom/masking-and-blending/masks/overview/</guid>
+      <description>Máscaras permitem que você limite o efeito de um módulo de maneira que ele somente seja aplicado em certas partes da imagem.
+Uma máscara pode ser vista como uma imagem em tons de cinza onde cada pixel tem valor entre 0 e 1 (ou entre 0% e 100%). Este valor é a opacidade, e é usado para determinar quanto um módulo afeta cada pixel.
+As seções a seguir mostram como construir máscaras no darktable.</description>
+    </item>
+    
+    <item>
+      <title>refinamento de máscara e controles adicionais</title>
+      <link>https://darktable-org.github.io/dtdocs/pt-br/darkroom/masking-and-blending/masks/refinement-controls/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      
+      <guid>https://darktable-org.github.io/dtdocs/pt-br/darkroom/masking-and-blending/masks/refinement-controls/</guid>
+      <description>Quando uma máscara paramétrica está ativa vários deslizadores adicionais são mostrados, permitindo que a máscara seja refinada.
+ limiar de detalhes Este controle permite alterar a opacidade da máscara baseando-se na quantidade de detalhes na imagem. Use este deslizador para selecionar áreas com muito detalhes (valores positivos) ou áreas que são &amp;ldquo;planas&amp;rdquo; e com poucos detalhes (valores negativos). O padrão (zero) evita o refinamento de detalhes. Isto é principalmente útil para aplicar efeitos melhoria de nitidez e de suavização ignorando as partes desfocadas da imagem, ou para deixar nítidas somente as partes desfocadas, prevenindo nitidez excessiva nas regiões em foco.</description>
+    </item>
+    
+    <item>
+      <title>máscaras de martiz de pixels</title>
+      <link>https://darktable-org.github.io/dtdocs/pt-br/darkroom/masking-and-blending/masks/raster/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      
+      <guid>https://darktable-org.github.io/dtdocs/pt-br/darkroom/masking-and-blending/masks/raster/</guid>
+      <description>Como descrito nas sessões anteriores, a saída final da máscara de um módulo (o efeito combinado de máscaras desenhadas e paramétricas) é uma matriz de pixels em tons de cinza representando quanto o efeito do módulo deve ser aplicado em cada pixel. Esta imagem/matriz de pixels é guardada internamente por módulos ativos e pode ser reusada posteriormente por outros módulos na pixelpipe.
+Assim como com qualquer máscara, se a opacidade do valor de um pixel na matriz de pixels é zero, a entrada do módulo é passada pelo módulo sem modificações.</description>
+    </item>
+    
+  </channel>
+</rss>

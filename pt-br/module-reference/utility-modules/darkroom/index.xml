@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>sala escura on darktable 3.6 user manual</title>
+    <link>https://darktable-org.github.io/dtdocs/pt-br/module-reference/utility-modules/darkroom/</link>
+    <description>Recent content in sala escura on darktable 3.6 user manual</description>
+    <generator>Hugo -- gohugo.io</generator><atom:link href="https://darktable-org.github.io/dtdocs/pt-br/module-reference/utility-modules/darkroom/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>alerta de superexposição de raw</title>
+      <link>https://darktable-org.github.io/dtdocs/pt-br/module-reference/utility-modules/darkroom/raw-overexposed/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      
+      <guid>https://darktable-org.github.io/dtdocs/pt-br/module-reference/utility-modules/darkroom/raw-overexposed/</guid>
+      <description>Realce as áreas da imagem onde os canais de cores do arquivo de entrada bruto são cortados.
+Canais de cores cortadas implicam em uma imagem superexposta com perda de informações nas áreas afetadas. Algumas dessas informações podem ser recuperadas usando os módulos reconstrução de realce, reconstrução de cor ou rbg fílmico.
+Clique no  ícone para exibir/ocultar a sobreposição de aviso. Clique com o botão direito no ícone para abrir uma caixa de diálogo contendo os seguintes parâmetros de configuração.</description>
+    </item>
+    
+    <item>
+      <title>avaliação de cores</title>
+      <link>https://darktable-org.github.io/dtdocs/pt-br/module-reference/utility-modules/darkroom/color-assessment/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      
+      <guid>https://darktable-org.github.io/dtdocs/pt-br/module-reference/utility-modules/darkroom/color-assessment/</guid>
+      <description>Avalia as cores e o brilho de sua imagem usando as condições de visualização recomendadas pelo ISO 12646:2008.
+Ao desenvolver uma imagem, a maneira como percebemos o brilho, o contraste e a saturação é influenciada pelas condições do ambiente ao redor. Se uma imagem for exibida contra um fundo escuro, como acontece com o tema padrão no darktable, pode ter uma série de efeitos adversos em nossa percepção da imagem:</description>
+    </item>
+    
+    <item>
+      <title>capturas instantâneas</title>
+      <link>https://darktable-org.github.io/dtdocs/pt-br/module-reference/utility-modules/darkroom/snapshots/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      
+      <guid>https://darktable-org.github.io/dtdocs/pt-br/module-reference/utility-modules/darkroom/snapshots/</guid>
+      <description>Armazena capturas instantâneas de revelações e compara com a edição atual.
+Uma captura instantânea é um bitmap armazenado da imagem central na visualização da sala escura. As capturas instantâneas podem ser obtidas em qualquer ponto do processo de revelação e, posteriormente, sobrepostos na visualização central atual. Isso permite que você faça uma comparação lado a lado (por padrão, esquerda=captura instantânea, direita=edição atual) enquanto ajusta os parâmetros de um módulo. Isso também pode ser combinado com o módulo pilha de histórico para comparar um instantâneo com os diferentes estágios da revelação.</description>
+    </item>
+    
+    <item>
+      <title>gerenciador de duplicatas</title>
+      <link>https://darktable-org.github.io/dtdocs/pt-br/module-reference/utility-modules/darkroom/duplicate-manager/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      
+      <guid>https://darktable-org.github.io/dtdocs/pt-br/module-reference/utility-modules/darkroom/duplicate-manager/</guid>
+      <description>Visualiza e cria duplicatas da imagem atual.
+O gerenciador de duplicatas lista todas as versões da imagem atual da sala escura juntamente às suas miniaturas. Mantenha pressionado o botão esquerdo do mouse em uma miniatura para mostrar temporariamente essa versão na vista central. Clique duas vezes para mudar para esta versão e editá-la.
+Os botões no canto superior direito permitem que você crie novas duplicatas da imagem atual. Você pode criar uma versão &amp;lsquo;virgem&amp;rsquo; (com uma pilha de histórico vazia) ou uma duplicata exata da imagem atual.</description>
+    </item>
+    
+    <item>
+      <title>linha de informação da imagem</title>
+      <link>https://darktable-org.github.io/dtdocs/pt-br/module-reference/utility-modules/darkroom/image-info-line/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      
+      <guid>https://darktable-org.github.io/dtdocs/pt-br/module-reference/utility-modules/darkroom/image-info-line/</guid>
+      <description>Exibir informações sobre a imagem atual em um painel da sala escura.
+O conteúdo desta linha pode ser definido em preferências &amp;gt; sala escura. Consulte a seção variáveis para obter informações sobre as variáveis que podem ser usadas aqui. Você também pode inserir uma nova linha com $(NL).
+A linha de informação da imagem pode ser exibida no painel superior, inferior, esquerdo ou direito dependendo de um item de configuração adicional em preferências &amp;gt; sala escura.</description>
+    </item>
+    
+  </channel>
+</rss>

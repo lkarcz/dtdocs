@@ -1,0 +1,93 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>partagé on darktable 3.6 user manual</title>
+    <link>https://darktable-org.github.io/dtdocs/fr-fr/module-reference/utility-modules/shared/</link>
+    <description>Recent content in partagé on darktable 3.6 user manual</description>
+    <generator>Hugo -- gohugo.io</generator><atom:link href="https://darktable-org.github.io/dtdocs/fr-fr/module-reference/utility-modules/shared/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>collections</title>
+      <link>https://darktable-org.github.io/dtdocs/fr-fr/module-reference/utility-modules/shared/collections/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      
+      <guid>https://darktable-org.github.io/dtdocs/fr-fr/module-reference/utility-modules/shared/collections/</guid>
+      <description>Filtrer les images affichées dans la table lumineuse et le bandeau pellicule en utilisant les attributs des images. Cet ensemble d&amp;rsquo;images filtrées est appelé collection.
+Importing images into darktable stores information about them (filename, path, Exif data, data from XMP sidecar files etc.) in darktable&amp;rsquo;s library database. A collection may be defined by applying filtering rules to these attributes, thus creating a subset of images to display in the lighttable view and the filmstrip module.</description>
+    </item>
+    
+    <item>
+      <title>collections récentes</title>
+      <link>https://darktable-org.github.io/dtdocs/fr-fr/module-reference/utility-modules/shared/recent-collections/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      
+      <guid>https://darktable-org.github.io/dtdocs/fr-fr/module-reference/utility-modules/shared/recent-collections/</guid>
+      <description>Affiche une liste des collections récemment utilisées, générées par le module collections.
+Cliquez sur une entrée pour rouvrir la collection sélectionnée. Cela met également à jour le module de collections avec les critères et règles de filtrage appropriés.</description>
+    </item>
+    
+    <item>
+      <title>détection de focus</title>
+      <link>https://darktable-org.github.io/dtdocs/fr-fr/module-reference/utility-modules/shared/focus-peaking/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      
+      <guid>https://darktable-org.github.io/dtdocs/fr-fr/module-reference/utility-modules/shared/focus-peaking/</guid>
+      <description>Identifie quelles parties de l&amp;rsquo;image contiennent des bords nets, ce qui indique généralement que ces zones sont au point.
+Le module s&amp;rsquo;active en cliquant sur l&amp;rsquo;icône (  ). Il met en évidence les parties nettes de l&amp;rsquo;image avec un affichage en surbrillance jaune, vert et bleu :
+Le module fonctionne en filtrant le bruit de l&amp;rsquo;image, en mesurant les gradients d&amp;rsquo;intensité dans l&amp;rsquo;image et en calculant des statistiques de moyenne et d&amp;rsquo;écart type.</description>
+    </item>
+    
+    <item>
+      <title>géolocalisation</title>
+      <link>https://darktable-org.github.io/dtdocs/fr-fr/module-reference/utility-modules/shared/geotagging/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      
+      <guid>https://darktable-org.github.io/dtdocs/fr-fr/module-reference/utility-modules/shared/geotagging/</guid>
+      <description>Importe et applique les données de traces GPX à une sélection d&amp;rsquo;images.
+Ce module est commun aux vues table lumineuse et carte. La vue carte fournit un mode avancé qui vous permet de prévisualiser la position des images le long des traces GPS tout en ajustant la date/heure (décalage) et le fuseau horaire des images.
+🔗présentation des flux de travail Un récepteur GPS calcule sa position courante à partir des informations qu&amp;rsquo;il reçoit des satellites et les enregistre – avec la date et l&amp;rsquo;heure courante – dans un fichier GPX.</description>
+    </item>
+    
+    <item>
+      <title>histogramme</title>
+      <link>https://darktable-org.github.io/dtdocs/fr-fr/module-reference/utility-modules/shared/histogram/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      
+      <guid>https://darktable-org.github.io/dtdocs/fr-fr/module-reference/utility-modules/shared/histogram/</guid>
+      <description>Une représentation graphique des niveaux de lumière de l&amp;rsquo;image développée.
+  Survolez le graphique pour faire apparaître les boutons de contrôle d&amp;rsquo;affichage. Le bouton le plus à gauche permet de changer le mode d&amp;rsquo;affichage entre histogramme, forme d&amp;rsquo;onde, ou radar. Le bouton d&amp;rsquo;à côté définit comment s&amp;rsquo;affiche les données du mode courant. Dans le cas des modes histogramme et forme d&amp;rsquo;onde, les trois carrés colorés de droite permettent l&amp;rsquo;affichage ou non des canaux rouge, vert et bleu.</description>
+    </item>
+    
+    <item>
+      <title>informations de l&#39;image</title>
+      <link>https://darktable-org.github.io/dtdocs/fr-fr/module-reference/utility-modules/shared/image-information/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      
+      <guid>https://darktable-org.github.io/dtdocs/fr-fr/module-reference/utility-modules/shared/image-information/</guid>
+      <description>Affiche les informations contenues dans les données EXIF d&amp;rsquo;une image ainsi qu&amp;rsquo;un certain nombre de champs spécifiques à darktable.
+Lorsque vous passez la souris sur les vignettes des images, les données affichées sont automatiquement mises à jour avec les informations de l&amp;rsquo;image actuellement sous le curseur de la souris.
+Lorsque plusieurs images sont sélectionnées et que le focus n&amp;rsquo;est pas sur une seule image, le module n&amp;rsquo;affiche que des informations qui sont les mêmes pour toutes les images.</description>
+    </item>
+    
+    <item>
+      <title>pellicule</title>
+      <link>https://darktable-org.github.io/dtdocs/fr-fr/module-reference/utility-modules/shared/filmstrip/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      
+      <guid>https://darktable-org.github.io/dtdocs/fr-fr/module-reference/utility-modules/shared/filmstrip/</guid>
+      <description>La pellicule peut être utilisée pour basculer rapidement entre les images dans n&amp;rsquo;importe quelle vue de darktable. Les images dont les miniatures sont affichées dans la pellicules sont les mêmes que celles qui sont affichées dans la vue table lumineuse et sont définies par la collection actuellement sélectionnée.
+  La pellicule peut être activée et désactivée à l&amp;rsquo;aide du raccourci Ctrl+F. La hauteur du panneau de la pellicule peut être modifiée en cliquant et en faisant glisser sa bordure supérieure.</description>
+    </item>
+    
+    <item>
+      <title>éditeur de métadonnées</title>
+      <link>https://darktable-org.github.io/dtdocs/fr-fr/module-reference/utility-modules/shared/metadata-editor/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      
+      <guid>https://darktable-org.github.io/dtdocs/fr-fr/module-reference/utility-modules/shared/metadata-editor/</guid>
+      <description>Modifie les métadonnées des images sélectionnées.
+Les métadonnées sont du texte au format libre (titre, description, créateur, éditeur, droits, etc.) décrivant vos images.
+🔗les contrôles du module  champs de saisie des métadonnées Un champ distinct est affiché pour chaque élément des métadonnées. Maintenez la touche CTRL enfoncée tout en déroulant avec la molette souris pour augmenter la hauteur d&amp;rsquo;un champ. Appuyez sur CTRL + Entrée pour insérer une nouvelle ligne.</description>
+    </item>
+    
+  </channel>
+</rss>

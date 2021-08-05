@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Karte on darktable 3.6 user manual</title>
+    <link>https://darktable-org.github.io/dtdocs/de/module-reference/utility-modules/map/</link>
+    <description>Recent content in Karte on darktable 3.6 user manual</description>
+    <generator>Hugo -- gohugo.io</generator><atom:link href="https://darktable-org.github.io/dtdocs/de/module-reference/utility-modules/map/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Karteneinstellungen</title>
+      <link>https://darktable-org.github.io/dtdocs/de/module-reference/utility-modules/map/map-settings/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      
+      <guid>https://darktable-org.github.io/dtdocs/de/module-reference/utility-modules/map/map-settings/</guid>
+      <description>Wähle die bevorzugte Karte von diversen Anbietern. Einige werden unterschiedliche Ebenen (Satellitenansicht usw.) zeigen, zwischen denen du wählen kannst
+🔗Moduleinstellungen  Quelle der Karte Wähle hier den Anbieter der Quelle der Karte. Maximale Anzahl Polygon-Punkte Das Modul Finde den Ort zeigt keine Polygone an mit mehr Polygon-Punkten, aus Gründen der Performance. Normalerweise hat ein Landes-Polygon zwischen 50&#39;000 und 150&#39;000 Punkte. OSD anzeigen Wähle, ob die OSD Kontrollen oben links im Fenster angezeigt werden sollen.</description>
+    </item>
+    
+    <item>
+      <title>Lokation finden</title>
+      <link>https://darktable-org.github.io/dtdocs/de/module-reference/utility-modules/map/find-location/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      
+      <guid>https://darktable-org.github.io/dtdocs/de/module-reference/utility-modules/map/find-location/</guid>
+      <description>Suche eine Position auf der Karte, dafür musst du mit dem Internet verbunden sein.
+Um dieses Modul zu brauchen, schreibe den Namen einer Ortschaft oder Adresse, dann drücke Enter und eine Liste mit Ergebnissen wird angezeigt. Klicke auf eines der angezeigten Resultate, dann wird die Karte dahin zoomen. Ein Umriss dieses Ortes oder ein Pin, der auf den Ort zeigt, wird angezeigt. Ziehe Bilder vom Filmstreifen unten am Bildschirm zu diesem Ort auf der Karte &amp;ndash; die GPS Daten werden dem Bild beigefügt.</description>
+    </item>
+    
+    <item>
+      <title>Orte</title>
+      <link>https://darktable-org.github.io/dtdocs/de/module-reference/utility-modules/map/locations/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      
+      <guid>https://darktable-org.github.io/dtdocs/de/module-reference/utility-modules/map/locations/</guid>
+      <description>Erstelle Gebiete oder Orte und organisiere sie mittels hierarchischen Tags.
+Ein Ort wird, sobald er ausgewählt ist, als Form auf der Karte angezeigt. Anfänglich wird jeder Ort als Quadrat oder Kreis angezeigt was jedoch mittels Anpassung der Höhe und/oder Breite der Form in ein Rechteck oder Ellipse geändert werden kann.
+Ein Ort kann auch von einem OpenStreetMap Region Polygon kreiert werden (Stadt/Land). Um das zu erreichen, stelle zuerst sicher, dass der Parameter maximale Anzahl Polygon-Punkte ausreichend groß ist (gewisse Länder-Polygone brauchen mehr als 150&#39;000 Punkte).</description>
+    </item>
+    
+  </channel>
+</rss>

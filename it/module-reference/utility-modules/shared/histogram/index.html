@@ -1,0 +1,451 @@
+<!doctype html>
+<html lang="it">
+    <head>
+      <meta charset="utf-8">
+<meta http-equiv="x-ua-compatible" content="ie=edge">
+<title>darktable 3.6 user manual - Istogramma</title>
+<meta name="description" content="">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+
+
+
+
+
+
+
+      <link rel="stylesheet" href="/dtdocs/css/style.min.0b9ee61b5ab5faa3c51fd0bbc0aea89a51f75f4945f6e6be8bea2f0095b74633.css">
+      
+
+<script src="/dtdocs/js/jquery.js"></script>
+<script src="/dtdocs/js/popper.js" type="module"></script>
+<script src="/dtdocs/js/bootstrap.js"></script>
+<script src="/dtdocs/js/lunr.js"></script>
+<script src="/dtdocs/js/app.js"></script>
+
+
+    </head>
+    <body>
+        
+
+        <header class="navbar navbar-expand-lg sticky-top  navbar-dark bg-dark">
+   <a class="navbar-brand" href="/dtdocs" rel="home" title="darktable 3.6 user manual">
+	darktable 3.6 user manual
+    </a>
+    <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <div class="collapse navbar-collapse" id="navbarSupportedContent">
+        <ul class="navbar-nav ml-auto">
+	    
+	      <li class="nav-item dropdown" aria-describedby="language-picker-description">
+		   <p class="sr-only" id="language-picker-description"></p>
+		   <a class="nav-link dropdown-toggle" href="#" data-toggle="dropdown" role="button" aria-haspopup="true" aria-expanded="false">
+             <img src="https://darktable-org.github.io/dtdocs//language-icons/icon20x24px-exported-transparent.png" alt="Language Icon" height="20" class="translation-icon"/>
+		     <span>Translations</span>
+		   </a>
+		   <div class="dropdown-menu dropdonw-trans" role="listbox">
+		      <a class="dropdown-item" aria-selected="true" hreflang="it" role="option" lang="it" href="https://darktable-org.github.io/dtdocs/it/module-reference/utility-modules/shared/histogram/">Italian</a>
+		        
+		      <a class="dropdown-item" hreflang="en-us" role="option" lang="en-us" href="https://darktable-org.github.io/dtdocs/module-reference/utility-modules/shared/histogram/">English</a>
+		    
+		      <a class="dropdown-item" hreflang="fr-fr" role="option" lang="fr-fr" href="https://darktable-org.github.io/dtdocs/fr-fr/module-reference/utility-modules/shared/histogram/">Français</a>
+		    
+		      <a class="dropdown-item" hreflang="de" role="option" lang="de" href="https://darktable-org.github.io/dtdocs/de/module-reference/utility-modules/shared/histogram/">German</a>
+		    
+		      <a class="dropdown-item" hreflang="es" role="option" lang="es" href="https://darktable-org.github.io/dtdocs/es/module-reference/utility-modules/shared/histogram/">Espanol</a>
+		    
+		      <a class="dropdown-item" hreflang="pt-br" role="option" lang="pt-br" href="https://darktable-org.github.io/dtdocs/pt-br/module-reference/utility-modules/shared/histogram/">Portuguese</a>
+		    
+		      <a class="dropdown-item" hreflang="uk" role="option" lang="uk" href="https://darktable-org.github.io/dtdocs/uk/module-reference/utility-modules/shared/histogram/">Ukrainian</a>
+		    
+		   </div>
+	       </li>
+	    
+	</ul>
+        <ul>
+           <form class="form-inline my-2 my-lg-0">
+                <input id="search-input" class="form-control mr-sm-2" type="search" placeholder="Search" autocomplete="off" aria-label="Search">
+           </form>
+        </ul>
+
+
+    </div>
+</header>
+
+<div id="search-results" class="search-results">
+</div>
+
+
+        <div class="container-fluid">
+	    <div class="row">
+		<nav class="navigation col-sm-12 order-sm-12 col-md-3 order-md-1">
+		    <ul>
+   <li class="parent">
+      <i class="fa fa-plus-square toggle"></i>
+   
+
+      <a href="/dtdocs/it/print/" class="">
+          Stampa
+      </a>
+
+   <ul>
+   <li>
+      <i class="no-toggle"></i>
+   
+
+      <a href="/dtdocs/it/print/overview/" class="">
+          Introduzione
+      </a>
+
+   </li>
+   
+   <li>
+      <i class="no-toggle"></i>
+   
+
+      <a href="/dtdocs/it/print/print-view-layout/" class="">
+          Disposizione visualizzazione Stampa
+      </a>
+
+   </li>
+   </ul>
+   </li>
+   
+   <li class="parent">
+      <i class="fa fa-plus-square toggle"></i>
+   
+
+      <a href="/dtdocs/it/module-reference/" class="">
+          Module-references
+      </a>
+
+   <ul></ul>
+   </li>
+   </ul>
+
+		</nav>
+		<div class="content col-sm-12 order-sm-1 col-md-9 mx-md-auto order-md-12">
+		    
+
+
+
+<div class="crumbs">
+    <span class="crumb">
+	
+
+
+<a href='/dtdocs/it/'>darktable 3.6 user manual</a> / <a href='/dtdocs/it/module-reference/'>Module-references</a> / <a href='/dtdocs/it/module-reference/utility-modules/shared/'>condivisi</a> / Istogramma
+    </span>
+</div>
+
+<div class="prev-next row">
+    <div class="col-6">
+    
+	<a href="/dtdocs/it/module-reference/" class="next">&lt; Module-references</a>
+	
+    </div>
+    <div class="col-6">
+    
+    </div>
+</div>
+
+
+<article role="main">
+
+    <h1 class="title">
+        Istogramma
+    </h1>
+
+    
+
+    <p>Una descrizione visuale dei livelli di luce dell&rsquo;immagine sviluppata</p>
+<p>
+
+
+
+
+
+
+
+
+  
+    
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+<a href="/dtdocs/module-reference/utility-modules/shared/histogram/histogram.png"><img src="/dtdocs/module-reference/utility-modules/shared/histogram/histogram.png" alt="histogram"  class="w50"    /></a>
+
+</p>
+<p>Muovi il mouse sopra il pannello per mostrare i pulsanti che ti permettomp di cambiare la visualizzazione. Il pulsante all&rsquo;estrema sinistra ruota attraverso le modalità istogramma &ldquo;normale&rdquo;, a forma d&rsquo;onda e vectorscope. I pulsanti adiacenti controllano come i dati per la modalità corrente vengono visualizzati. In caso di istogramma normale e a forma d&rsquo;onda, i tre pulsanti colorati sulla destra sono interruttori per abilitare o disabilitare la visualizzazione dei canali rosso, verde e blu.</p>
+<p>Quando il mouse è sopra il pannello dell&rsquo;istogramma, tieni premuto il tasto Ctrl e usa la rotellina del mouse per cambiare l&rsquo;altezza del pannello. Puoi mostrare/nascondere interamente l&rsquo;istogramma con una scorciatoia da tastiera (predefinito Ctrl+Shift+H).</p>
+<p>For performance reasons, the histogram display is calculated from the image preview (the image displayed in the <a href="../darkroom/navigation.md">navigation</a> module) rather than the higher quality image displayed in the center view. The preview is calculated at a lower resolution and may use shortcuts to bypass more time-consuming image processing steps. Hence the display may not accurately represent fine detail in the image, and may deviate in other ways from the final developed image.</p>
+<h1 id="listogramma-normale"><a href="#listogramma-normale">🔗</a>l&rsquo;istogramma &ldquo;normale&rdquo;</h1>
+<p>
+
+
+
+
+
+
+
+
+  
+    
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+<a href="/dtdocs/module-reference/utility-modules/shared/histogram/histogram-regular.png"><img src="/dtdocs/module-reference/utility-modules/shared/histogram/histogram-regular.png" alt="histogram-regular"  class="w50"    /></a>
+
+</p>
+<p>The regular histogram shows the distribution of pixels by lightness for each color channel.</p>
+<p>Nello stato predefinito, i dati di tutti i tre canali colore RGB sono mostrati. L&rsquo;asse delle x va dallo 0% al 100% della luminosità per ciascun canale. L&rsquo;asse delle y fornisce il conteggio dei pixel con la data luminosità.</p>
+<p>Fai click sul penultimo pulsante a sinistra sul pannello per alternare tra scala logaritmica e lineare i dati sull&rsquo;asse delle y.</p>
+<h1 id="forma-donda"><a href="#forma-donda">🔗</a>forma d&rsquo;onda</h1>
+<p>
+
+
+
+
+
+
+
+
+  
+    
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+<a href="/dtdocs/module-reference/utility-modules/shared/histogram/histogram-waveform.png"><img src="/dtdocs/module-reference/utility-modules/shared/histogram/histogram-waveform.png" alt="istogramma a forma d&amp;rsquo;onda"  class="w50"    /></a>
+
+</p>
+<p>The waveform scope also includes spatial data about the image.</p>
+<p>L&rsquo;asse delle x della forma d&rsquo;onda rappresenta l&rsquo;asse delle x dell&rsquo;immagine &ndash; il lato destro della forma d&rsquo;onda rappresenta il lato destro dell&rsquo;immagine e il lato sinistro (della forma d&rsquo;onda) rappresenta il lato sinistro dell&rsquo;immagine.</p>
+<p>L&rsquo;asse delle y rappresenta la distribuzione dei pixel a seconda della luminosità per ciascun canale &ndash; la linea tratteggiata in alto rappresenta il 100% della luminosità (i valori superiori potrebbero essere tagliati), la linea tratteggiata al centro rappresenta il 50% della luminosità, e la base della forma d&rsquo;onda rappresenta lo 0% della luminosità.</p>
+<p>La luminosità di ciascun punto della forma d&rsquo;onda rappresenta il numero di pixel alla data posizione (l&rsquo;asse delle x) con la data luminosità (l&rsquo;asse delle y).</p>
+<p>Come per l&rsquo;istogramma &ldquo;normale&rdquo;, puoi mostrare selettivamente ciascuno dei canali rosso, verde e blu, cliccando sul pulsante relativo.</p>
+<p>Guarda <a href="https://www.darktable.org/2013/12/of-histograms-and-waveforms/" target="_blank">Of Histograms and Waveforms (Di istogrammi e forme d&rsquo;onda)</a> per maggiori dettagli sulla modalità forma d&rsquo;onda in darktable.</p>
+<h1 id="parata-rgb"><a href="#parata-rgb">🔗</a>parata rgb</h1>
+<p>
+
+
+
+
+
+
+
+
+  
+    
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+<a href="/dtdocs/module-reference/utility-modules/shared/histogram/histogram-parade.png"><img src="/dtdocs/module-reference/utility-modules/shared/histogram/histogram-parade.png" alt="istogramma parata"  class="w50"    /></a>
+
+</p>
+<p>La modalità parata rgb visualizza le stesse informazioni della forma d&rsquo;onda, ma i canali rosso, verde e blu sono mostrati fianco a fianco.</p>
+<p>Nella modalità forma d&rsquo;onda, cliccando sul secondo bottone dalla sinistra del pannello si alterna tra le visualizzazioni forma d&rsquo;onda (sovrapposto) e parata RGB.</p>
+<p>La parata RGB può essere utile per abbinare le intensità dei canali rosso, verde e blu. Inoltre può aiutare a capire le differenze tra la qualità singola di ciascun canale.</p>
+<h1 id="vettorscopio"><a href="#vettorscopio">🔗</a>vettorscopio</h1>
+<p>
+
+
+
+
+
+
+
+
+  
+    
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+<a href="/dtdocs/module-reference/utility-modules/shared/histogram/histogram-vectorscope.png"><img src="/dtdocs/module-reference/utility-modules/shared/histogram/histogram-vectorscope.png" alt="Istogramma vettorscopio"  class="w50"    /></a>
+
+</p>
+<p>Il vettorscopio mostra la <a href="https://en.wikipedia.org/wiki/Chromaticity" target="_blank">cromaticità</a> a prescindere di luminanza o dati spaziali.</p>
+<p>La distanza dal centro del grafico rappresenta la crominanza e l&rsquo;angolo rappresenta tinta. Le aree del graficono sono colorante in base alla cromaticità del colore a cui corrispondono nell&rsquo;immagine. Il grafico indica il &ldquo;volume&rdquo; del colore rappresentando i colori usati più di frequente con tinte più chiare.</p>
+<p>La scala cromatica del vettorscopio può essere sia lineare che logaritmica. Clicca sul secondo pulsante da sinistra sul pannello per alternare le due modalità.</p>
+<p>Il vettorscopio puà descrivere l&rsquo;immagine sia nello spazio colore <a href="https://en.wikipedia.org/wiki/CIELUV" target="_blank">CIELUV</a> che <a href="https://www.osapublishing.org/oe/fulltext.cfm?uri=oe-25-13-15131&amp;id=368272" target="_blank">JzAzBz</a>. Cliccando sul terzo pulsante da sinistra sul pannello alterna tra u*v* e AzBz. Il grafico CIELUV sarà calcolato più velocemente, ed è uno standard riconosciuto. JzAzBz potrebbe essere più accurato a livello percettivo.</p>
+<p>Il grafico include un &ldquo;anello della tinta&rdquo; che rappresenta il massimo valore di crominanza per ciascuna tinta (in valori RGB limitati) del profilo dell&rsquo;istogramma corrente. I primari/secondari RGB sono annotati con i cerchi.</p>
+<h2 id="note"><a href="#note">🔗</a>note</h2>
+<ul>
+<li>
+<p>L&rsquo;anello della tinta non è un <a href="../darkroom/gamut/">controllo della gamma colore</a>, in quanto un colore può essere nell&rsquo;anello e contemporaneamente essere fuori dalla gamma colore a causa della sua luminosità (scuro/chiaro).</p>
+</li>
+<li>
+<p>Quando si aggiusta un&rsquo;immagine sulla base di un color checker, si ottengono risultati più rapidi e accurati usano <a href="../../processing-modules/color-calibration/#extracting-settings-using-a-color-checker">calibra con un color checker</a> nel modulo <em>Calibrazione colore</em>.</p>
+</li>
+<li>
+<p>Il vettorscopio non ha una &ldquo;linea dell&rsquo;incarnato&rdquo;, la quale è una generalizzazione fallace piuttosto che uno standard universale.</p>
+</li>
+<li>
+<p>Il vettorscopio mostra una codifica colorimetrica dell&rsquo;immagine, che inevitabilmente differisce dalla percezione che l&rsquo;osservatore ha dell&rsquo;immagine.</p>
+</li>
+</ul>
+<h1 id="correzione-dellesposizione"><a href="#correzione-dellesposizione">🔗</a>correzione dell&rsquo;esposizione</h1>
+<p>L&rsquo;istogramma &ldquo;normale&rdquo; e in forma d&rsquo;onda possono essere usati per cambiare direttamente il valore <em>esposizione</em> e <em>livello di nero</em> del modulo <a href="../../processing-modules/exposure.md">Esposizione</a>.</p>
+<p>Per l&rsquo;istogramma normale, clicca verso la parte destra dell&rsquo;istogramma e trascina a destra o sinistra per incrementare o decrementare l&rsquo;esposizione. In maniera simile puoi controllare il livello dei neri cliccando e trascinando sulla parte sinistra dell&rsquo;istogramma.</p>
+<p>For waveform-style scopes, drag the upper portion of the histogram up/down to increase/decrease exposure. Drag the lower portion up/down to increase/decrease the black level.</p>
+<p>Puoi anche scorrere con la rotellina del mouse nell&rsquo;area giusta &ndash; invece che trascinare &ndash; per correggere l&rsquo;esposizone e il livello di nero. Doppio click sull&rsquo;istogramma per azzerare i parametri del modulo Esposizione al valore di default.</p>
+<h1 id="profilo-istogramma"><a href="#profilo-istogramma">🔗</a>profilo istogramma</h1>
+<p>I dati dell&rsquo;immagine sono convertiti in un <em>profilo istogramma</em> prima che l&rsquo;istogramma venga calcolato. Puoi scegliere questo profilo cliccando di destro sulle icone <a href="../darkroom/soft-proof.md">simulazione a schermo</a> o <a href="../darkroom/gamut.md">controllo gamma</a> sul pannello in basso e selezionare il profilo di interesse. Quando la simulazione a schermo o il controllo gamma sono attivati, l&rsquo;istogramma è mostrato nel profilo di simulazione a schermo.</p>
+<p>Siccome l&rsquo;istogramma viene eseguito alla fine della pixelpipe di anteprima riceve le informazioni nello spazio colore di visualizzazione. Se stai usando uno spazio colore di visualizazione che &ldquo;non si comporta bene&rdquo; (questo è comune per i profili colore degli apparati fisici), allora i colori fuori gamma del profilo di visualizzazione potrebbero essere troncati o distorti.</p>
+
+
+    
+    <h3>Translations</h3>
+    <ul>
+        
+        <li><a href="/dtdocs/module-reference/utility-modules/shared/histogram/">
+            English: histogram
+        </a></li>
+        
+        <li><a href="/dtdocs/fr-fr/module-reference/utility-modules/shared/histogram/">
+            Français: histogramme
+        </a></li>
+        
+        <li><a href="/dtdocs/de/module-reference/utility-modules/shared/histogram/">
+            German: Histogramm
+        </a></li>
+        
+        <li><a href="/dtdocs/es/module-reference/utility-modules/shared/histogram/">
+            Espanol: histograma
+        </a></li>
+        
+        <li><a href="/dtdocs/pt-br/module-reference/utility-modules/shared/histogram/">
+            Portuguese: histograma
+        </a></li>
+        
+        <li><a href="/dtdocs/uk/module-reference/utility-modules/shared/histogram/">
+            Ukrainian: гістограма
+        </a></li>
+        
+    </ul>
+    
+</article>
+
+<div class="prev-next row">
+    <div class="col-6">
+    
+	<a href="/dtdocs/it/module-reference/" class="next">&lt; Module-references</a>
+	
+    </div>
+    <div class="col-6">
+    
+    </div>
+</div>
+
+
+
+      </div>
+	    </div>
+
+            
+
+        </div>
+
+
+    </body>
+</html>
+
+<script>
+(function($) {
+  
+
+  $.fn.scrollToMiddle = function(options) {
+    var settings = $.extend({
+        duration: 0
+    }, options );
+
+    return this.each(function() {
+      var $el = $(this);
+      var elOffset = $el.offset().top;
+      var elHeight = $el.height();
+      var windowHeight = $(window).height();
+      var offset;
+      if (elHeight < windowHeight) {
+        offset = elOffset - ((windowHeight / 2) - (elHeight / 2));
+      }
+      else {
+        offset = elOffset;
+      }
+      $('.navigation').scrollTop(offset);
+    });
+  };
+}(jQuery));
+
+$('.navigation').css('opacity', '0');
+ $(document).ready(function(){
+     $('.parent ul').hide();
+     $('.navigation').css('opacity', 1.0);
+     $('.active').parents('ul').show();
+     $('.active').siblings('ul').show();
+     $('.active').children('i.toggle').removeClass("fa-plus-squre").addClass("fa-minus-square-o");
+     $('.active').parents('li').children('.toggle').removeClass("fa-plus-square").addClass("fa-minus-square-o");
+     $('.active').scrollToMiddle();
+
+     $('.toggle').on('click', function (e) {
+       e.stopPropagation();
+       $(this).siblings('ul').slideToggle();
+
+       if($(this).hasClass("fa-plus-square")) {
+           $(this).addClass("fa-minus-square-o");
+           $(this).removeClass("fa-plus-square");
+       }
+       else {
+           $(this).addClass("fa-plus-square");
+           $(this).removeClass("fa-minus-square-o");
+       }
+     });
+ });
+
+</script>
+

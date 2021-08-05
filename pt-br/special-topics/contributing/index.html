@@ -1,0 +1,819 @@
+<!doctype html>
+<html lang="pt-br">
+    <head>
+      <meta charset="utf-8">
+<meta http-equiv="x-ua-compatible" content="ie=edge">
+<title>darktable 3.6 user manual - contribuindo para o dtdocs</title>
+<meta name="description" content="">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+
+
+
+
+
+
+
+      <link rel="stylesheet" href="/dtdocs/css/style.min.0b9ee61b5ab5faa3c51fd0bbc0aea89a51f75f4945f6e6be8bea2f0095b74633.css">
+      
+
+<script src="/dtdocs/js/jquery.js"></script>
+<script src="/dtdocs/js/popper.js" type="module"></script>
+<script src="/dtdocs/js/bootstrap.js"></script>
+<script src="/dtdocs/js/lunr.js"></script>
+<script src="/dtdocs/js/app.js"></script>
+
+
+    </head>
+    <body>
+        
+
+        <header class="navbar navbar-expand-lg sticky-top  navbar-dark bg-dark">
+   <a class="navbar-brand" href="/dtdocs" rel="home" title="darktable 3.6 user manual">
+	darktable 3.6 user manual
+    </a>
+    <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <div class="collapse navbar-collapse" id="navbarSupportedContent">
+        <ul class="navbar-nav ml-auto">
+	    
+	      <li class="nav-item dropdown" aria-describedby="language-picker-description">
+		   <p class="sr-only" id="language-picker-description"></p>
+		   <a class="nav-link dropdown-toggle" href="#" data-toggle="dropdown" role="button" aria-haspopup="true" aria-expanded="false">
+             <img src="https://darktable-org.github.io/dtdocs//language-icons/icon20x24px-exported-transparent.png" alt="Language Icon" height="20" class="translation-icon"/>
+		     <span>Translations</span>
+		   </a>
+		   <div class="dropdown-menu dropdonw-trans" role="listbox">
+		      <a class="dropdown-item" aria-selected="true" hreflang="pt-br" role="option" lang="pt-br" href="https://darktable-org.github.io/dtdocs/pt-br/special-topics/contributing/">Portuguese</a>
+		        
+		      <a class="dropdown-item" hreflang="en-us" role="option" lang="en-us" href="https://darktable-org.github.io/dtdocs/special-topics/contributing/">English</a>
+		    
+		      <a class="dropdown-item" hreflang="fr-fr" role="option" lang="fr-fr" href="https://darktable-org.github.io/dtdocs/fr-fr/special-topics/contributing/">Français</a>
+		    
+		      <a class="dropdown-item" hreflang="de" role="option" lang="de" href="https://darktable-org.github.io/dtdocs/de/special-topics/contributing/">German</a>
+		    
+		      <a class="dropdown-item" hreflang="es" role="option" lang="es" href="https://darktable-org.github.io/dtdocs/es/special-topics/contributing/">Espanol</a>
+		    
+		      <a class="dropdown-item" hreflang="uk" role="option" lang="uk" href="https://darktable-org.github.io/dtdocs/uk/special-topics/contributing/">Ukrainian</a>
+		    
+		   </div>
+	       </li>
+	    
+	</ul>
+        <ul>
+           <form class="form-inline my-2 my-lg-0">
+                <input id="search-input" class="form-control mr-sm-2" type="search" placeholder="Search" autocomplete="off" aria-label="Search">
+           </form>
+        </ul>
+
+
+    </div>
+</header>
+
+<div id="search-results" class="search-results">
+</div>
+
+
+        <div class="container-fluid">
+	    <div class="row">
+		<nav class="navigation col-sm-12 order-sm-12 col-md-3 order-md-1">
+		    <ul>
+   <li class="parent">
+      <i class="fa fa-plus-square toggle"></i>
+   
+
+      <a href="/dtdocs/pt-br/print/" class="">
+          Impressão
+      </a>
+
+   <ul>
+   <li>
+      <i class="no-toggle"></i>
+   
+
+      <a href="/dtdocs/pt-br/print/overview/" class="">
+          visão geral
+      </a>
+
+   </li>
+   
+   <li>
+      <i class="no-toggle"></i>
+   
+
+      <a href="/dtdocs/pt-br/print/print-view-layout/" class="">
+          layout de visualização de impressão
+      </a>
+
+   </li>
+   </ul>
+   </li>
+   
+   <li class="parent">
+      <i class="fa fa-plus-square toggle"></i>
+   
+
+      <a href="/dtdocs/pt-br/lua/" class="">
+          Scripting com Lua
+      </a>
+
+   <ul></ul>
+   </li>
+   
+   <li class="parent">
+      <i class="fa fa-plus-square toggle"></i>
+   
+
+      <a href="/dtdocs/pt-br/guides-tutorials/" class="">
+          Guias e Tutoriais
+      </a>
+
+   <ul>
+   <li>
+      <i class="no-toggle"></i>
+   
+
+      <a href="/dtdocs/pt-br/guides-tutorials/monochrome/" class="">
+          desenvolver imagens monocromáticas
+      </a>
+
+   </li>
+   
+   <li>
+      <i class="no-toggle"></i>
+   
+
+      <a href="/dtdocs/pt-br/guides-tutorials/other-resources/" class="">
+          outros recursos
+      </a>
+
+   </li>
+   </ul>
+   </li>
+   
+   <li class="parent">
+      <i class="fa fa-plus-square toggle"></i>
+   
+
+      <a href="/dtdocs/pt-br/darkroom/" class="">
+          Darkrooms
+      </a>
+
+   <ul>
+   <li>
+      <i class="no-toggle"></i>
+   
+
+      <a href="/dtdocs/pt-br/darkroom/processing-modules/module-header/" class="">
+          cabeçalho de módulo
+      </a>
+
+   </li>
+   
+   <li class="parent">
+      <i class="fa fa-plus-square toggle"></i>
+   
+
+      <a href="/dtdocs/pt-br/darkroom/organization/" class="">
+          organização
+      </a>
+
+   <ul>
+   <li>
+      <i class="no-toggle"></i>
+   
+
+      <a href="/dtdocs/pt-br/darkroom/organization/overview/" class="">
+          visão geral
+      </a>
+
+   </li>
+   
+   <li>
+      <i class="no-toggle"></i>
+   
+
+      <a href="/dtdocs/pt-br/darkroom/organization/quick-access-panel/" class="">
+          painel de acesso rápido
+      </a>
+
+   </li>
+   </ul>
+   </li>
+   </ul>
+   </li>
+   
+   <li class="parent">
+      <i class="fa fa-plus-square toggle"></i>
+   
+
+      <a href="/dtdocs/pt-br/module-reference/" class="">
+          Module-references
+      </a>
+
+   <ul>
+   <li>
+      <i class="no-toggle"></i>
+   
+
+      <a href="/dtdocs/pt-br/module-reference/processing-modules/contrast-brightness-saturation/" class="">
+          contraste brilho saturação
+      </a>
+
+   </li>
+   
+   <li>
+      <i class="no-toggle"></i>
+   
+
+      <a href="/dtdocs/pt-br/module-reference/processing-modules/hot-pixels/" class="">
+          pixels quentes
+      </a>
+
+   </li>
+   </ul>
+   </li>
+   
+   <li class="parent">
+      <i class="fa fa-plus-square toggle"></i>
+   
+
+      <a href="/dtdocs/pt-br/special-topics/" class="">
+          Special-topics
+      </a>
+
+   <ul>
+   <li>
+      <i class="no-toggle"></i>
+   
+
+      <a href="/dtdocs/pt-br/special-topics/program-invocation/darktable-generate-cache/" class="">
+          darktable-generate-cache
+      </a>
+
+   </li>
+   
+   <li class="parent">
+      <i class="fa fa-plus-square toggle"></i>
+   
+
+      <a href="/dtdocs/pt-br/special-topics/opencl/" class="">
+          opencl
+      </a>
+
+   <ul>
+   <li>
+      <i class="no-toggle"></i>
+   
+
+      <a href="/dtdocs/pt-br/special-topics/opencl/activate-opencl/" class="">
+          ativando opencl no darktable
+      </a>
+
+   </li>
+   
+   <li>
+      <i class="no-toggle"></i>
+   
+
+      <a href="/dtdocs/pt-br/special-topics/opencl/setting-up/" class="">
+          configurar opencl
+      </a>
+
+   </li>
+   
+   <li>
+      <i class="no-toggle"></i>
+   
+
+      <a href="/dtdocs/pt-br/special-topics/opencl/problems-solutions/" class="">
+          possíveis problemas e soluções
+      </a>
+
+   </li>
+   
+   <li>
+      <i class="no-toggle"></i>
+   
+
+      <a href="/dtdocs/pt-br/special-topics/opencl/amd-ati/" class="">
+          dispositivos amd/ati
+      </a>
+
+   </li>
+   
+   <li>
+      <i class="no-toggle"></i>
+   
+
+      <a href="/dtdocs/pt-br/special-topics/opencl/still-doesnt-work/" class="">
+          opencl ainda não funciona para mim
+      </a>
+
+   </li>
+   </ul>
+   </li>
+   
+   <li>
+      <i class="no-toggle"></i>
+   
+
+      <a href="/dtdocs/pt-br/special-topics/program-invocation/darktable-cltest/" class="">
+          darktable-cltest
+      </a>
+
+   </li>
+   
+   <li>
+      <i class="no-toggle"></i>
+   
+
+      <a href="/dtdocs/pt-br/special-topics/module-order/" class="">
+          ordem padrão dos módulos
+      </a>
+
+   </li>
+   
+   <li>
+      <i class="no-toggle"></i>
+   
+
+      <a href="/dtdocs/pt-br/special-topics/contributing/" class=" active">
+          contribuindo para o dtdocs
+      </a>
+
+   </li>
+   
+   <li>
+      <i class="no-toggle"></i>
+   
+
+      <a href="/dtdocs/pt-br/special-topics/translating/" class="">
+          traduzindo dtdocs
+      </a>
+
+   </li>
+   </ul>
+   </li>
+   </ul>
+
+		</nav>
+		<div class="content col-sm-12 order-sm-1 col-md-9 mx-md-auto order-md-12">
+		    
+
+
+
+<div class="crumbs">
+    <span class="crumb">
+	
+
+<a href='/dtdocs/pt-br/'>darktable 3.6 user manual</a> / <a href='/dtdocs/pt-br/special-topics/'>Special-topics</a> / contribuindo para o dtdocs
+    </span>
+</div>
+
+<div class="prev-next row">
+    <div class="col-6">
+    
+	<a href="/dtdocs/pt-br/special-topics/module-order/" class="next">&lt; ordem padrão dos módulos</a>
+	
+    </div>
+    <div class="col-6">
+    
+	<a href="/dtdocs/pt-br/special-topics/translating/" class="prev">traduzindo dtdocs &gt;</a>
+	
+    </div>
+</div>
+
+
+<article role="main">
+
+    <h1 class="title">
+        contribuindo para o dtdocs
+    </h1>
+
+    
+
+    <p>Esta página define o guia de estilo para o dtdocs e informações sobre como contribuir para o projeto.</p>
+<p>It is included in the user manual so that you can see how the page is rendered as well as how it is written. Please go to <a href="https://raw.githubusercontent.com/darktable-org/dtdocs/master/content/special-topics/contributing.md" target="_blank">GitHub</a> to see the source for this page.</p>
+<p>The manual structure and content have been carefully considered based on the following critera:</p>
+<ol>
+<li>The manual should be comprehensive &ndash; it should describe all of the functionality available in darktable</li>
+<li>It should have a consistent and logical structure and every piece of functionality should have its own logical place within that structure</li>
+<li>It should be as long as necessary but as short as possible &ndash; brevity is a must</li>
+<li>It should be objective</li>
+<li>Functionality should be explained once and only once (with the exception of the basic workflow guidelines in the overview section)</li>
+<li>Images should be included only where necessary to improve understanding of key principles and should not contain text unless it is unavoidable</li>
+</ol>
+<p>We are generally <strong>not</strong> interested in:</p>
+<ol>
+<li>Restructuring the manual</li>
+<li>Switching markup languages</li>
+<li>Detailed workflow tutorials (though we are interested in publishing those on the blogs of either darktable.org or pixls.us)</li>
+</ol>
+<p>We <strong>are</strong> interested in</p>
+<ol>
+<li>Spelling and grammar corrections</li>
+<li>Clarification of text</li>
+<li>Documentation for new features</li>
+</ol>
+<p>We are always extremely interested in hearing about which sections of the manual did not make sense to you and <em>why</em>, so that we can improve the documentation.</p>
+<p>In general, if you wish to make a major change, please open an issue and discuss it with the maintainers first. This is to avoid doing work that wouldn&rsquo;t be accepted.</p>
+<h1 id="format"><a href="#format">🔗</a>format</h1>
+<p>This website is authored in pure markdown, using some extensions. It is initially designed to work with the Hugo SSG but intended to be portable enough that it can be easily rendered with another application if required.</p>
+<p>Files should be rendered in UTF-8 and should not include any column wrapping.</p>
+<h1 id="estrutura"><a href="#estrutura">🔗</a>estrutura</h1>
+<p>The following shows the structure of an example main chapter with subsections in the dtdocs website.</p>
+<pre><code>example-chapter/
+   _index.md
+   section1-with-subsections/
+      subsection1/
+         image.png
+      _index.md
+      subsection1.md
+      subsection2.md
+   section2.md
+   section3.md
+</code></pre><p>Algumas notas sobre a estrutura acima:</p>
+<ul>
+<li>
+<p><code>_index.md</code> files do not contain any content (they contain metadata only) and are used to render section headers and ToC entries. In the above example <code>example-chapter/_index.md</code> defines the title of the example chapter and the order in which it appears in the main table of contents. Similarly <code>example-chapter/section1-with-subsections/_index.md</code> defines metadata for the first section of the chapter.</p>
+</li>
+<li>
+<p>Media files should be contained in a directory with the same name as the page to which they relate. In this example, <code>example-chapter/section1-with-subsections/subsection1</code> contains media related to the <code>subsection1.md</code> page.</p>
+</li>
+</ul>
+<h1 id="metadados"><a href="#metadados">🔗</a>metadados</h1>
+<p>Os metadados para os arquivos markdown são apresentados no cabeçalho da página usando yaml. Quaisquer metadados podem ser definidos &ndash; as seções de referência do módulo contêm muitos metadados específicos &ndash; no entanto, o seguinte define alguns metadados mínimos para a página de exemplo <code>example-chapter/section1-with-subsections/subsection1.md</code>.</p>
+<pre><code>---
+título: Título da subseção 1
+id: subseção1
+carga: 10
+---
+</code></pre><dl>
+<dt>título</dt>
+<dd>Deve conter o título renderizado de sua página. Para incluir dois pontos em um título, coloque o título entre aspas duplas.</dd>
+<dt>id</dt>
+<dd>Este é o id usado para identificar a página do Hugo. Normalmente deve ser o mesmo nome do arquivo (para arquivos de conteúdo) ou o diretório principal (para arquivos <code>_index.md</code>).</dd>
+<dt>carga</dt>
+<dd>Este é um campo de metadados opcional usado para definir a ordem em que as seções são apresentadas no Índice. Se o campo <em>carga</em> não for incluído, as páginas serão renderizadas em ordem alfabética por padrão. Por exemplo, para definir as seções e subseções do exemplo acima em ordem reversa, os seguintes metadados precisam ser definidos:</dd>
+</dl>
+<pre><code>   example-chapter/
+      section1-with-subsections/
+         _index.md               # carga: 30 (coloque a página da seção 1 no final do capítulo de exemplo)
+         subsection1.md             # carga: 20 (coloque a página da subseção 1 no final da seção 1)
+         subsection2.md             # carga: 10 (coloque a página da subseção 2 no início da seção 1)
+      section2.md                # carga: 20 (coloque a seção 2 no meio do capítulo de exemplo)
+      section3.md                # carga: 10 (coloque a seção 3 no início do capítulo de exemplo)
+</code></pre><h1 id="conteúdo"><a href="#conte%c3%bado">🔗</a>conteúdo</h1>
+<h2 id="guia-geral-de-estilo"><a href="#guia-geral-de-estilo">🔗</a>guia geral de estilo</h2>
+<ul>
+<li>
+<p>Todo o conteúdo deve ser escrito em markdown puro sem shortcodes e a quantidade de HTML deve ser mínima, se houver.</p>
+</li>
+<li>
+<p>Minimalismo é absolutamente necessário. Prefererem-se menos palavras</p>
+</li>
+<li>
+<p>Arquivos Markdown devem ser tão pequenos quanto possível</p>
+</li>
+<li>
+<p>Siga as normas de nomenclatura e capitalização presentes na interface gráfica do aplicativo &ndash; ou seja, todos os cabeçalhos e títulos estão em minúsculas, exceto para os nomes dos capítulos de nível superior</p>
+</li>
+<li>
+<p>Os cabeçalhos de um arquivo não devem exceder o nível três (###)</p>
+</li>
+<li>
+<p>O idioma principal de autoria é o inglês</p>
+</li>
+<li>
+<p>Suponha que o leitor tenha o aplicativo aberto enquanto lê o manual do usuário e inclua apenas imagens que contribuam para a explicação de funcionalidades complexas</p>
+</li>
+<li>
+<p>Use textos explicativos de imagem se precisar fazer anotações em uma imagem (ou seja, marque partes da imagem com uma letra ou número e, em seguida, explique o significado em algum texto após a imagem). Não coloque palavras diretamente na imagem para anotações, pois isso torna a localização difícil. Veja <a href="../darkroom/pixelpipe/the-anatomy-of-a-module.md">esta página</a> para um exemplo.</p>
+</li>
+<li>
+<p>Mudanças no conteúdo devem ser propostas por meio de solicitação &ldquo;pull request&rdquo; ou um mecanismo semelhante</p>
+</li>
+<li>
+<p>Suas submissões serão editadas &ndash; não entenda como algo pessoal</p>
+</li>
+</ul>
+<h2 id="listas-de-definições"><a href="#listas-de-defini%c3%a7%c3%b5es">🔗</a>listas de definições</h2>
+<p>O método padrão de apresentação de informações sobre os controles dos módulos do darktable é com o uso de listas de definição.</p>
+<dl>
+<dt>controle de nome na interface gráfica</dt>
+<dd>Uma declaração do que o controle faz. Por exemplo &ldquo;Defina a exposição em unidades EV&rdquo;.</dd>
+<dd>
+<p>Você pode incluir quantos parágrafos quiser, mas tente limitar a 2 ou 3 quando possível.</p>
+</dd>
+<dt>
+
+
+
+
+
+
+
+
+  
+    
+  
+
+  
+
+  
+
+  
+
+  
+
+<a href="/dtdocs/special-topics/contributing/active-icon.png"><img src="/dtdocs/special-topics/contributing/active-icon.png" alt="active-icon"  class="icon"    /></a>
+
+ é um controle acessado por meio de um botão com um ícone</dt>
+<dd>Quando um controle é ativado usando um ícone, faça uma captura de tela do ícone usando o tema padrão do darktable e adicione-o antes do nome do controle</dd>
+<dt>caixa de combinação de nomes na interface gráfica</dt>
+<dd>As caixas combinadas geralmente têm várias opções que precisam ser exibidas com definições separadas. Use listas com marcadores com <em>itálicos</em> para os valores da caixa de combinação.</dd>
+<dd><ul>
+<li><em>o primeiro valor</em>: O que significa o primeiro valor</li>
+</ul>
+</dd>
+<dd><ul>
+<li><em>o segundo valor</em>: O que significa o segundo valor</li>
+</ul>
+</dd>
+</dl>
+<p>Listas de definição também são usadas em todo o documento, sempre que uma parte nomeada de funcionalidade precisa ser definida. Veja, por exemplo, <a href="./program-invocation/darktable-cli.md">darktable-cli</a>.</p>
+<h2 id="notas"><a href="#notas">🔗</a>notas</h2>
+<p>Se você deseja apresentar uma observação importante ao usuário, use o seguinte formato:</p>
+<hr>
+<p><strong>Observação</strong>: Esta é uma observação importante.</p>
+<hr>
+<h2 id="fontes-de-largura-fixa-e-blocos-de-código"><a href="#fontes-de-largura-fixa-e-blocos-de-c%c3%b3digo">🔗</a>fontes de largura fixa e blocos de código</h2>
+<p>Fontes de largura fixa (usando o caractere `) normalmente devem ser usadas apenas para blocos de código e ao fazer referência a nomes de arquivos e parâmetros de linha de comando.</p>
+<h2 id="ligações"><a href="#liga%c3%a7%c3%b5es">🔗</a>ligações</h2>
+<p>As ligações internas devem ser relativas ao arquivo atual e devem apontar para uma marcação válida de arquivo (.md). Inicie as ligações com <code>./</code> para representar o diretório atual ou <code>../</code> para representar o diretório pai.</p>
+<ul>
+<li>
+<p>Os links para um módulo de processamento devem estar em itálico, por exemplo, <a href="../module-reference/processing-modules/exposure.md"><em>exposição</em></a></p>
+</li>
+<li>
+<p>Os links para um módulo de utilitário devem estar em texto simples, por exemplo, <a href="../module-reference/utility-modules/darkroom/history-stack.md">pilha de históricos</a></p>
+</li>
+<li>
+<p>Ligação para uma seção de nível superior referenciando o arquivo <code>_index.md</code>, por exemplo, <a href="../module-reference/_index.md">módulo de referência</a></p>
+</li>
+<li>
+<p>Ligação para uma guia na caixa de diálogo de preferências: <a href="../preferences-settings/general.md">preferências &gt; geral</a></p>
+</li>
+<li>
+<p>Ligação para uma configuração de preferência específica: <a href="../preferences-settings/general.md">preferências &gt; geral &gt; Interface de idioma</a></p>
+</li>
+<li>
+<p>Cada cabeçalho de uma página pode ser vinculado diretamente a uma ligação de âncora: <a href="/dtdocs/pt-br/special-topics/contributing/#notes">contribuição/notas</a></p>
+</li>
+</ul>
+<h2 id="imagens"><a href="#imagens">🔗</a>imagens</h2>
+<p>Ao fazer capturas de tela do próprio aplicativo darktable, use o tema darktable padrão.</p>
+<p>Vários sufixos de nome de arquivo podem ser usados para controlar como uma imagem é renderizada.</p>
+<dl>
+<dt>ícone</dt>
+<dd>Para inserir uma imagem como ícone, inclua <code>#icon</code> após o nome da imagem na ligação. O markdown <code>![squirrel icon](./contributing/contributing.png#icon)</code> produz o seguinte: 
+
+
+
+
+
+
+
+
+  
+    
+  
+
+  
+
+  
+
+  
+
+  
+
+<a href="/dtdocs/special-topics/contributing/squirrel.png"><img src="/dtdocs/special-topics/contributing/squirrel.png" alt="squirrel icon"  class="icon"    /></a>
+
+</dd>
+<dt>largura da imagem</dt>
+<dd>Você pode definir a largura da imagem em 25, 33, 50, 66, 75 ou 100 por cento da largura da página renderizada, incluindo <code>#wxx</code> após o nome da imagem na ligação, onde <code>xx</code> e a largura desejada. Por exemplo:</dd>
+<dd><code>![squirrel](./contributing/squirrel.png#w25)</code> saídas</dd>
+<dd>
+
+
+
+
+
+
+
+
+  
+    
+  
+
+  
+
+  
+
+  
+
+  
+
+<a href="/dtdocs/special-topics/contributing/squirrel.png"><img src="/dtdocs/special-topics/contributing/squirrel.png" alt="squirrel"  class="w25"    /></a>
+
+</dd>
+<dd><code>![squirrel](./contributing/squirrel.png#w75)</code> saídas</dd>
+<dd>
+
+
+
+
+
+
+
+
+  
+    
+  
+
+  
+
+  
+
+  
+
+  
+
+<a href="/dtdocs/special-topics/contributing/squirrel.png"><img src="/dtdocs/special-topics/contributing/squirrel.png" alt="squirrel"  class="w75"    /></a>
+
+</dd>
+<dt>inline</dt>
+<dd>Com exceção dos ícones, as imagens são incluídas como elementos de bloco por padrão. Você pode substituir isso incluindo <code>#inline</code> após o nome da imagem. Isso pode ser combinado com a configuração de largura da seguinte forma.</dd>
+<dd><code>![squirrel](./contributing/squirrel.png#w25#inline)</code> saídas 
+
+
+
+
+
+
+
+
+  
+    
+  
+
+  
+
+  
+
+  
+
+  
+
+<a href="/dtdocs/special-topics/contributing/squirrel.png"><img src="/dtdocs/special-topics/contributing/squirrel.png" alt="squirrel"  class="w25 inline"    /></a>
+
+</dd>
+<dt>padrão</dt>
+<dd>Por padrão, as imagens são apresentadas como elementos de bloco com largura de 100%. Então <code>![squirrel](./contributing/squirrel.png#w100)</code> e <code>![squirrel](./contributing/squirrel.png)</code> são equivalentes e ambos produzem o seguinte:</dd>
+<dd>
+
+
+
+
+
+
+
+
+  
+    
+  
+
+  
+
+  
+
+  
+
+  
+
+<a href="/dtdocs/special-topics/contributing/squirrel.png"><img src="/dtdocs/special-topics/contributing/squirrel.png" alt="squirrel"   /></a>
+
+</dd>
+</dl>
+
+
+    
+    <h3>Translations</h3>
+    <ul>
+        
+        <li><a href="/dtdocs/special-topics/contributing/">
+            English: contributing to dtdocs
+        </a></li>
+        
+        <li><a href="/dtdocs/fr-fr/special-topics/contributing/">
+            Français: contribuer à dtdocs
+        </a></li>
+        
+        <li><a href="/dtdocs/de/special-topics/contributing/">
+            German: An dtdocs beitragen
+        </a></li>
+        
+        <li><a href="/dtdocs/es/special-topics/contributing/">
+            Espanol: contribuyendo a dtdocs
+        </a></li>
+        
+        <li><a href="/dtdocs/uk/special-topics/contributing/">
+            Ukrainian: внесок у dtdocs
+        </a></li>
+        
+    </ul>
+    
+</article>
+
+<div class="prev-next row">
+    <div class="col-6">
+    
+	<a href="/dtdocs/pt-br/special-topics/module-order/" class="next">&lt; ordem padrão dos módulos</a>
+	
+    </div>
+    <div class="col-6">
+    
+	<a href="/dtdocs/pt-br/special-topics/translating/" class="prev">traduzindo dtdocs &gt;</a>
+	
+    </div>
+</div>
+
+
+
+      </div>
+	    </div>
+
+            
+
+        </div>
+
+
+    </body>
+</html>
+
+<script>
+(function($) {
+  
+
+  $.fn.scrollToMiddle = function(options) {
+    var settings = $.extend({
+        duration: 0
+    }, options );
+
+    return this.each(function() {
+      var $el = $(this);
+      var elOffset = $el.offset().top;
+      var elHeight = $el.height();
+      var windowHeight = $(window).height();
+      var offset;
+      if (elHeight < windowHeight) {
+        offset = elOffset - ((windowHeight / 2) - (elHeight / 2));
+      }
+      else {
+        offset = elOffset;
+      }
+      $('.navigation').scrollTop(offset);
+    });
+  };
+}(jQuery));
+
+$('.navigation').css('opacity', '0');
+ $(document).ready(function(){
+     $('.parent ul').hide();
+     $('.navigation').css('opacity', 1.0);
+     $('.active').parents('ul').show();
+     $('.active').siblings('ul').show();
+     $('.active').children('i.toggle').removeClass("fa-plus-squre").addClass("fa-minus-square-o");
+     $('.active').parents('li').children('.toggle').removeClass("fa-plus-square").addClass("fa-minus-square-o");
+     $('.active').scrollToMiddle();
+
+     $('.toggle').on('click', function (e) {
+       e.stopPropagation();
+       $(this).siblings('ul').slideToggle();
+
+       if($(this).hasClass("fa-plus-square")) {
+           $(this).addClass("fa-minus-square-o");
+           $(this).removeClass("fa-plus-square");
+       }
+       else {
+           $(this).addClass("fa-plus-square");
+           $(this).removeClass("fa-minus-square-o");
+       }
+     });
+ });
+
+</script>
+

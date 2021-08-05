@@ -1,0 +1,3107 @@
+<!doctype html>
+<html lang="de">
+    <head>
+      <meta charset="utf-8">
+<meta http-equiv="x-ua-compatible" content="ie=edge">
+<title>darktable 3.6 user manual - Bearbeitung eines Bildes: Arbeitsablauf auf Aufnahme bezogen</title>
+<meta name="description" content="">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+
+
+
+
+
+
+
+      <link rel="stylesheet" href="/dtdocs/css/style.min.0b9ee61b5ab5faa3c51fd0bbc0aea89a51f75f4945f6e6be8bea2f0095b74633.css">
+      
+
+<script src="/dtdocs/js/jquery.js"></script>
+<script src="/dtdocs/js/popper.js" type="module"></script>
+<script src="/dtdocs/js/bootstrap.js"></script>
+<script src="/dtdocs/js/lunr.js"></script>
+<script src="/dtdocs/js/app.js"></script>
+
+
+    </head>
+    <body>
+        
+
+        <header class="navbar navbar-expand-lg sticky-top  navbar-dark bg-dark">
+   <a class="navbar-brand" href="/dtdocs" rel="home" title="darktable 3.6 user manual">
+	darktable 3.6 user manual
+    </a>
+    <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <div class="collapse navbar-collapse" id="navbarSupportedContent">
+        <ul class="navbar-nav ml-auto">
+	    
+	      <li class="nav-item dropdown" aria-describedby="language-picker-description">
+		   <p class="sr-only" id="language-picker-description"></p>
+		   <a class="nav-link dropdown-toggle" href="#" data-toggle="dropdown" role="button" aria-haspopup="true" aria-expanded="false">
+             <img src="https://darktable-org.github.io/dtdocs//language-icons/icon20x24px-exported-transparent.png" alt="Language Icon" height="20" class="translation-icon"/>
+		     <span>Translations</span>
+		   </a>
+		   <div class="dropdown-menu dropdonw-trans" role="listbox">
+		      <a class="dropdown-item" aria-selected="true" hreflang="de" role="option" lang="de" href="https://darktable-org.github.io/dtdocs/de/overview/workflow/edit-scene-referred/">German</a>
+		        
+		      <a class="dropdown-item" hreflang="en-us" role="option" lang="en-us" href="https://darktable-org.github.io/dtdocs/overview/workflow/edit-scene-referred/">English</a>
+		    
+		      <a class="dropdown-item" hreflang="es" role="option" lang="es" href="https://darktable-org.github.io/dtdocs/es/overview/workflow/edit-scene-referred/">Espanol</a>
+		    
+		      <a class="dropdown-item" hreflang="uk" role="option" lang="uk" href="https://darktable-org.github.io/dtdocs/uk/overview/workflow/edit-scene-referred/">Ukrainian</a>
+		    
+		   </div>
+	       </li>
+	    
+	</ul>
+        <ul>
+           <form class="form-inline my-2 my-lg-0">
+                <input id="search-input" class="form-control mr-sm-2" type="search" placeholder="Search" autocomplete="off" aria-label="Search">
+           </form>
+        </ul>
+
+
+    </div>
+</header>
+
+<div id="search-results" class="search-results">
+</div>
+
+
+        <div class="container-fluid">
+	    <div class="row">
+		<nav class="navigation col-sm-12 order-sm-12 col-md-3 order-md-1">
+		    <ul>
+   <li class="parent">
+      <i class="fa fa-plus-square toggle"></i>
+   
+
+      <a href="/dtdocs/de/overview/" class="">
+          Einführung
+      </a>
+
+   <ul>
+   <li class="parent">
+      <i class="fa fa-plus-square toggle"></i>
+   
+
+      <a href="/dtdocs/de/overview/user-interface/" class="">
+          Benutzeroberfläche
+      </a>
+
+   <ul>
+   <li>
+      <i class="no-toggle"></i>
+   
+
+      <a href="/dtdocs/de/overview/user-interface/views/" class="">
+          Ansichten
+      </a>
+
+   </li>
+   
+   <li>
+      <i class="no-toggle"></i>
+   
+
+      <a href="/dtdocs/de/overview/user-interface/screen-layout/" class="">
+          Bildschirm Aufbau
+      </a>
+
+   </li>
+   
+   <li>
+      <i class="no-toggle"></i>
+   
+
+      <a href="/dtdocs/de/overview/user-interface/filmstrip/" class="">
+          Filmstreifen
+      </a>
+
+   </li>
+   
+   <li>
+      <i class="no-toggle"></i>
+   
+
+      <a href="/dtdocs/de/overview/user-interface/top-panel/" class="">
+          Obere Leiste
+      </a>
+
+   </li>
+   
+   <li>
+      <i class="no-toggle"></i>
+   
+
+      <a href="/dtdocs/de/overview/user-interface/keyboard-shortcuts/" class="">
+          Tastaturbefehle
+      </a>
+
+   </li>
+   </ul>
+   </li>
+   
+   <li>
+      <i class="no-toggle"></i>
+   
+
+      <a href="/dtdocs/de/overview/supported-file-formats/" class="">
+          Unterstützte Datei-Formate
+      </a>
+
+   </li>
+   
+   <li class="parent">
+      <i class="fa fa-plus-square toggle"></i>
+   
+
+      <a href="/dtdocs/de/overview/sidecar-files/" class="">
+          XMP Dateien und nicht destruktive Bearbeitung
+      </a>
+
+   <ul>
+   <li>
+      <i class="no-toggle"></i>
+   
+
+      <a href="/dtdocs/de/overview/sidecar-files/sidecar/" class="">
+          XMP Dateien
+      </a>
+
+   </li>
+   
+   <li>
+      <i class="no-toggle"></i>
+   
+
+      <a href="/dtdocs/de/overview/sidecar-files/sidecar-import/" class="">
+          Importiere XMP Dateien, die durch andere Anwendungen erstellt wurden
+      </a>
+
+   </li>
+   
+   <li>
+      <i class="no-toggle"></i>
+   
+
+      <a href="/dtdocs/de/overview/sidecar-files/local-copies/" class="">
+          Lokale Kopien
+      </a>
+
+   </li>
+   </ul>
+   </li>
+   
+   <li class="parent">
+      <i class="fa fa-plus-square toggle"></i>
+   
+
+      <a href="/dtdocs/de/overview/workflow/" class="">
+          Grundlegender Arbeitsablauf
+      </a>
+
+   <ul>
+   <li>
+      <i class="no-toggle"></i>
+   
+
+      <a href="/dtdocs/de/overview/workflow/import-rate-tag/" class="">
+          Importiere, Bewerte und Tagge Bilder
+      </a>
+
+   </li>
+   
+   <li>
+      <i class="no-toggle"></i>
+   
+
+      <a href="/dtdocs/de/overview/workflow/edit-overview/" class="">
+          Bearbeitung eines Bildes: Übersicht des Arbeitsablaufes
+      </a>
+
+   </li>
+   
+   <li>
+      <i class="no-toggle"></i>
+   
+
+      <a href="/dtdocs/de/overview/workflow/edit-scene-referred/" class=" active">
+          Bearbeitung eines Bildes: Arbeitsablauf auf Aufnahme bezogen
+      </a>
+
+   </li>
+   
+   <li>
+      <i class="no-toggle"></i>
+   
+
+      <a href="/dtdocs/de/overview/workflow/edit-display-referred/" class="">
+          Bearbeitung eines Bildes mit dem Arbeitsablauf auf Anzeige bezogen
+      </a>
+
+   </li>
+   
+   <li>
+      <i class="no-toggle"></i>
+   
+
+      <a href="/dtdocs/de/overview/workflow/export-metadata-upload/" class="">
+          Bilder exportieren und Bilder mit Metadaten importieren
+      </a>
+
+   </li>
+   </ul>
+   </li>
+   </ul>
+   </li>
+   
+   <li class="parent">
+      <i class="fa fa-plus-square toggle"></i>
+   
+
+      <a href="/dtdocs/de/lighttable/" class="">
+          Leuchttisch
+      </a>
+
+   <ul>
+   <li>
+      <i class="no-toggle"></i>
+   
+
+      <a href="/dtdocs/de/lighttable/overview/" class="">
+          Übersicht
+      </a>
+
+   </li>
+   
+   <li>
+      <i class="no-toggle"></i>
+   
+
+      <a href="/dtdocs/de/lighttable/lighttable-view-layout/" class="">
+          Ansicht Leuchttisch Layout
+      </a>
+
+   </li>
+   
+   <li>
+      <i class="no-toggle"></i>
+   
+
+      <a href="/dtdocs/de/lighttable/undo-redo/" class="">
+          Rückgängig machen/wieder zurückholen
+      </a>
+
+   </li>
+   
+   <li class="parent">
+      <i class="fa fa-plus-square toggle"></i>
+   
+
+      <a href="/dtdocs/de/lighttable/lighttable-modes/" class="">
+          Leuchttisch Modi
+      </a>
+
+   <ul>
+   <li>
+      <i class="no-toggle"></i>
+   
+
+      <a href="/dtdocs/de/lighttable/lighttable-modes/filemanager/" class="">
+          Dateimanager
+      </a>
+
+   </li>
+   
+   <li>
+      <i class="no-toggle"></i>
+   
+
+      <a href="/dtdocs/de/lighttable/lighttable-modes/zoomable-lighttable/" class="">
+          Zoombarer Leuchttisch
+      </a>
+
+   </li>
+   
+   <li>
+      <i class="no-toggle"></i>
+   
+
+      <a href="/dtdocs/de/lighttable/lighttable-modes/culling/" class="">
+          Sichten
+      </a>
+
+   </li>
+   
+   <li>
+      <i class="no-toggle"></i>
+   
+
+      <a href="/dtdocs/de/lighttable/lighttable-modes/full-preview/" class="">
+          Volle Voransicht
+      </a>
+
+   </li>
+   </ul>
+   </li>
+   
+   <li class="parent">
+      <i class="fa fa-plus-square toggle"></i>
+   
+
+      <a href="/dtdocs/de/lighttable/digital-asset-management/" class="">
+          Digital Asset Management
+      </a>
+
+   <ul>
+   <li>
+      <i class="no-toggle"></i>
+   
+
+      <a href="/dtdocs/de/lighttable/digital-asset-management/collections/" class="">
+          Sammlungen &amp; Filmrollen
+      </a>
+
+   </li>
+   
+   <li>
+      <i class="no-toggle"></i>
+   
+
+      <a href="/dtdocs/de/lighttable/digital-asset-management/thumbnails/" class="">
+          Vorschaubilder
+      </a>
+
+   </li>
+   
+   <li>
+      <i class="no-toggle"></i>
+   
+
+      <a href="/dtdocs/de/lighttable/digital-asset-management/star-color/" class="">
+          Bewertungen mit Sternen und Farbmarkierungen
+      </a>
+
+   </li>
+   
+   <li>
+      <i class="no-toggle"></i>
+   
+
+      <a href="/dtdocs/de/lighttable/digital-asset-management/grouping/" class="">
+          Bildgruppierung
+      </a>
+
+   </li>
+   
+   <li>
+      <i class="no-toggle"></i>
+   
+
+      <a href="/dtdocs/de/lighttable/digital-asset-management/metadata-tagging/" class="">
+          Metadaten und Verschlagworten
+      </a>
+
+   </li>
+   </ul>
+   </li>
+   </ul>
+   </li>
+   
+   <li class="parent">
+      <i class="fa fa-plus-square toggle"></i>
+   
+
+      <a href="/dtdocs/de/darkroom/" class="">
+          Dunkelkammer
+      </a>
+
+   <ul>
+   <li>
+      <i class="no-toggle"></i>
+   
+
+      <a href="/dtdocs/de/darkroom/overview/" class="">
+          Übersicht
+      </a>
+
+   </li>
+   
+   <li>
+      <i class="no-toggle"></i>
+   
+
+      <a href="/dtdocs/de/darkroom/darkroom-view-layout/" class="">
+          Ansicht Dunkelkammer Layout
+      </a>
+
+   </li>
+   
+   <li class="parent">
+      <i class="fa fa-plus-square toggle"></i>
+   
+
+      <a href="/dtdocs/de/darkroom/pixelpipe/" class="">
+          Die Pixelpipe
+      </a>
+
+   <ul>
+   <li>
+      <i class="no-toggle"></i>
+   
+
+      <a href="/dtdocs/de/darkroom/pixelpipe/the-anatomy-of-a-module/" class="">
+          Die Anatomie eine Bearbeitungs-Moduls
+      </a>
+
+   </li>
+   
+   <li>
+      <i class="no-toggle"></i>
+   
+
+      <a href="/dtdocs/de/darkroom/pixelpipe/the-pixelpipe-and-module-order/" class="">
+          Die Pixelpipe &amp; Modul-Reihenfolge
+      </a>
+
+   </li>
+   
+   <li>
+      <i class="no-toggle"></i>
+   
+
+      <a href="/dtdocs/de/darkroom/pixelpipe/history-stack/" class="">
+          Der Verlaufsstapel
+      </a>
+
+   </li>
+   
+   <li>
+      <i class="no-toggle"></i>
+   
+
+      <a href="/dtdocs/de/darkroom/pixelpipe/undo-redo/" class="">
+          Rückgängig machen und erneut machen
+      </a>
+
+   </li>
+   </ul>
+   </li>
+   
+   <li class="parent">
+      <i class="fa fa-plus-square toggle"></i>
+   
+
+      <a href="/dtdocs/de/darkroom/processing-modules/" class="">
+          Bearbeitungsmodule
+      </a>
+
+   <ul>
+   <li>
+      <i class="no-toggle"></i>
+   
+
+      <a href="/dtdocs/de/darkroom/processing-modules/module-header/" class="">
+          Modul Kopfzeile
+      </a>
+
+   </li>
+   
+   <li>
+      <i class="no-toggle"></i>
+   
+
+      <a href="/dtdocs/de/darkroom/processing-modules/multiple-instances/" class="">
+          Mehrere Instanzen
+      </a>
+
+   </li>
+   
+   <li>
+      <i class="no-toggle"></i>
+   
+
+      <a href="/dtdocs/de/darkroom/processing-modules/presets/" class="">
+          Voreinstellungen
+      </a>
+
+   </li>
+   
+   <li>
+      <i class="no-toggle"></i>
+   
+
+      <a href="/dtdocs/de/darkroom/processing-modules/module-controls/" class="">
+          Moduleinstellungen
+      </a>
+
+   </li>
+   
+   <li>
+      <i class="no-toggle"></i>
+   
+
+      <a href="/dtdocs/de/darkroom/processing-modules/curves/" class="">
+          Kurven
+      </a>
+
+   </li>
+   
+   <li>
+      <i class="no-toggle"></i>
+   
+
+      <a href="/dtdocs/de/darkroom/processing-modules/wavelets/" class="">
+          Wavelets
+      </a>
+
+   </li>
+   </ul>
+   </li>
+   
+   <li class="parent">
+      <i class="fa fa-plus-square toggle"></i>
+   
+
+      <a href="/dtdocs/de/darkroom/masking-and-blending/" class="">
+          Maskieren und Mischen
+      </a>
+
+   <ul>
+   <li>
+      <i class="no-toggle"></i>
+   
+
+      <a href="/dtdocs/de/darkroom/masking-and-blending/overview/" class="">
+          Übersicht
+      </a>
+
+   </li>
+   
+   <li>
+      <i class="no-toggle"></i>
+   
+
+      <a href="/dtdocs/de/darkroom/masking-and-blending/blend-modes/" class="">
+          Misch Modi
+      </a>
+
+   </li>
+   
+   <li class="parent">
+      <i class="fa fa-plus-square toggle"></i>
+   
+
+      <a href="/dtdocs/de/darkroom/masking-and-blending/masks/" class="">
+          Masken
+      </a>
+
+   <ul>
+   <li>
+      <i class="no-toggle"></i>
+   
+
+      <a href="/dtdocs/de/darkroom/masking-and-blending/masks/overview/" class="">
+          Übersicht
+      </a>
+
+   </li>
+   
+   <li>
+      <i class="no-toggle"></i>
+   
+
+      <a href="/dtdocs/de/darkroom/masking-and-blending/masks/drawn/" class="">
+          Gezeichnete Masken
+      </a>
+
+   </li>
+   
+   <li>
+      <i class="no-toggle"></i>
+   
+
+      <a href="/dtdocs/de/darkroom/masking-and-blending/masks/parametric/" class="">
+          Parametrische Masken
+      </a>
+
+   </li>
+   
+   <li>
+      <i class="no-toggle"></i>
+   
+
+      <a href="/dtdocs/de/darkroom/masking-and-blending/masks/drawn-and-parametric/" class="">
+          Kombinieren von gezeichneten und parametrischen Masken
+      </a>
+
+   </li>
+   
+   <li>
+      <i class="no-toggle"></i>
+   
+
+      <a href="/dtdocs/de/darkroom/masking-and-blending/masks/refinement-controls/" class="">
+          Masken Verfeinerung &amp; zusätzliche Kontrollen
+      </a>
+
+   </li>
+   
+   <li>
+      <i class="no-toggle"></i>
+   
+
+      <a href="/dtdocs/de/darkroom/masking-and-blending/masks/raster/" class="">
+          Raster Masken
+      </a>
+
+   </li>
+   </ul>
+   </li>
+   </ul>
+   </li>
+   
+   <li class="parent">
+      <i class="fa fa-plus-square toggle"></i>
+   
+
+      <a href="/dtdocs/de/darkroom/organization/" class="">
+          Organisation
+      </a>
+
+   <ul>
+   <li>
+      <i class="no-toggle"></i>
+   
+
+      <a href="/dtdocs/de/darkroom/organization/overview/" class="">
+          Übersicht
+      </a>
+
+   </li>
+   
+   <li>
+      <i class="no-toggle"></i>
+   
+
+      <a href="/dtdocs/de/darkroom/organization/module-groups/" class="">
+          Modulgruppen
+      </a>
+
+   </li>
+   
+   <li>
+      <i class="no-toggle"></i>
+   
+
+      <a href="/dtdocs/de/darkroom/organization/quick-access-panel/" class="">
+          Schnellzugriffs Gruppe
+      </a>
+
+   </li>
+   
+   <li>
+      <i class="no-toggle"></i>
+   
+
+      <a href="/dtdocs/de/darkroom/organization/manage-module-layouts/" class="">
+          Verwalte Modul-Layouts
+      </a>
+
+   </li>
+   </ul>
+   </li>
+   </ul>
+   </li>
+   
+   <li class="parent">
+      <i class="fa fa-plus-square toggle"></i>
+   
+
+      <a href="/dtdocs/de/tethering/" class="">
+          Tethering
+      </a>
+
+   <ul>
+   <li>
+      <i class="no-toggle"></i>
+   
+
+      <a href="/dtdocs/de/tethering/overview/" class="">
+          Übersicht
+      </a>
+
+   </li>
+   
+   <li>
+      <i class="no-toggle"></i>
+   
+
+      <a href="/dtdocs/de/tethering/tethering-view-layout/" class="">
+          Tethering Ansicht Layout
+      </a>
+
+   </li>
+   
+   <li>
+      <i class="no-toggle"></i>
+   
+
+      <a href="/dtdocs/de/tethering/examples/" class="">
+          Beispiele
+      </a>
+
+   </li>
+   
+   <li>
+      <i class="no-toggle"></i>
+   
+
+      <a href="/dtdocs/de/tethering/troubleshooting/" class="">
+          Fehlerbehebung
+      </a>
+
+   </li>
+   </ul>
+   </li>
+   
+   <li class="parent">
+      <i class="fa fa-plus-square toggle"></i>
+   
+
+      <a href="/dtdocs/de/map/" class="">
+          Karte
+      </a>
+
+   <ul>
+   <li>
+      <i class="no-toggle"></i>
+   
+
+      <a href="/dtdocs/de/map/overview/" class="">
+          Übersicht
+      </a>
+
+   </li>
+   
+   <li>
+      <i class="no-toggle"></i>
+   
+
+      <a href="/dtdocs/de/map/map-view-layout/" class="">
+          Karten Eingabefelder
+      </a>
+
+   </li>
+   </ul>
+   </li>
+   
+   <li class="parent">
+      <i class="fa fa-plus-square toggle"></i>
+   
+
+      <a href="/dtdocs/de/slideshow/" class="">
+          Diaschau
+      </a>
+
+   <ul>
+   <li>
+      <i class="no-toggle"></i>
+   
+
+      <a href="/dtdocs/de/slideshow/overview/" class="">
+          Übersicht
+      </a>
+
+   </li>
+   
+   <li>
+      <i class="no-toggle"></i>
+   
+
+      <a href="/dtdocs/de/slideshow/usage/" class="">
+          Nutzung
+      </a>
+
+   </li>
+   </ul>
+   </li>
+   
+   <li class="parent">
+      <i class="fa fa-plus-square toggle"></i>
+   
+
+      <a href="/dtdocs/de/print/" class="">
+          Drucken
+      </a>
+
+   <ul>
+   <li>
+      <i class="no-toggle"></i>
+   
+
+      <a href="/dtdocs/de/print/overview/" class="">
+          Übersicht
+      </a>
+
+   </li>
+   
+   <li>
+      <i class="no-toggle"></i>
+   
+
+      <a href="/dtdocs/de/print/print-view-layout/" class="">
+          Gestaltung des Druckfensters
+      </a>
+
+   </li>
+   </ul>
+   </li>
+   
+   <li class="parent">
+      <i class="fa fa-plus-square toggle"></i>
+   
+
+      <a href="/dtdocs/de/module-reference/" class="">
+          Modul Referenz
+      </a>
+
+   <ul>
+   <li>
+      <i class="no-toggle"></i>
+   
+
+      <a href="/dtdocs/de/module-reference/overview/" class="">
+          Übersicht
+      </a>
+
+   </li>
+   
+   <li class="parent">
+      <i class="fa fa-plus-square toggle"></i>
+   
+
+      <a href="/dtdocs/de/module-reference/processing-modules/" class="">
+          Bearbeitungsmodule
+      </a>
+
+   <ul>
+   <li>
+      <i class="no-toggle"></i>
+   
+
+      <a href="/dtdocs/de/module-reference/processing-modules/lut-3d/" class="">
+          3D LUT
+      </a>
+
+   </li>
+   
+   <li>
+      <i class="no-toggle"></i>
+   
+
+      <a href="/dtdocs/de/module-reference/processing-modules/astrophoto-denoise/" class="">
+          Astrofoto Entrauschen
+      </a>
+
+   </li>
+   
+   <li>
+      <i class="no-toggle"></i>
+   
+
+      <a href="/dtdocs/de/module-reference/processing-modules/output-color-profile/" class="">
+          Ausgabe Farbprofil
+      </a>
+
+   </li>
+   
+   <li>
+      <i class="no-toggle"></i>
+   
+
+      <a href="/dtdocs/de/module-reference/processing-modules/base-curve/" class="">
+          Basiskurve
+      </a>
+
+   </li>
+   
+   <li>
+      <i class="no-toggle"></i>
+   
+
+      <a href="/dtdocs/de/module-reference/processing-modules/exposure/" class="">
+          Belichtung
+      </a>
+
+   </li>
+   
+   <li>
+      <i class="no-toggle"></i>
+   
+
+      <a href="/dtdocs/de/module-reference/processing-modules/crop/" class="">
+          Beschnitt
+      </a>
+
+   </li>
+   
+   <li>
+      <i class="no-toggle"></i>
+   
+
+      <a href="/dtdocs/de/module-reference/processing-modules/chromatic-aberrations/" class="">
+          Chromatische Aberrationen
+      </a>
+
+   </li>
+   
+   <li>
+      <i class="no-toggle"></i>
+   
+
+      <a href="/dtdocs/de/module-reference/processing-modules/dithering/" class="">
+          Dithering
+      </a>
+
+   </li>
+   
+   <li>
+      <i class="no-toggle"></i>
+   
+
+      <a href="/dtdocs/de/module-reference/processing-modules/orientation/" class="">
+          Drehung
+      </a>
+
+   </li>
+   
+   <li>
+      <i class="no-toggle"></i>
+   
+
+      <a href="/dtdocs/de/module-reference/processing-modules/haze-removal/" class="">
+          Dunstentfernung
+      </a>
+
+   </li>
+   
+   <li>
+      <i class="no-toggle"></i>
+   
+
+      <a href="/dtdocs/de/module-reference/processing-modules/colorize/" class="">
+          Einfärben
+      </a>
+
+   </li>
+   
+   <li>
+      <i class="no-toggle"></i>
+   
+
+      <a href="/dtdocs/de/module-reference/processing-modules/input-color-profile/" class="">
+          Eingabefarbprofil
+      </a>
+
+   </li>
+   
+   <li>
+      <i class="no-toggle"></i>
+   
+
+      <a href="/dtdocs/de/module-reference/processing-modules/demosaic/" class="">
+          Entrastern
+      </a>
+
+   </li>
+   
+   <li>
+      <i class="no-toggle"></i>
+   
+
+      <a href="/dtdocs/de/module-reference/processing-modules/denoise-profiled/" class="">
+          Entrauschen (Profil)
+      </a>
+
+   </li>
+   
+   <li>
+      <i class="no-toggle"></i>
+   
+
+      <a href="/dtdocs/de/module-reference/processing-modules/color-reconstruction/" class="">
+          Farb Rekonstruktion
+      </a>
+
+   </li>
+   
+   <li>
+      <i class="no-toggle"></i>
+   
+
+      <a href="/dtdocs/de/module-reference/processing-modules/color-look-up-table/" class="">
+          Farb-Lookup-Tabelle
+      </a>
+
+   </li>
+   
+   <li>
+      <i class="no-toggle"></i>
+   
+
+      <a href="/dtdocs/de/module-reference/processing-modules/color-balance/" class="">
+          Farbbalance
+      </a>
+
+   </li>
+   
+   <li>
+      <i class="no-toggle"></i>
+   
+
+      <a href="/dtdocs/de/module-reference/processing-modules/color-balance-rgb/" class="">
+          Farbbalance RGB
+      </a>
+
+   </li>
+   
+   <li>
+      <i class="no-toggle"></i>
+   
+
+      <a href="/dtdocs/de/module-reference/processing-modules/color-zones/" class="">
+          Farbbereiche
+      </a>
+
+   </li>
+   
+   <li>
+      <i class="no-toggle"></i>
+   
+
+      <a href="/dtdocs/de/module-reference/processing-modules/color-mapping/" class="">
+          Farbeinstellung
+      </a>
+
+   </li>
+   
+   <li>
+      <i class="no-toggle"></i>
+   
+
+      <a href="/dtdocs/de/module-reference/processing-modules/color-calibration/" class="">
+          Farbkalibrierung
+      </a>
+
+   </li>
+   
+   <li>
+      <i class="no-toggle"></i>
+   
+
+      <a href="/dtdocs/de/module-reference/processing-modules/color-contrast/" class="">
+          Farbkontrast
+      </a>
+
+   </li>
+   
+   <li>
+      <i class="no-toggle"></i>
+   
+
+      <a href="/dtdocs/de/module-reference/processing-modules/color-correction/" class="">
+          Farbkorrektur
+      </a>
+
+   </li>
+   
+   <li>
+      <i class="no-toggle"></i>
+   
+
+      <a href="/dtdocs/de/module-reference/processing-modules/defringe/" class="">
+          Farbsaum-Entfernung (veraltet)
+      </a>
+
+   </li>
+   
+   <li>
+      <i class="no-toggle"></i>
+   
+
+      <a href="/dtdocs/de/module-reference/processing-modules/filmic-rgb/" class="">
+          Filmic RGB
+      </a>
+
+   </li>
+   
+   <li>
+      <i class="no-toggle"></i>
+   
+
+      <a href="/dtdocs/de/module-reference/processing-modules/spot-removal/" class="">
+          Fleckenentfernung (veraltet)
+      </a>
+
+   </li>
+   
+   <li>
+      <i class="no-toggle"></i>
+   
+
+      <a href="/dtdocs/de/module-reference/processing-modules/surface-blur/" class="">
+          Flächenweichzeichner
+      </a>
+
+   </li>
+   
+   <li>
+      <i class="no-toggle"></i>
+   
+
+      <a href="/dtdocs/de/module-reference/processing-modules/fill-light/" class="">
+          Fülllicht (veraltet)
+      </a>
+
+   </li>
+   
+   <li>
+      <i class="no-toggle"></i>
+   
+
+      <a href="/dtdocs/de/module-reference/processing-modules/global-tonemap/" class="">
+          Globales Tonemapping (veraltet)
+      </a>
+
+   </li>
+   
+   <li>
+      <i class="no-toggle"></i>
+   
+
+      <a href="/dtdocs/de/module-reference/processing-modules/basic-adjustments/" class="">
+          Grundlegende Anpassungen (veraltet)
+      </a>
+
+   </li>
+   
+   <li>
+      <i class="no-toggle"></i>
+   
+
+      <a href="/dtdocs/de/module-reference/processing-modules/highpass/" class="">
+          Hochpass
+      </a>
+
+   </li>
+   
+   <li>
+      <i class="no-toggle"></i>
+   
+
+      <a href="/dtdocs/de/module-reference/processing-modules/unbreak-input-profile/" class="">
+          Input Profil brechen
+      </a>
+
+   </li>
+   
+   <li>
+      <i class="no-toggle"></i>
+   
+
+      <a href="/dtdocs/de/module-reference/processing-modules/invert/" class="">
+          Invertieren (veraltet)
+      </a>
+
+   </li>
+   
+   <li>
+      <i class="no-toggle"></i>
+   
+
+      <a href="/dtdocs/de/module-reference/processing-modules/channel-mixer/" class="">
+          Kanalmixer (veraltet)
+      </a>
+
+   </li>
+   
+   <li>
+      <i class="no-toggle"></i>
+   
+
+      <a href="/dtdocs/de/module-reference/processing-modules/contrast-equalizer/" class="">
+          Kontrast Equalizer
+      </a>
+
+   </li>
+   
+   <li>
+      <i class="no-toggle"></i>
+   
+
+      <a href="/dtdocs/de/module-reference/processing-modules/contrast-brightness-saturation/" class="">
+          Kontrast Helligkeit Sättigung
+      </a>
+
+   </li>
+   
+   <li>
+      <i class="no-toggle"></i>
+   
+
+      <a href="/dtdocs/de/module-reference/processing-modules/grain/" class="">
+          Körnung
+      </a>
+
+   </li>
+   
+   <li>
+      <i class="no-toggle"></i>
+   
+
+      <a href="/dtdocs/de/module-reference/processing-modules/vibrance/" class="">
+          Lebendigkeit (veraltet)
+      </a>
+
+   </li>
+   
+   <li>
+      <i class="no-toggle"></i>
+   
+
+      <a href="/dtdocs/de/module-reference/processing-modules/local-contrast/" class="">
+          Lokaler Kontrast
+      </a>
+
+   </li>
+   
+   <li>
+      <i class="no-toggle"></i>
+   
+
+      <a href="/dtdocs/de/module-reference/processing-modules/monochrome/" class="">
+          Monochrome
+      </a>
+
+   </li>
+   
+   <li>
+      <i class="no-toggle"></i>
+   
+
+      <a href="/dtdocs/de/module-reference/processing-modules/lowlight-vision/" class="">
+          Nachtsicht
+      </a>
+
+   </li>
+   
+   <li>
+      <i class="no-toggle"></i>
+   
+
+      <a href="/dtdocs/de/module-reference/processing-modules/negadoctor/" class="">
+          Negadoctor
+      </a>
+
+   </li>
+   
+   <li>
+      <i class="no-toggle"></i>
+   
+
+      <a href="/dtdocs/de/module-reference/processing-modules/lens-correction/" class="">
+          Objektiv-Korrektur
+      </a>
+
+   </li>
+   
+   <li>
+      <i class="no-toggle"></i>
+   
+
+      <a href="/dtdocs/de/module-reference/processing-modules/perspective-correction/" class="">
+          Perspektiv-Korrektur
+      </a>
+
+   </li>
+   
+   <li>
+      <i class="no-toggle"></i>
+   
+
+      <a href="/dtdocs/de/module-reference/processing-modules/rotate-pixels/" class="">
+          Pixel Drehung
+      </a>
+
+   </li>
+   
+   <li>
+      <i class="no-toggle"></i>
+   
+
+      <a href="/dtdocs/de/module-reference/processing-modules/scale-pixels/" class="">
+          Pixelskalierung
+      </a>
+
+   </li>
+   
+   <li>
+      <i class="no-toggle"></i>
+   
+
+      <a href="/dtdocs/de/module-reference/processing-modules/framing/" class="">
+          Rahmen
+      </a>
+
+   </li>
+   
+   <li>
+      <i class="no-toggle"></i>
+   
+
+      <a href="/dtdocs/de/module-reference/processing-modules/raw-chromatic-aberrations/" class="">
+          RAW chromatische Aberrationen
+      </a>
+
+   </li>
+   
+   <li>
+      <i class="no-toggle"></i>
+   
+
+      <a href="/dtdocs/de/module-reference/processing-modules/raw-denoise/" class="">
+          RAW Entrauschen
+      </a>
+
+   </li>
+   
+   <li>
+      <i class="no-toggle"></i>
+   
+
+      <a href="/dtdocs/de/module-reference/processing-modules/raw-black-white-point/" class="">
+          RAW Schwarz-/Weißpunkt
+      </a>
+
+   </li>
+   
+   <li>
+      <i class="no-toggle"></i>
+   
+
+      <a href="/dtdocs/de/module-reference/processing-modules/retouch/" class="">
+          Retusche
+      </a>
+
+   </li>
+   
+   <li>
+      <i class="no-toggle"></i>
+   
+
+      <a href="/dtdocs/de/module-reference/processing-modules/rgb-curve/" class="">
+          RGB Kurve
+      </a>
+
+   </li>
+   
+   <li>
+      <i class="no-toggle"></i>
+   
+
+      <a href="/dtdocs/de/module-reference/processing-modules/rgb-levels/" class="">
+          RGB Stufen
+      </a>
+
+   </li>
+   
+   <li>
+      <i class="no-toggle"></i>
+   
+
+      <a href="/dtdocs/de/module-reference/processing-modules/shadows-and-highlights/" class="">
+          Schatten und Spitzlichter
+      </a>
+
+   </li>
+   
+   <li>
+      <i class="no-toggle"></i>
+   
+
+      <a href="/dtdocs/de/module-reference/processing-modules/sharpen/" class="">
+          Schärfen
+      </a>
+
+   </li>
+   
+   <li>
+      <i class="no-toggle"></i>
+   
+
+      <a href="/dtdocs/de/module-reference/processing-modules/highlight-reconstruction/" class="">
+          Spitzlicht Rekonstruktion
+      </a>
+
+   </li>
+   
+   <li>
+      <i class="no-toggle"></i>
+   
+
+      <a href="/dtdocs/de/module-reference/processing-modules/split-toning/" class="">
+          Teiltonung
+      </a>
+
+   </li>
+   
+   <li>
+      <i class="no-toggle"></i>
+   
+
+      <a href="/dtdocs/de/module-reference/processing-modules/lowpass/" class="">
+          Tiefpass
+      </a>
+
+   </li>
+   
+   <li>
+      <i class="no-toggle"></i>
+   
+
+      <a href="/dtdocs/de/module-reference/processing-modules/tone-mapping/" class="">
+          Tonemapping (veraltet)
+      </a>
+
+   </li>
+   
+   <li>
+      <i class="no-toggle"></i>
+   
+
+      <a href="/dtdocs/de/module-reference/processing-modules/tone-curve/" class="">
+          Tonwert Kurve
+      </a>
+
+   </li>
+   
+   <li>
+      <i class="no-toggle"></i>
+   
+
+      <a href="/dtdocs/de/module-reference/processing-modules/tone-equalizer/" class="">
+          Tonwert-Equalizer
+      </a>
+
+   </li>
+   
+   <li>
+      <i class="no-toggle"></i>
+   
+
+      <a href="/dtdocs/de/module-reference/processing-modules/hot-pixels/" class="">
+          Tote Pixel
+      </a>
+
+   </li>
+   
+   <li>
+      <i class="no-toggle"></i>
+   
+
+      <a href="/dtdocs/de/module-reference/processing-modules/velvia/" class="">
+          Velvia
+      </a>
+
+   </li>
+   
+   <li>
+      <i class="no-toggle"></i>
+   
+
+      <a href="/dtdocs/de/module-reference/processing-modules/liquify/" class="">
+          Verflüssigen
+      </a>
+
+   </li>
+   
+   <li>
+      <i class="no-toggle"></i>
+   
+
+      <a href="/dtdocs/de/module-reference/processing-modules/graduated-density/" class="">
+          Verlaufsfilter
+      </a>
+
+   </li>
+   
+   <li>
+      <i class="no-toggle"></i>
+   
+
+      <a href="/dtdocs/de/module-reference/processing-modules/vignetting/" class="">
+          Vignettierung
+      </a>
+
+   </li>
+   
+   <li>
+      <i class="no-toggle"></i>
+   
+
+      <a href="/dtdocs/de/module-reference/processing-modules/watermark/" class="">
+          Wasserzeichen
+      </a>
+
+   </li>
+   
+   <li>
+      <i class="no-toggle"></i>
+   
+
+      <a href="/dtdocs/de/module-reference/processing-modules/soften/" class="">
+          Weichzeichnen
+      </a>
+
+   </li>
+   
+   <li>
+      <i class="no-toggle"></i>
+   
+
+      <a href="/dtdocs/de/module-reference/processing-modules/white-balance/" class="">
+          Weißabgleich
+      </a>
+
+   </li>
+   
+   <li>
+      <i class="no-toggle"></i>
+   
+
+      <a href="/dtdocs/de/module-reference/processing-modules/levels/" class="">
+          Werte
+      </a>
+
+   </li>
+   
+   <li>
+      <i class="no-toggle"></i>
+   
+
+      <a href="/dtdocs/de/module-reference/processing-modules/censorize/" class="">
+          Zensurieren
+      </a>
+
+   </li>
+   
+   <li>
+      <i class="no-toggle"></i>
+   
+
+      <a href="/dtdocs/de/module-reference/processing-modules/zone-system/" class="">
+          Zonensystem (veraltet)
+      </a>
+
+   </li>
+   
+   <li>
+      <i class="no-toggle"></i>
+   
+
+      <a href="/dtdocs/de/module-reference/processing-modules/crop-rotate/" class="">
+          Zuschneiden und drehen
+      </a>
+
+   </li>
+   
+   <li>
+      <i class="no-toggle"></i>
+   
+
+      <a href="/dtdocs/de/module-reference/processing-modules/bloom/" class="">
+          Überstrahlung
+      </a>
+
+   </li>
+   </ul>
+   </li>
+   
+   <li class="parent">
+      <i class="fa fa-plus-square toggle"></i>
+   
+
+      <a href="/dtdocs/de/module-reference/utility-modules/" class="">
+          Dienst Module
+      </a>
+
+   <ul>
+   <li class="parent">
+      <i class="fa fa-plus-square toggle"></i>
+   
+
+      <a href="/dtdocs/de/module-reference/utility-modules/print/" class="">
+          Drucken
+      </a>
+
+   <ul>
+   <li>
+      <i class="no-toggle"></i>
+   
+
+      <a href="/dtdocs/de/module-reference/utility-modules/print/print-settings/" class="">
+          Druckeinstellungen
+      </a>
+
+   </li>
+   </ul>
+   </li>
+   
+   <li class="parent">
+      <i class="fa fa-plus-square toggle"></i>
+   
+
+      <a href="/dtdocs/de/module-reference/utility-modules/darkroom/" class="">
+          Dunkelkammer
+      </a>
+
+   <ul>
+   <li>
+      <i class="no-toggle"></i>
+   
+
+      <a href="/dtdocs/de/module-reference/utility-modules/darkroom/raw-overexposed/" class="">
+          Anzeige der Über-/Unterbelichtungen der RAW Werte
+      </a>
+
+   </li>
+   
+   <li>
+      <i class="no-toggle"></i>
+   
+
+      <a href="/dtdocs/de/module-reference/utility-modules/darkroom/image-info-line/" class="">
+          Bildinformationslinie
+      </a>
+
+   </li>
+   
+   <li>
+      <i class="no-toggle"></i>
+   
+
+      <a href="/dtdocs/de/module-reference/utility-modules/darkroom/duplicate-manager/" class="">
+          Duplikat-Manager
+      </a>
+
+   </li>
+   
+   <li>
+      <i class="no-toggle"></i>
+   
+
+      <a href="/dtdocs/de/module-reference/utility-modules/darkroom/color-assessment/" class="">
+          Farbbeurteilung nach ISO 12646
+      </a>
+
+   </li>
+   
+   <li>
+      <i class="no-toggle"></i>
+   
+
+      <a href="/dtdocs/de/module-reference/utility-modules/darkroom/gamut/" class="">
+          Gamutüberprüfung
+      </a>
+
+   </li>
+   
+   <li>
+      <i class="no-toggle"></i>
+   
+
+      <a href="/dtdocs/de/module-reference/utility-modules/darkroom/mask-manager/" class="">
+          Maskenverwaltung
+      </a>
+
+   </li>
+   
+   <li>
+      <i class="no-toggle"></i>
+   
+
+      <a href="/dtdocs/de/module-reference/utility-modules/darkroom/module-order/" class="">
+          Modul Reihenfolge
+      </a>
+
+   </li>
+   
+   <li>
+      <i class="no-toggle"></i>
+   
+
+      <a href="/dtdocs/de/module-reference/utility-modules/darkroom/navigation/" class="">
+          Navigation
+      </a>
+
+   </li>
+   
+   <li>
+      <i class="no-toggle"></i>
+   
+
+      <a href="/dtdocs/de/module-reference/utility-modules/darkroom/global-color-picker/" class="">
+          Pipette
+      </a>
+
+   </li>
+   
+   <li>
+      <i class="no-toggle"></i>
+   
+
+      <a href="/dtdocs/de/module-reference/utility-modules/darkroom/snapshots/" class="">
+          Snapshots
+      </a>
+
+   </li>
+   
+   <li>
+      <i class="no-toggle"></i>
+   
+
+      <a href="/dtdocs/de/module-reference/utility-modules/darkroom/soft-proof/" class="">
+          Softproof
+      </a>
+
+   </li>
+   
+   <li>
+      <i class="no-toggle"></i>
+   
+
+      <a href="/dtdocs/de/module-reference/utility-modules/darkroom/history-stack/" class="">
+          Verlaufsstapel
+      </a>
+
+   </li>
+   
+   <li>
+      <i class="no-toggle"></i>
+   
+
+      <a href="/dtdocs/de/module-reference/utility-modules/darkroom/clipping/" class="">
+          Warnung Beschneidung
+      </a>
+
+   </li>
+   </ul>
+   </li>
+   
+   <li class="parent">
+      <i class="fa fa-plus-square toggle"></i>
+   
+
+      <a href="/dtdocs/de/module-reference/utility-modules/shared/" class="">
+          Geteilt
+      </a>
+
+   <ul>
+   <li>
+      <i class="no-toggle"></i>
+   
+
+      <a href="/dtdocs/de/module-reference/utility-modules/shared/image-information/" class="">
+          Bildinformationen
+      </a>
+
+   </li>
+   
+   <li>
+      <i class="no-toggle"></i>
+   
+
+      <a href="/dtdocs/de/module-reference/utility-modules/shared/export/" class="">
+          Exportieren
+      </a>
+
+   </li>
+   
+   <li>
+      <i class="no-toggle"></i>
+   
+
+      <a href="/dtdocs/de/module-reference/utility-modules/shared/filmstrip/" class="">
+          Filmstreifen
+      </a>
+
+   </li>
+   
+   <li>
+      <i class="no-toggle"></i>
+   
+
+      <a href="/dtdocs/de/module-reference/utility-modules/shared/focus-peaking/" class="">
+          Fokus-Peaking
+      </a>
+
+   </li>
+   
+   <li>
+      <i class="no-toggle"></i>
+   
+
+      <a href="/dtdocs/de/module-reference/utility-modules/shared/geotagging/" class="">
+          Geotagging
+      </a>
+
+   </li>
+   
+   <li>
+      <i class="no-toggle"></i>
+   
+
+      <a href="/dtdocs/de/module-reference/utility-modules/shared/histogram/" class="">
+          Histogramm
+      </a>
+
+   </li>
+   
+   <li>
+      <i class="no-toggle"></i>
+   
+
+      <a href="/dtdocs/de/module-reference/utility-modules/shared/recent-collections/" class="">
+          Kürzlich benutzte Sammlungen
+      </a>
+
+   </li>
+   
+   <li>
+      <i class="no-toggle"></i>
+   
+
+      <a href="/dtdocs/de/module-reference/utility-modules/shared/metadata-editor/" class="">
+          Metadaten-Editor
+      </a>
+
+   </li>
+   
+   <li>
+      <i class="no-toggle"></i>
+   
+
+      <a href="/dtdocs/de/module-reference/utility-modules/shared/collections/" class="">
+          Sammlungen
+      </a>
+
+   </li>
+   
+   <li>
+      <i class="no-toggle"></i>
+   
+
+      <a href="/dtdocs/de/module-reference/utility-modules/shared/tagging/" class="">
+          Verschlagwortung
+      </a>
+
+   </li>
+   </ul>
+   </li>
+   
+   <li class="parent">
+      <i class="fa fa-plus-square toggle"></i>
+   
+
+      <a href="/dtdocs/de/module-reference/utility-modules/map/" class="">
+          Karte
+      </a>
+
+   <ul>
+   <li>
+      <i class="no-toggle"></i>
+   
+
+      <a href="/dtdocs/de/module-reference/utility-modules/map/map-settings/" class="">
+          Karteneinstellungen
+      </a>
+
+   </li>
+   
+   <li>
+      <i class="no-toggle"></i>
+   
+
+      <a href="/dtdocs/de/module-reference/utility-modules/map/find-location/" class="">
+          Lokation finden
+      </a>
+
+   </li>
+   
+   <li>
+      <i class="no-toggle"></i>
+   
+
+      <a href="/dtdocs/de/module-reference/utility-modules/map/locations/" class="">
+          Orte
+      </a>
+
+   </li>
+   </ul>
+   </li>
+   
+   <li class="parent">
+      <i class="fa fa-plus-square toggle"></i>
+   
+
+      <a href="/dtdocs/de/module-reference/utility-modules/lighttable/" class="">
+          Leuchttisch
+      </a>
+
+   <ul>
+   <li>
+      <i class="no-toggle"></i>
+   
+
+      <a href="/dtdocs/de/module-reference/utility-modules/lighttable/selected-image/" class="">
+          Ausgewählte Bilder
+      </a>
+
+   </li>
+   
+   <li>
+      <i class="no-toggle"></i>
+   
+
+      <a href="/dtdocs/de/module-reference/utility-modules/lighttable/import/" class="">
+          Import
+      </a>
+
+   </li>
+   
+   <li>
+      <i class="no-toggle"></i>
+   
+
+      <a href="/dtdocs/de/module-reference/utility-modules/lighttable/lua-scripts-installer/" class="">
+          Lua Skript Installation
+      </a>
+
+   </li>
+   
+   <li>
+      <i class="no-toggle"></i>
+   
+
+      <a href="/dtdocs/de/module-reference/utility-modules/lighttable/styles/" class="">
+          Stile
+      </a>
+
+   </li>
+   
+   <li>
+      <i class="no-toggle"></i>
+   
+
+      <a href="/dtdocs/de/module-reference/utility-modules/lighttable/history-stack/" class="">
+          Verlaufsstapel
+      </a>
+
+   </li>
+   
+   <li>
+      <i class="no-toggle"></i>
+   
+
+      <a href="/dtdocs/de/module-reference/utility-modules/lighttable/select/" class="">
+          Wähle
+      </a>
+
+   </li>
+   
+   <li>
+      <i class="no-toggle"></i>
+   
+
+      <a href="/dtdocs/de/module-reference/utility-modules/lighttable/timeline/" class="">
+          Zeitleiste
+      </a>
+
+   </li>
+   </ul>
+   </li>
+   
+   <li class="parent">
+      <i class="fa fa-plus-square toggle"></i>
+   
+
+      <a href="/dtdocs/de/module-reference/utility-modules/tethering/" class="">
+          Tethering
+      </a>
+
+   <ul>
+   <li>
+      <i class="no-toggle"></i>
+   
+
+      <a href="/dtdocs/de/module-reference/utility-modules/tethering/camera-settings/" class="">
+          Kamera Einstellungen
+      </a>
+
+   </li>
+   
+   <li>
+      <i class="no-toggle"></i>
+   
+
+      <a href="/dtdocs/de/module-reference/utility-modules/tethering/live-view/" class="">
+          Live Ansicht
+      </a>
+
+   </li>
+   
+   <li>
+      <i class="no-toggle"></i>
+   
+
+      <a href="/dtdocs/de/module-reference/utility-modules/tethering/session/" class="">
+          Session
+      </a>
+
+   </li>
+   </ul>
+   </li>
+   </ul>
+   </li>
+   </ul>
+   </li>
+   
+   <li class="parent">
+      <i class="fa fa-plus-square toggle"></i>
+   
+
+      <a href="/dtdocs/de/preferences-settings/" class="">
+          Benutzereinstellungen und Einstellungen
+      </a>
+
+   <ul>
+   <li>
+      <i class="no-toggle"></i>
+   
+
+      <a href="/dtdocs/de/preferences-settings/overview/" class="">
+          Übersicht
+      </a>
+
+   </li>
+   
+   <li>
+      <i class="no-toggle"></i>
+   
+
+      <a href="/dtdocs/de/preferences-settings/general/" class="">
+          Allgemein
+      </a>
+
+   </li>
+   
+   <li>
+      <i class="no-toggle"></i>
+   
+
+      <a href="/dtdocs/de/preferences-settings/import/" class="">
+          Import
+      </a>
+
+   </li>
+   
+   <li>
+      <i class="no-toggle"></i>
+   
+
+      <a href="/dtdocs/de/preferences-settings/lighttable/" class="">
+          Leuchttisch
+      </a>
+
+   </li>
+   
+   <li>
+      <i class="no-toggle"></i>
+   
+
+      <a href="/dtdocs/de/preferences-settings/darkroom/" class="">
+          Dunkelkammer
+      </a>
+
+   </li>
+   
+   <li>
+      <i class="no-toggle"></i>
+   
+
+      <a href="/dtdocs/de/preferences-settings/other-views/" class="">
+          Andere Ansichten
+      </a>
+
+   </li>
+   
+   <li>
+      <i class="no-toggle"></i>
+   
+
+      <a href="/dtdocs/de/preferences-settings/processing/" class="">
+          Bearbeitung
+      </a>
+
+   </li>
+   
+   <li>
+      <i class="no-toggle"></i>
+   
+
+      <a href="/dtdocs/de/preferences-settings/security/" class="">
+          Sicherheit
+      </a>
+
+   </li>
+   
+   <li>
+      <i class="no-toggle"></i>
+   
+
+      <a href="/dtdocs/de/preferences-settings/cpu-gpu-memory/" class="">
+          CPU/GPU/Speicher
+      </a>
+
+   </li>
+   
+   <li>
+      <i class="no-toggle"></i>
+   
+
+      <a href="/dtdocs/de/preferences-settings/storage/" class="">
+          Sichern
+      </a>
+
+   </li>
+   
+   <li>
+      <i class="no-toggle"></i>
+   
+
+      <a href="/dtdocs/de/preferences-settings/miscellaneous/" class="">
+          Allgemeines
+      </a>
+
+   </li>
+   
+   <li>
+      <i class="no-toggle"></i>
+   
+
+      <a href="/dtdocs/de/preferences-settings/shortcuts/" class="">
+          Tastenkombinationen
+      </a>
+
+   </li>
+   
+   <li>
+      <i class="no-toggle"></i>
+   
+
+      <a href="/dtdocs/de/preferences-settings/presets/" class="">
+          Voreinstellungen
+      </a>
+
+   </li>
+   
+   <li>
+      <i class="no-toggle"></i>
+   
+
+      <a href="/dtdocs/de/preferences-settings/lua-options/" class="">
+          Lua-Optionen
+      </a>
+
+   </li>
+   </ul>
+   </li>
+   
+   <li class="parent">
+      <i class="fa fa-plus-square toggle"></i>
+   
+
+      <a href="/dtdocs/de/lua/" class="">
+          Skripten mit Lua
+      </a>
+
+   <ul>
+   <li>
+      <i class="no-toggle"></i>
+   
+
+      <a href="/dtdocs/de/lua/overview/" class="">
+          Übersicht
+      </a>
+
+   </li>
+   
+   <li>
+      <i class="no-toggle"></i>
+   
+
+      <a href="/dtdocs/de/lua/basic-principles/" class="">
+          Grundsätzliche Prinzipien: luarc Dateien
+      </a>
+
+   </li>
+   
+   <li>
+      <i class="no-toggle"></i>
+   
+
+      <a href="/dtdocs/de/lua/a-simple-example/" class="">
+          Ein einfaches lua Beispiel
+      </a>
+
+   </li>
+   
+   <li>
+      <i class="no-toggle"></i>
+   
+
+      <a href="/dtdocs/de/lua/printing-labeled-images/" class="">
+          Markierte Bilder drucken
+      </a>
+
+   </li>
+   
+   <li>
+      <i class="no-toggle"></i>
+   
+
+      <a href="/dtdocs/de/lua/simple-shortcut/" class="">
+          Eine einfache Tastenkombination hinzufügen
+      </a>
+
+   </li>
+   
+   <li>
+      <i class="no-toggle"></i>
+   
+
+      <a href="/dtdocs/de/lua/exporting-images/" class="">
+          Bilder mit Lua exportieren
+      </a>
+
+   </li>
+   
+   <li>
+      <i class="no-toggle"></i>
+   
+
+      <a href="/dtdocs/de/lua/building-ui-elements/" class="">
+          Der Bau von Schnittstellen Elementen
+      </a>
+
+   </li>
+   
+   <li>
+      <i class="no-toggle"></i>
+   
+
+      <a href="/dtdocs/de/lua/sharing-scripts/" class="">
+          Skripte teilen
+      </a>
+
+   </li>
+   
+   <li>
+      <i class="no-toggle"></i>
+   
+
+      <a href="/dtdocs/de/lua/calling-from-dbus/" class="">
+          Aufruf von Lua vom dbus
+      </a>
+
+   </li>
+   
+   <li>
+      <i class="no-toggle"></i>
+   
+
+      <a href="/dtdocs/de/lua/darktable-from-lua/" class="">
+          Arbeiten mit darktable von einem Lua Skript
+      </a>
+
+   </li>
+   
+   <li>
+      <i class="no-toggle"></i>
+   
+
+      <a href="/dtdocs/de/lua/api/" class="">
+          Lua API
+      </a>
+
+   </li>
+   </ul>
+   </li>
+   
+   <li class="parent">
+      <i class="fa fa-plus-square toggle"></i>
+   
+
+      <a href="/dtdocs/de/guides-tutorials/" class="">
+          Leitfaden &amp; Lernprogramme
+      </a>
+
+   <ul>
+   <li>
+      <i class="no-toggle"></i>
+   
+
+      <a href="/dtdocs/de/guides-tutorials/monochrome/" class="">
+          Bearbeitung von Monochrom Bildern
+      </a>
+
+   </li>
+   
+   <li>
+      <i class="no-toggle"></i>
+   
+
+      <a href="/dtdocs/de/guides-tutorials/other-resources/" class="">
+          Andere Ressourcen
+      </a>
+
+   </li>
+   </ul>
+   </li>
+   
+   <li class="parent">
+      <i class="fa fa-plus-square toggle"></i>
+   
+
+      <a href="/dtdocs/de/special-topics/" class="">
+          Spezielle Themen
+      </a>
+
+   <ul>
+   <li class="parent">
+      <i class="fa fa-plus-square toggle"></i>
+   
+
+      <a href="/dtdocs/de/special-topics/color-management/" class="">
+          Farbverwaltung
+      </a>
+
+   <ul>
+   <li>
+      <i class="no-toggle"></i>
+   
+
+      <a href="/dtdocs/de/special-topics/color-management/overview/" class="">
+          Übersicht
+      </a>
+
+   </li>
+   
+   <li>
+      <i class="no-toggle"></i>
+   
+
+      <a href="/dtdocs/de/special-topics/color-management/display-profile/" class="">
+          Bildschirm Profil
+      </a>
+
+   </li>
+   
+   <li>
+      <i class="no-toggle"></i>
+   
+
+      <a href="/dtdocs/de/special-topics/color-management/rendering-method/" class="">
+          Rendering Methode
+      </a>
+
+   </li>
+   
+   <li>
+      <i class="no-toggle"></i>
+   
+
+      <a href="/dtdocs/de/special-topics/color-management/rendering-intent/" class="">
+          Rendering Vorsatz
+      </a>
+
+   </li>
+   
+   <li>
+      <i class="no-toggle"></i>
+   
+
+      <a href="/dtdocs/de/special-topics/color-management/color-spaces/" class="">
+          Die Farbräume von darktable
+      </a>
+
+   </li>
+   
+   <li>
+      <i class="no-toggle"></i>
+   
+
+      <a href="/dtdocs/de/special-topics/color-management/unbounded-colors/" class="">
+          Grenzenlose Farben
+      </a>
+
+   </li>
+   
+   <li>
+      <i class="no-toggle"></i>
+   
+
+      <a href="/dtdocs/de/special-topics/color-management/color-artifacts/" class="">
+          Mögliche Farbartefakte
+      </a>
+
+   </li>
+   
+   <li>
+      <i class="no-toggle"></i>
+   
+
+      <a href="/dtdocs/de/special-topics/color-management/color-dimensions/" class="">
+          Die Farbdimensionen von darktable
+      </a>
+
+   </li>
+   </ul>
+   </li>
+   
+   <li>
+      <i class="no-toggle"></i>
+   
+
+      <a href="/dtdocs/de/special-topics/memory/" class="">
+          Speicher
+      </a>
+
+   </li>
+   
+   <li class="parent">
+      <i class="fa fa-plus-square toggle"></i>
+   
+
+      <a href="/dtdocs/de/special-topics/opencl/" class="">
+          OpenCl
+      </a>
+
+   <ul>
+   <li>
+      <i class="no-toggle"></i>
+   
+
+      <a href="/dtdocs/de/special-topics/opencl/background/" class="">
+          Der Hintergrund
+      </a>
+
+   </li>
+   
+   <li>
+      <i class="no-toggle"></i>
+   
+
+      <a href="/dtdocs/de/special-topics/opencl/how-opencl-works/" class="">
+          Wie OpenCl funktioniert
+      </a>
+
+   </li>
+   
+   <li>
+      <i class="no-toggle"></i>
+   
+
+      <a href="/dtdocs/de/special-topics/opencl/activate-opencl/" class="">
+          Aktivierung von OpenCL in darktable
+      </a>
+
+   </li>
+   
+   <li>
+      <i class="no-toggle"></i>
+   
+
+      <a href="/dtdocs/de/special-topics/opencl/setting-up/" class="">
+          OpenCL konfigurieren
+      </a>
+
+   </li>
+   
+   <li>
+      <i class="no-toggle"></i>
+   
+
+      <a href="/dtdocs/de/special-topics/opencl/problems-solutions/" class="">
+          Mögliche Probleme und Lösungen
+      </a>
+
+   </li>
+   
+   <li>
+      <i class="no-toggle"></i>
+   
+
+      <a href="/dtdocs/de/special-topics/opencl/amd-ati/" class="">
+          AMD/ATI Geräte
+      </a>
+
+   </li>
+   
+   <li>
+      <i class="no-toggle"></i>
+   
+
+      <a href="/dtdocs/de/special-topics/opencl/performance/" class="">
+          Optimierung der Performance
+      </a>
+
+   </li>
+   
+   <li>
+      <i class="no-toggle"></i>
+   
+
+      <a href="/dtdocs/de/special-topics/opencl/scheduling-profile/" class="">
+          Scheduler Profil
+      </a>
+
+   </li>
+   
+   <li>
+      <i class="no-toggle"></i>
+   
+
+      <a href="/dtdocs/de/special-topics/opencl/multiple-devices/" class="">
+          Mehrere Einheiten
+      </a>
+
+   </li>
+   
+   <li>
+      <i class="no-toggle"></i>
+   
+
+      <a href="/dtdocs/de/special-topics/opencl/still-doesnt-work/" class="">
+          OpenCL funktioniert bei mir immer noch nicht
+      </a>
+
+   </li>
+   </ul>
+   </li>
+   
+   <li class="parent">
+      <i class="fa fa-plus-square toggle"></i>
+   
+
+      <a href="/dtdocs/de/special-topics/darktable-chart/" class="">
+          Verwende darktable-Chart
+      </a>
+
+   <ul>
+   <li>
+      <i class="no-toggle"></i>
+   
+
+      <a href="/dtdocs/de/special-topics/darktable-chart/overview/" class="">
+          Übersicht
+      </a>
+
+   </li>
+   
+   <li>
+      <i class="no-toggle"></i>
+   
+
+      <a href="/dtdocs/de/special-topics/darktable-chart/usage/" class="">
+          Nutzung
+      </a>
+
+   </li>
+   
+   <li>
+      <i class="no-toggle"></i>
+   
+
+      <a href="/dtdocs/de/special-topics/darktable-chart/source-image/" class="">
+          Quellbild
+      </a>
+
+   </li>
+   
+   <li>
+      <i class="no-toggle"></i>
+   
+
+      <a href="/dtdocs/de/special-topics/darktable-chart/reference-values/" class="">
+          Referent Werte
+      </a>
+
+   </li>
+   
+   <li>
+      <i class="no-toggle"></i>
+   
+
+      <a href="/dtdocs/de/special-topics/darktable-chart/process/" class="">
+          Prozess
+      </a>
+
+   </li>
+   
+   <li>
+      <i class="no-toggle"></i>
+   
+
+      <a href="/dtdocs/de/special-topics/darktable-chart/making-input-images/" class="">
+          Eingabebilder für den dartable-Chart erstellen
+      </a>
+
+   </li>
+   </ul>
+   </li>
+   
+   <li class="parent">
+      <i class="fa fa-plus-square toggle"></i>
+   
+
+      <a href="/dtdocs/de/special-topics/program-invocation/" class="">
+          Programm Aufruf
+      </a>
+
+   <ul>
+   <li>
+      <i class="no-toggle"></i>
+   
+
+      <a href="/dtdocs/de/special-topics/program-invocation/darktable/" class="">
+          darktable
+      </a>
+
+   </li>
+   
+   <li>
+      <i class="no-toggle"></i>
+   
+
+      <a href="/dtdocs/de/special-topics/program-invocation/darktable-cli/" class="">
+          darktable-cli
+      </a>
+
+   </li>
+   
+   <li>
+      <i class="no-toggle"></i>
+   
+
+      <a href="/dtdocs/de/special-topics/program-invocation/darktable-generate-cache/" class="">
+          `darktable-generate-cache`
+      </a>
+
+   </li>
+   
+   <li>
+      <i class="no-toggle"></i>
+   
+
+      <a href="/dtdocs/de/special-topics/program-invocation/darktable-chart/" class="">
+          darktable-chart
+      </a>
+
+   </li>
+   
+   <li>
+      <i class="no-toggle"></i>
+   
+
+      <a href="/dtdocs/de/special-topics/program-invocation/darktable-cltest/" class="">
+          darktable-cltest
+      </a>
+
+   </li>
+   
+   <li>
+      <i class="no-toggle"></i>
+   
+
+      <a href="/dtdocs/de/special-topics/program-invocation/darktable-cmstest/" class="">
+          darktable-cmstest
+      </a>
+
+   </li>
+   </ul>
+   </li>
+   
+   <li>
+      <i class="no-toggle"></i>
+   
+
+      <a href="/dtdocs/de/special-topics/variables/" class="">
+          Variablen
+      </a>
+
+   </li>
+   
+   <li>
+      <i class="no-toggle"></i>
+   
+
+      <a href="/dtdocs/de/special-topics/module-order/" class="">
+          Standard Modul-Reihenfolge
+      </a>
+
+   </li>
+   
+   <li>
+      <i class="no-toggle"></i>
+   
+
+      <a href="/dtdocs/de/special-topics/color-pipeline/" class="">
+          Die Farb-Pipeline von darktable
+      </a>
+
+   </li>
+   
+   <li>
+      <i class="no-toggle"></i>
+   
+
+      <a href="/dtdocs/de/special-topics/contributing/" class="">
+          An dtdocs beitragen
+      </a>
+
+   </li>
+   
+   <li>
+      <i class="no-toggle"></i>
+   
+
+      <a href="/dtdocs/de/special-topics/translating/" class="">
+          dtdocs übersetzen
+      </a>
+
+   </li>
+   </ul>
+   </li>
+   </ul>
+
+		</nav>
+		<div class="content col-sm-12 order-sm-1 col-md-9 mx-md-auto order-md-12">
+		    
+
+
+
+<div class="crumbs">
+    <span class="crumb">
+	
+
+
+<a href='/dtdocs/de/'>darktable</a> / <a href='/dtdocs/de/overview/'>Einführung</a> / <a href='/dtdocs/de/overview/workflow/'>Grundlegender Arbeitsablauf</a> / Bearbeitung eines Bildes: Arbeitsablauf auf Aufnahme bezogen
+    </span>
+</div>
+
+<div class="prev-next row">
+    <div class="col-6">
+    
+	<a href="/dtdocs/de/overview/workflow/edit-overview/" class="next">&lt; Bearbeitung eines Bildes: Übersicht des Arbeitsablaufes</a>
+	
+    </div>
+    <div class="col-6">
+    
+	<a href="/dtdocs/de/overview/workflow/edit-display-referred/" class="prev">Bearbeitung eines Bildes mit dem Arbeitsablauf auf Anzeige bezogen &gt;</a>
+	
+    </div>
+</div>
+
+
+<article role="main">
+
+    <h1 class="title">
+        Bearbeitung eines Bildes: Arbeitsablauf auf Aufnahme bezogen
+    </h1>
+
+    
+
+    <p>Der <em>auf Aufnahme bezogen</em> Arbeitsablauf geht davon aus das Meiste an Bildbearbeitung im linearen auf Aufnahme bezogenen Teil der Pixelpipe zu erledigen. Das hilft die Artefakte und Farbveränderungen, die bei nicht linearen Pixelwerten auftreten können und, durch das Entkoppeln des Bildbearbeitungs-Prozesses von den Eigenschaften eines spezifischen Bildschirmes, wird es leichter dein Werk später an neue Displaymedien zu adaptieren, z.B. Displays mit HDR-Anzeigen.</p>
+<p>Der auf Aufnahme bezogene Arbeitsablauf ist jetzt der empfohlene Weg darktable zu nutzen und als solches gibt dieser Abschnitt einen umfassenderen Überblick als der nächste Abschnitt über den Arbeitsablauf <em>auf Anzeige bezogen</em>.</p>
+<h1 id="grundlegende-schritte"><a href="#grundlegende-schritte">🔗</a>Grundlegende Schritte</h1>
+<p>Eine grundlegende Bilder-Entwicklung mit dem Arbeitsablauf auf Aufnahme bezogen, verlangt von dir als Minimum, die folgenden Schritte, um ein anständiges Bild auf deinem Bildschirm darzustellen:</p>
+<ol>
+<li>
+<p>Aufnahme eines Bildes</p>
+<p>Nimm mit deiner Kamera ein sauber belichtetes Bild auf. Normalerweise kannst du dich dabei auf die Messung deiner Kamera verlassen. Es gibt aber Aufnahmesituationen, da musst du die Messung deiner Kamera manuell korrigieren, um ein optimal belichtetes Bild zu erhalten. Meistens ist es am besten, das Bild so hell wie möglich aufnehmen, ohne die Spitzlichter zu beschneiden. Das wird als &ldquo;Belichten nach rechts&rdquo; (Exposing to the right ETTR) und macht so das Beste aus dem gesamten Dynamikumfang des Sensors. Viele Kameras haben Warneinrichtungen um vor Beschneidungen zu warnen.</p>
+</li>
+<li>
+<p>Einstellen der Mitteltöne im Modul <a href="/dtdocs/de/module-reference/processing-modules/exposure/"><em>Belichtung</em></a>.</p>
+<p>Nutze den Schieberegler im Modul <em>Belichtung</em>, um die Helligkeit der Mitteltöne anzupassen. Nimm in diesem Moment noch keine Rücksicht auf die Lichter und die Schatten &ndash; das wird später behandelst.</p>
+<p>Das Modul <em>Belichtung</em> ist standardmäßig eingeschaltet, und es beinhaltet eine Erste Erhöhung von +0,5 EV, um den Standardbearbeitung der meisten &ldquo;in der Kamera JPEGs2 zu imitieren. Die Messsysteme der Kameras variieren, sodass einige Modelle sogar eine größere Erhöhung brauchen würden (z.B. +0.8 EV - 1.5 EV). In solchen Fällen sollte eine automatisch angewendete <a href="/dtdocs/de/darkroom/processing-modules/presets/">Voreinstellung</a> in der nötigen Höhe kreiert werden. Das Modul Belichtung wird es finden, ob die Belichtungseinstellung der Kamera gebraucht wurde (siehe die obigen Bemerkungen betreffend ETTR) und die Belichtung entsprechend anpassen.</p>
+<p>Du <em>kannst</em> den Schwarzwert im Modul <em>Belichtung</em> einstellen und so mehr Kontrast verleihen, du musst dabei aber vorsichtig sein, da du mit negativen RGB-Werten enden kannst, was dazu führen kann, dass das Modul <em>Filmic RGB</em> schlecht funktioniert.</p>
+</li>
+<li>
+<p>Stelle den <a href="/dtdocs/de/module-reference/processing-modules/white-balance/"><em>Weißabgleich</em></a> ein.</p>
+<p>Es ist wichtig, dass der Weißabgleich korrekt gesetzt wird, für eine gute Basis für die nachfolgenden Bearbeitungen. Die Kamera speichert im Normalfall die gewählte n Weißabgleich-Einstellung in den Metadaten des RAW&rsquo;s, und darktble braucht diese Einstellung als Startpunkt. Um einen genaueren Weißabgleich zu bekommen, kannst du entweder die Farbpipette nutzen, um einen neutralen Grauton im Bild anzuwählen, oder du kannst zu einer anderen Weißabgleich-Einstellung in deiner Kamera schalten, wo das möglich ist. Feineinstellungen zum globalen Weißabgleich können gemacht werden mit dem Schieber <em>Temperatur</em> und seltener den Schieber <em>Farbton</em>. Bewegen des Schiebers <em>Temperatur</em> macht das Bild kälter (mehr blau) und ein Bewegen nach links macht es wärmer (mehr orange).</p>
+<p>Das Modul <em>Weißabgleich</em> kann aber nur <em>globale</em> Einstellungen zum Weißabgleich des Bildes machen. Das Modul <a href="/dtdocs/de/module-reference/processing-modules/color-balance/"><em>Farbbalance</em></a> gibt dir, neben anderen Dingen aber mehr Kontrolle in Fällen, in denen eine Szene mit mehreren Lichtquellen mit verschiedenen Farbtemperaturen aufgenommen wurde.</p>
+<p><em>Beachte: Es gibt heute fortgeschrittenere Möglichkeiten, den Weißabgleich einzustellen mit dem Modul <a href="../../module-reference/processing-modules/filmic-rgbcolor-calibration.md"><em>Farbkalibrierung</em></a>.</em></p>
+</li>
+<li>
+<p>Stelle den Weiß- und Schwarzpunkt mit dem Modul <a href="/dtdocs/de/module-reference/processing-modules/filmic-rgb/"><em>Filmic RGB</em></a> ein.</p>
+<p>Dieses Modul führt die Ton-Mapping-Kompression vom hohen Dynamikumfang des aufgenommenen Bildes durch, in den niedrigeren Dynamikumfang des Anzeigemediums. Der Mittelgrauton wurde schon gesetzt (oben) mit dem Modul <em>Belichtung</em>. Filmic RGB wird in seinem Register <em>Aufnahme</em> einen geeigneten Weiß- und einen Schwarzpunkt für das Bild vorschlagen &ndash; es kann sein, dass du diesen für eine spezielle Aufnahme anpassen willst. Im Register <em>Aussehen</em> kannst du den Mittelton-Kontrast und die Sättigung anpassen, falls nötig.</p>
+</li>
+</ol>
+<h1 id="andere-empfohlene-module"><a href="#andere-empfohlene-module">🔗</a>Andere empfohlene Module</h1>
+<p>Zusätzlich zu den grundlegenden oben beschriebenen Modulen, ziehe die folgenden Module in Betracht, die dazu beitragen, deine Bilder noch besser aussehen zu lassen. Diese Module arbeiten alle bestens im Arbeitsablauf auf Aufnahme bezogen:</p>
+<dl>
+<dt><a href="/dtdocs/de/module-reference/processing-modules/crop-rotate/"><em>Zuschneiden und drehen</em></a> / <a href="/dtdocs/de/module-reference/processing-modules/perspective-correction/"><em>Perspektivische Korrektur</em></a></dt>
+<dd>Relativ häufig möchtest du nur einen Teil des Bildes zeigen, oder du willst z.B. störende Elemente ausschließen. In anderen Fällen kann es sein, dass das Bild eine Nivellierung erfordert, oder es gibt perspektivische Verzerrungen. Das alles kannst du mit voller Kontrolle von Hand im Modul <em>Zuschneiden und drehen</em>. Für eine voll automatische Korrektur von gibt perspektivischen Verzerrungen, kannst du hingegen das Modul <em>Perspektivische Korrektur</em> brauchen.</dd>
+<dt><a href="/dtdocs/de/module-reference/processing-modules/retouch/"><em>Retusche</em></a> / <a href="/dtdocs/de/module-reference/processing-modules/hot-pixels/"><em>Tote Pixel</em></a></dt>
+<dd>Manchmal musst du Flecken (z.B. Sensorflecken) entfernen oder ungewünschte Elemente wegklonen. Das Modul <em>Retusche</em> kann gut dafür genutzt werden, aber auch für andere störende Elemente wie Hautverunreinigungen. Wenn deine Kamera klebende Pixel oder dazu tendiert tote Pixel bei Aufnahmen mit höheren ISO-Werten zu produzieren oder längeren Belichtungszeiten, dann nutze für eine Korrektur das Modul <em>tote Pixel</em>.</dd>
+<dt><a href="/dtdocs/de/module-reference/processing-modules/color-balance-rgb/"><em>Farbbalance RGB</em></a></dt>
+<dd>Das ist ein vielseitiges Modul, das für eine weitere Einstellung von Kontrast und Sättigung des Bildes genutzt werden kann; es kann auch eine Farbanpassung durchführen (z.B. einen &ldquo;orange türkis&rdquo;-Ton {orange and teal}, wie er in Hollywood-Filmen eingesetzt wird zu erreichen, die Gesichtsröte zu entfernen oder ungleiche Farbbalance in den Mitteltönen zu vermeiden usw.). Das Modul <a href="/dtdocs/de/module-reference/processing-modules/color-zones/"><em>Farbbereiche</em></a> kann in Fällen, wo du mit dem Modul <em>Farbbalance RGB</em> nicht mehr klarkommst weiterhelfen.</dd>
+<dt><a href="/dtdocs/de/module-reference/processing-modules/tone-equalizer/"><em>Tonwert-Equalizer</em></a></dt>
+<dd>Nutze dieses Modul für Operationen, die ein &ldquo;Abwedeln und Nachbelichten&rdquo; erfordern, um Details in Schatten oder Lichtern zurückzuholen. Das Modul generiert eine Maske, um die Belichtung in unterschiedlichen Teilen der Bilder zu &ldquo;verdurchschnittlichen&rdquo;, und es erlaubt es dir mit dieser Maske Beleuchtungswerte zu erhöhen oder zu vermindern. Es wird empfohlen, dass du zuerst überprüfst, ob die Maske die Bereiche gut abdeckt, dann kannst du mit Spline-Kuven die verschiedenen Belichtungswerte in der Helligkeit erhöhen oder erniedrigen. Du kannst auch mit deiner Maus über einen Bildteil fahren und mit dem Mausrad die Belichtung dieser EV-Levels erhöhen oder vermindern.</dd>
+<dt><a href="/dtdocs/de/module-reference/processing-modules/local-contrast/"><em>Lokaler Kontrast</em></a></dt>
+<dd>Dieses Modul kann Details hervorheben und die Klarheit erhöhen und es ist auch ein guter Weg die allgemeine Schärfe des Bildes zu erhöhen. Es ist zu empfehlen dieses Modul im Modus <em>lokaler Laplacian</em> zu verwenden.</dd>
+<dd>
+<p>Eine Vielfältigere, aber auch komplexere Technik ist es das Modul <a href="/dtdocs/de/module-reference/processing-modules/contrast-equalizer/"><em>Kontrast-Equalizer</em></a>, das sehr nützlich ist für Einstellungen, bei denen räumliche Dimensionen eine Rolle spielen. Es gibt da auch eine Reihe vorgegebener Voreinstellungen, die einen Start mit diesem Modul verständlicher machen.</p>
+</dd>
+<dt><a href="/dtdocs/de/module-reference/processing-modules/denoise-profiled/"><em>Entrauschen (Profil)</em></a></dt>
+<dd>Das Modul <em>Entrauschen (Profil)</em> ist im Normalfall die beste Option, um Rauschen im Bild zu vermindern. Das Modul offeriert eine beinahe &ldquo;Ein-Klick&rdquo; Lösung, für das Entrauschen. Aus der Sicht der Nutzer hängt der Effekt nur vom Kamera-Typ und ISO-Wert, beide gelesen aus den Exifdaten. Alle anderen Einstellungen stammen aus den Rausch-Profilen, welche das darktable-Team zusammengestellt hat &ndash; inzwischen weit mehr als 300 Kamera-Modellen. Der einfachste Weg, dieses Modul zu nutzen ist der Modus <em>nicht-lokale Mittel (Auto)</em>. Die Möglichkeiten des Wavelet in diesem Modul ist auch sehr effektiv gegen Farb-Rauschen. Am besten ist es das Modul in 100 % Zoom zu verwenden, sodass du den Effekt gut sehen kannst.</dd>
+<dd>
+<p>Andere Module für das Entrauschen von Bildern sind <a href="/dtdocs/de/module-reference/processing-modules/raw-denoise/"><em>RAW Entrauschen</em></a>, <a href="/dtdocs/de/module-reference/processing-modules/surface-blur/"><em>Flächen Weichzeichner</em></a>, <a href="/dtdocs/de/module-reference/processing-modules/astrophoto-denoise/"><em>Astrofoto Entrauschen</em></a>, und der <a href="/dtdocs/de/module-reference/processing-modules/contrast-equalizer/"><em>Kontrast-Equalizer</em></a>, welches auf Wavelets basiert. Falls deine Kamera noch nicht unterstützt wird in den Modulen <em>Entrauschen (Profil)</em>, <em>Astrofoto Entrauschen</em> ist das auch die beste Alternative, weil es erlaubt Farb- und Luminazrauschen separat anzugehen.</p>
+</dd>
+<dt><a href="/dtdocs/de/module-reference/processing-modules/haze-removal/"><em>Dunstentfernung</em></a></dt>
+<dd>Macht das, was der Name sagt &ndash; entfernt atmosphärischen Dunst.</dd>
+<dt><a href="/dtdocs/de/module-reference/processing-modules/color-calibration/"><em>Farbkalibrierung</em></a></dt>
+<dd>Dieses Modul hat eine ganze Reihe Voreinstellungen um Schwarz/Weißbilder klassischen Film nachahmen. Es kann auch dazu genutzt werden Farbprofil Matrices zu optimieren, z.B. um Farb-Gamut Probleme anzugehen.</dd>
+<dt><a href="/dtdocs/de/module-reference/processing-modules/lens-correction/"><em>Objektiv-Korrektur</em></a></dt>
+<dd>falls deine Kombination Kamera/Objektiv unterstützt wird, dann nutze dieses Modul, um Objektiv-Verzerrungen zu korrigieren, wo diese Korrekturen nicht schon in der Kamera ausgeführt wurden. Die Module <a href="/dtdocs/de/module-reference/processing-modules/crop-rotate/"><em>Zuschneiden und drehen</em></a> oder <a href="/dtdocs/de/module-reference/processing-modules/perspective-correction/"><em>Perspektiv-Korrektur</em></a>, können auch dazu dienen auch dazu benutzt werden, um den Effekt eines Shift -Tilt-Objektives nachzuahmen.</dd>
+</dl>
+<h1 id="module-die-mit-vorsicht-gebraucht-werden-sollten"><a href="#module-die-mit-vorsicht-gebraucht-werden-sollten">🔗</a>Module, die mit Vorsicht gebraucht werden sollten</h1>
+<p>Es gibt einige Module, für die es bis jetzt noch keine Alternative gibt für den Arbeitsablauf auf Aufnahme bezogen. Falls wirklich nötig, sollten diese Module nur sparsam und mit der nötigen Vorsicht benutzt werden.</p>
+<dl>
+<dt><a href="/dtdocs/de/module-reference/processing-modules/vibrance/"><em>Lebendigkeit</em></a></dt>
+<dd>Dieses Modul tendiert dazu, die Farben abzudunkeln. Nutze eher <a href="/dtdocs/de/module-reference/processing-modules/color-zones/"><em>Farbbereiche</em></a> mit einer parametrischen Maske für die Sättigung, um mehr Kontrolle zu haben.</dd>
+<dt><a href="/dtdocs/de/module-reference/processing-modules/color-zones/"><em>Farbbereiche</em></a></dt>
+<dd>Die Übergänge werden nicht sanft. Eine Alternative ist es das Modul <a href="/dtdocs/de/module-reference/processing-modules/color-balance/"><em>Farbbalance</em></a> mit einer parametrischen Maske anzuwenden.</dd>
+<dt><a href="/dtdocs/de/module-reference/processing-modules/vignetting/"><em>Vignettierung</em></a></dt>
+<dd>dieses Modul kann unnatürliche Resultate liefern mit einem abrupten Abbruch. Nutze eher das Modul <a href="/dtdocs/de/module-reference/processing-modules/exposure/"><em>Belichtung</em></a> mit einer elliptischen Maske und einer großen Übergangszone, und addiere noch <a href="/dtdocs/de/module-reference/processing-modules/color-balance/"><em>FArbbalance</em></a> mit der gleichen Maske, um die Sättigung an den Rändern zu reduzieren.</dd>
+</dl>
+<hr>
+<p><strong>Beachte:</strong> bei der Nutzung von <a href="/dtdocs/de/darkroom/masking-and-blending/blend-modes/">Misch-Modi</a> bei irgendeinem Modul, solltest du wissen, dass viele Misch-Modi für den Arbeitsablauf auf Anzeige bezogen optimiert sind, und erwarten einen Mittelgrauanteil von 50 %. Für den linearen Arbeitsablauf auf Aufnahme bezogen, nutze eher Misch-Modi, die auf arithmetischen Operationen (Addition, Multiplikation, Division, Subtraktion, Durchschnitt), auf Maximum/Minimum Vergleichen oder auf Kanal-Separationen (Farbton, Farben, Chroma etc.) beruhen.</p>
+<hr>
+<h1 id="andere-artistische-effekte"><a href="#andere-artistische-effekte">🔗</a>Andere artistische Effekte</h1>
+<p>Es gibt auch eine Anzahl Module in darktable für artistische Effekte. Nur um einige zu nennen:</p>
+<ul>
+<li>
+<p>Nutze das Modul <a href="/dtdocs/de/module-reference/processing-modules/watermark/"><em>Wasserzeichen</em></a>, um ein individuelles Wasserzeichen deinem Bild beizufügen.</p>
+</li>
+<li>
+<p>Nutze das Modul <a href="/dtdocs/de/module-reference/processing-modules/grain/"><em>Körnung</em></a>, um die typische Körnung von analogen Bildern zu simulieren.</p>
+</li>
+<li>
+<p>Nutze das Modul <a href="/dtdocs/de/module-reference/processing-modules/color-mapping/"><em>Farbmapping</em></a>, um das Aussehen eines Bildes in ein anderes zu übertragen.</p>
+</li>
+<li>
+<p>Nutze das Modul <a href="/dtdocs/de/module-reference/processing-modules/lowlight-vision/"><em>Nachtsicht</em></a>, um die menschliche Sicht zu simulieren und Bilder, die in dunklen Umgebungen aufgenommen wurden realistischer aussehen zu lassen.</p>
+</li>
+<li>
+<p>Nutze <a href="/dtdocs/de/module-reference/processing-modules/graduated-density/"><em>Verlaufsfilter</em></a>, um einen neutralen oder farbigen Verlauf deinem Bild hinzuzufügen, um Farben oder Helligkeiten zu korrigieren.</p>
+</li>
+</ul>
+<p>Siehe auch <a href="../../module-reference/processing-modules/_index.md">Bearbeitungsmodule</a> für eine Liste der verfügbaren Module.</p>
+<h1 id="module-die-zu-vermeiden-sind"><a href="#module-die-zu-vermeiden-sind">🔗</a>Module, die zu vermeiden sind</h1>
+<p>Es gibt aber auch eine ganze Reihe von Modulen, die nicht länger empfohlen werden für einen Arbeitsablauf auf Aufnahme bezogen. Das heißt nicht, dass diese nicht verwendet werden können, aber sie können unerwünschte Effekte hervorrufen, insbesondere, wenn die Schieberegler zu weit geschoben wird, und es gibt bessere Alternativen. In jedem Fall wird auch das bessere alternative Modul aufgezeigt mit einer kurzen Erklärung.</p>
+<dl>
+<dt><a href="/dtdocs/de/module-reference/processing-modules/tone-mapping/"><em>Teiltonung (veraltet)</em></a></dt>
+<dd><em>Brauche stattdessen <a href="/dtdocs/de/module-reference/processing-modules/tone-equalizer/">Tonwert-Equalizer</a></em></dd>
+<dd>
+<p>dieses Modul überzieht mit einem bilateralen Verwischen über ein nicht-lineares Mapping, das Halos und Säume hervorrufen kann. Das wird normalerweise angewendet für Module mit einer nicht linearen Verschlüsselung, die dazu tendieren zu Verwischen und Verstopfen.</p>
+</dd>
+<dt><a href="/dtdocs/de/module-reference/processing-modules/global-tonemap/"><em>globale Tonemapping (veraltet)</em></a></dt>
+<dd><em>Nutze stattdessen <a href="/dtdocs/de/module-reference/processing-modules/filmic-rgb/">Filmic RGB</a></em></dd>
+<dd>
+<p>This module tries to deal with HDR images using the Lab color space, which is not well suited for high dynamic ranges. The <em>filmic rgb</em> module operates in a linear space and can easily scale over a wide range of input values from the scene and fit them into the narrower dynamic range demanded by display and printing devices.</p>
+</dd>
+<dt><a href="/dtdocs/de/module-reference/processing-modules/shadows-and-highlights/"><em>Schatten und Spitzlichter</em></a></dt>
+<dd><em>nutze stattdessen <a href="/dtdocs/de/module-reference/processing-modules/tone-equalizer/">Tonwert-Equalizer</a></em></dd>
+<dd>
+<p>Dieses Modul arbeitet mit Verwischen und im Lab Farbraum, das dann Probleme mit Halos, hohen lokalen Kontrasts in den Lichtern und in den Schatten eine Verlagerung in Richtung blau ergibt.</p>
+</dd>
+<dt><a href="/dtdocs/de/module-reference/processing-modules/lowpass/"><em>Tiefpass</em></a></dt>
+<dd><em>nutze stattdessen <a href="/dtdocs/de/module-reference/processing-modules/contrast-equalizer/">contrast equalizer</a> oder <a href="/dtdocs/de/module-reference/processing-modules/tone-equalizer/">tone equalizer</a></em></dd>
+<dd>
+<p>Ein weiteres Modul, das zum Verwischen neigt im Lab Farbraum. Nutze <em>Kontrast-Equalizer</em> zum Verwischen, oder den <em>Tonwert-Equalizer</em>, wo lokal dynamische Kompression erforderlich ist.</p>
+</dd>
+<dt><a href="/dtdocs/de/module-reference/processing-modules/highpass/"><em>Hochpass</em></a></dt>
+<dd><em>nutze stattdessen <a href="/dtdocs/de/module-reference/processing-modules/contrast-equalizer/">Kontrast-Equalizer</a> oder <a href="/dtdocs/de/module-reference/processing-modules/local-contrast/">lokalen Kontrast</a></em></dd>
+<dd>
+<p>Nutzt ein Verwischen im Lab Raum, es hat also die gleichen Probleme wie das Modul <a href="/dtdocs/de/module-reference/processing-modules/lowpass/"><em>Tiefpass</em></a>. Nutze den <em>Kontrast-Equalizer</em> für feine Schärfe, oder <em>lokalen Kontrast</em> für generelle Schärfe.</p>
+</dd>
+<dt><a href="/dtdocs/de/module-reference/processing-modules/sharpen/"><em>Schärfen</em></a></dt>
+<dd><em>nutze stattdessen <a href="/dtdocs/de/module-reference/processing-modules/contrast-equalizer/">Kontrast&ndash;E equalizer</a> oder <a href="/dtdocs/de/module-reference/processing-modules/local-contrast/">lokalen Kontrast</a></em>.</dd>
+<dd>
+<p>Die USM Algorithmen im Modul <em>Schärfen</em> leiden unter den gleichen Mängeln wie das Modul <em>Hochpass</em> und kann leicht Artefakte erzeugen. Nutze die Vorgaben im <em>Kontrast-Equalizer</em> für die Entfernung von Unschärfe oder <em>lokalen Kontrast</em> für allgemeine Schärfe.</p>
+</dd>
+<dt><a href="/dtdocs/de/module-reference/processing-modules/monochrome/"><em>Monochrome</em></a></dt>
+<dd><em>nutze stattdessen <a href="/dtdocs/de/module-reference/processing-modules/color-calibration/">Farbkalibrierung</a> (oder <a href="/dtdocs/de/module-reference/processing-modules/color-balance/">Farbbalance</a>)</em></dd>
+<dd>
+<p>Das Modul <em>Monochrome</em> kann sehr knifflig sein in der Anwendung. Die vorgaben in <em>Farbkalibrierung</em> emulieren besser, was physikalisch mit Film passiert, oder du kannst den Schieber <em>Output Sättigung</em> im Modul <em>Farbbalance</em> auf 0 % setzen für eine Herangehensweise mit mehr Wahrnehmung.</p>
+</dd>
+<dt><a href="/dtdocs/de/module-reference/processing-modules/fill-light/"><em>Fülllicht (veraltet)</em></a></dt>
+<dd><em>nutze stattdessen <a href="/dtdocs/de/module-reference/processing-modules/tone-equalizer/">Tonwert-Equalizer</a> (oder <a href="/dtdocs/de/module-reference/processing-modules/exposure/">Belichtung</a>)</em></dd>
+<dd>
+<p>Auch dieses Modul fügt Unschärfe im Lab Raum hinzu. Der <em>Tonwert-Equalizer</em> arbeitet im linearen Raum, oder du kannst einen ähnlichen Effekt erreichen mit dem Modul <em>Belichtung</em> mit einer <a href="/dtdocs/de/darkroom/masking-and-blending/masks/drawn/">gezeichneten Maske</a>.</p>
+</dd>
+<dt><a href="/dtdocs/de/module-reference/processing-modules/bloom/"><em>Ausblühen</em></a></dt>
+<dd><em>nutze stattdessen <a href="/dtdocs/de/module-reference/processing-modules/tone-equalizer/">Tonwert-Equalizer</a> (oder <a href="/dtdocs/de/module-reference/processing-modules/exposure/">Belichtung</a>)</em></dd>
+<dd>
+<p>Auch dieses Modul fügt Unschärfe im Lab Raum hinzu. Entweder du nutzest den <em>Tonwert-Equalizer</em> oder das Modul <em>Belichtung</em> mit einer <a href="/dtdocs/de/darkroom/masking-and-blending/masks/parametric/">parametrischen Maske</a>, die beide mit nicht linearem verschlüsseln arbeiten.</p>
+</dd>
+<dt><a href="/dtdocs/de/module-reference/processing-modules/zone-system/"><em>Zonensystem (veraltet)</em></a></dt>
+<dd><em>nutze stattdessen <a href="/dtdocs/de/module-reference/processing-modules/tone-equalizer/">Tonwert-Equalizer</a> (oder <a href="/dtdocs/de/module-reference/processing-modules/exposure/">Belichtung</a>)</em></dd>
+<dd>
+<p>Auch dieses Modul arbeitet im Lab Raum, und es wird problematisch, wenn du es zu weit treibst. Es ist besser, den nutze stattdessen <em>Tonwert-Equalizer</em> oder mehrere Instanzen mit dem Modul <em>Belichtung</em> mit einer parametrischen Maske, um es in eine Zone zu bringen.</p>
+</dd>
+<dt><a href="/dtdocs/de/module-reference/processing-modules/color-correction/"><em>Farbkorrektur</em></a></dt>
+<dd><em>nutze stattdessen <a href="/dtdocs/de/module-reference/processing-modules/color-balance/">Farbbalance</a></em></dd>
+<dd>
+<p>Ziehe das Modul <em>Farbbalance</em> vor, es arbeitet im RGB Farbraum und erlaubt eine einfache Einstellung des Weißabgleichs in den Schatten (<em>Offset</em>), Mitten (<em>Stärke</em>) und Lichtern(<em>Steigung</em>). Beachte der <em>Offset</em>, <em>stärke</em> und <em>Steigung</em>, die wir normalerweise imn linearen räumen brauchen entsprechen den <em>heben</em>, <em>Gamma</em> und <em>Steigung</em> Parametern, die wir in nicht linearen gamma-kodierten räumen verwenden.</p>
+</dd>
+<dt><a href="/dtdocs/de/module-reference/processing-modules/velvia/"><em>Velvia</em></a></dt>
+<dd><em>nutze stattdessen <a href="/dtdocs/de/module-reference/processing-modules/color-balance/">Farbbalance</a></em></dd>
+<dd>
+<p>Der Schieber <em>Sättigung des Outputs</em> des Moduls <em>Farbbalance</em> verwendet eine ähnliche Logik wie das Modul <em>Velvia</em>, aber ohne den Versatz in der Belichtung, der schwierig zu beherrschen ist.</p>
+</dd>
+<dt><a href="/dtdocs/de/module-reference/processing-modules/levels/"><em>Werte</em></a>/<a href="/dtdocs/de/module-reference/processing-modules/rgb-levels/">rgb levels</a></dt>
+<dd><em>Nutze stattdessen <a href="/dtdocs/de/module-reference/processing-modules/color-balance/">Farbbalance</a></em></dd>
+<dd>
+<p>diese Module implementieren eigentlich ein Unterset der Funktionen des Moduls <em>Farbbalance</em>, was es eigentlich unnötig macht.</p>
+</dd>
+<dt><a href="/dtdocs/de/module-reference/processing-modules/tone-curve/"><em>Tonkurve</em></a>/<a href="/dtdocs/de/module-reference/processing-modules/rgb-curve/">rgb curve</a></dt>
+<dd><em>nutze stattdessen <a href="/dtdocs/de/module-reference/processing-modules/color-balance/">color balance</a></em></dd>
+<dd>
+<p>Diese Module werden normalerweise gebraucht für die Einstellung des Kontrastes. Deren Nutzer-Schnittstelle nimmt an, der Mittelgrau-Wert liegt bei 50 %, aber im linearen auf Aufnahme bezogenen Raum ist das Mittelgrau sehr viel niedriger bei etwa 18 %. Es ist besser den Kontrast im Modul <em>Farbbalance</em> zu setzen, wo der Mittelgrau-Wert mit dem Schieber <em>Kontrast-Drehpunkt</em> gesetzt werden kann.</p>
+</dd>
+<dt><a href="/dtdocs/de/module-reference/processing-modules/contrast-brightness-saturation/"><em>Kontrast Helligkeit sättigung</em></a></dt>
+<dd><em>nutze stattdessen <a href="/dtdocs/de/module-reference/processing-modules/color-balance/">Farbbalance</a></em></dd>
+<dd>
+<p>Dieses Modul arbeitet im Lab Raum (mit den dazugehörenden Limitationen) und verdoppelt eigentlich die Funktionen von <em>Farbbalance</em>.</p>
+</dd>
+</dl>
+
+
+    
+    <h3>Translations</h3>
+    <ul>
+        
+        <li><a href="/dtdocs/overview/workflow/edit-scene-referred/">
+            English: editing an image: scene-referred workflow
+        </a></li>
+        
+        <li><a href="/dtdocs/es/overview/workflow/edit-scene-referred/">
+            Espanol: editar una imagen: flujo de trabajo referido a la escena
+        </a></li>
+        
+        <li><a href="/dtdocs/uk/overview/workflow/edit-scene-referred/">
+            Ukrainian: редагування зображення: робочий процес на основі сцен
+        </a></li>
+        
+    </ul>
+    
+</article>
+
+<div class="prev-next row">
+    <div class="col-6">
+    
+	<a href="/dtdocs/de/overview/workflow/edit-overview/" class="next">&lt; Bearbeitung eines Bildes: Übersicht des Arbeitsablaufes</a>
+	
+    </div>
+    <div class="col-6">
+    
+	<a href="/dtdocs/de/overview/workflow/edit-display-referred/" class="prev">Bearbeitung eines Bildes mit dem Arbeitsablauf auf Anzeige bezogen &gt;</a>
+	
+    </div>
+</div>
+
+
+
+      </div>
+	    </div>
+
+            
+
+        </div>
+
+
+    </body>
+</html>
+
+<script>
+(function($) {
+  
+
+  $.fn.scrollToMiddle = function(options) {
+    var settings = $.extend({
+        duration: 0
+    }, options );
+
+    return this.each(function() {
+      var $el = $(this);
+      var elOffset = $el.offset().top;
+      var elHeight = $el.height();
+      var windowHeight = $(window).height();
+      var offset;
+      if (elHeight < windowHeight) {
+        offset = elOffset - ((windowHeight / 2) - (elHeight / 2));
+      }
+      else {
+        offset = elOffset;
+      }
+      $('.navigation').scrollTop(offset);
+    });
+  };
+}(jQuery));
+
+$('.navigation').css('opacity', '0');
+ $(document).ready(function(){
+     $('.parent ul').hide();
+     $('.navigation').css('opacity', 1.0);
+     $('.active').parents('ul').show();
+     $('.active').siblings('ul').show();
+     $('.active').children('i.toggle').removeClass("fa-plus-squre").addClass("fa-minus-square-o");
+     $('.active').parents('li').children('.toggle').removeClass("fa-plus-square").addClass("fa-minus-square-o");
+     $('.active').scrollToMiddle();
+
+     $('.toggle').on('click', function (e) {
+       e.stopPropagation();
+       $(this).siblings('ul').slideToggle();
+
+       if($(this).hasClass("fa-plus-square")) {
+           $(this).addClass("fa-minus-square-o");
+           $(this).removeClass("fa-plus-square");
+       }
+       else {
+           $(this).addClass("fa-plus-square");
+           $(this).removeClass("fa-minus-square-o");
+       }
+     });
+ });
+
+</script>
+

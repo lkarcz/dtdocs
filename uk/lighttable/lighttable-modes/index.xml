@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>режими світлого стола on darktable 3.6 user manual</title>
+    <link>https://darktable-org.github.io/dtdocs/uk/lighttable/lighttable-modes/</link>
+    <description>Recent content in режими світлого стола on darktable 3.6 user manual</description>
+    <generator>Hugo -- gohugo.io</generator><atom:link href="https://darktable-org.github.io/dtdocs/uk/lighttable/lighttable-modes/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>файловий менеджер</title>
+      <link>https://darktable-org.github.io/dtdocs/uk/lighttable/lighttable-modes/filemanager/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      
+      <guid>https://darktable-org.github.io/dtdocs/uk/lighttable/lighttable-modes/filemanager/</guid>
+      <description>У режимі за замовчуванням зображення відображаються в сітці з регульованою кількістю зображень на рядок.
+🔗елементи керування  масштабування Кількість зображень у кожному рядку можна змінити за допомогою повзунка на нижній панелі або, утримуючи клавішу Ctrl, прокручуванням миші над центральною панеллю. навігація Ви можете переміщатися по зображеннях за допомогою клавіш зі стрілками (←/→/↑/↓) або прокручуючи мишу. Натисніть клавішу Home, щоб прокрутити до початку колекції, клавішу End, щоб прокрутити до кінця, і PageUp/PageDown, щоб прокрутити на сторінку вгору/вниз.</description>
+    </item>
+    
+    <item>
+      <title>масштабований світлий стіл</title>
+      <link>https://darktable-org.github.io/dtdocs/uk/lighttable/lighttable-modes/zoomable-lighttable/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      
+      <guid>https://darktable-org.github.io/dtdocs/uk/lighttable/lighttable-modes/zoomable-lighttable/</guid>
+      <description>Режим масштабованого світлого стола забезпечує альтернативний спосіб навігації великими колекціями зображень, але з деякою подібністю до режиму файлового менеджера (описаний нижче).
+🔗елементи керування  масштабувати Прокручуйте колесо миші, щоб збільшити/зменшити світлий стіл (порівняйте з Ctrl+прокрутка в режимі [файлового менеджера](./ filemanager.md)). Масштабування мініатюр не змінює кількість мініатюр на рядок, тому світлий стіл (в розумінні набору рядків мініатюр) може перевищувати видиму область з усіх боків. навігація Утримуйте ліву кнопку миші та перетягуйте, щоб переміщати світлий стіл та переміщатися по колекції.</description>
+    </item>
+    
+    <item>
+      <title>вибракування</title>
+      <link>https://darktable-org.github.io/dtdocs/uk/lighttable/lighttable-modes/culling/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      
+      <guid>https://darktable-org.github.io/dtdocs/uk/lighttable/lighttable-modes/culling/</guid>
+      <description>Режим вибракування дозволяє відображати зображення поруч один з одним для зручного порівняння.
+🔗елементи керування  масштабування У режимі вибракування можна збільшити зображення (до 100%), утримуючи Ctrl при прокручуванні коліщатка миші. Панорамування в збільшених зображеннях виконується кліком+перетягуванням. За замовчуванням масштабування та панорамування синхронізуються між усіма видимими зображеннями. Якщо ви хочете збільшити або панорамувати лише певне зображення, додайте модифікатор Shift до вищезазначених дій. навігація Прокручуйте колекцію за допомогою коліщатка миші або клавіш зі стрілками (←/→).</description>
+    </item>
+    
+    <item>
+      <title>повний попередній перегляд</title>
+      <link>https://darktable-org.github.io/dtdocs/uk/lighttable/lighttable-modes/full-preview/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      
+      <guid>https://darktable-org.github.io/dtdocs/uk/lighttable/lighttable-modes/full-preview/</guid>
+      <description>У будь-якому з режимів світлого стола ви можете відобразити повністю збільшений попередній перегляд зображення, яке зараз знаходиться під вказівником миші, натискаючи та утримуючи кнопку W. Це корисно для більш детального огляду зображення під час оцінки та вибору зображень.
+Натискання та утримання Ctrl+W повністю збільшує зображення, а також визначає будь-які області різкості зображення, які можуть вказувати на фокус зображення. Для роботи цього інструменту вхідне зображення має містити вбудовану мініатюру JPEG, що має місце для більшості raw файлів.</description>
+    </item>
+    
+  </channel>
+</rss>

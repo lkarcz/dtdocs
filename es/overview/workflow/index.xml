@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>flujo básico de trabajo on darktable 3.6 user manual</title>
+    <link>https://darktable-org.github.io/dtdocs/es/overview/workflow/</link>
+    <description>Recent content in flujo básico de trabajo on darktable 3.6 user manual</description>
+    <generator>Hugo -- gohugo.io</generator><atom:link href="https://darktable-org.github.io/dtdocs/es/overview/workflow/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>importar, calificar y etiquetar imágenes</title>
+      <link>https://darktable-org.github.io/dtdocs/es/overview/workflow/import-rate-tag/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      
+      <guid>https://darktable-org.github.io/dtdocs/es/overview/workflow/import-rate-tag/</guid>
+      <description>Cuando desee editar algunas imágenes nuevas en darktable, el primer paso es agregarlas a la biblioteca darktable con el módulo de la mesa de luz importar . Esto creará entradas para las imágenes importadas en la base de datos de la biblioteca de darktable para que pueda realizar un seguimiento de los cambios que realice. Hay tres métodos principales para importar imágenes:
+ agregar imágenes a la biblioteca Puede agregar imágenes a la biblioteca sin copiarlas o moverlas dentro de su sistema de archivos usando el botón &amp;ldquo;agregar a la biblioteca&amp;rdquo; en el módulo de importación.</description>
+    </item>
+    
+    <item>
+      <title>editar una imagen: descripción general del flujo de trabajo</title>
+      <link>https://darktable-org.github.io/dtdocs/es/overview/workflow/edit-overview/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      
+      <guid>https://darktable-org.github.io/dtdocs/es/overview/workflow/edit-overview/</guid>
+      <description>Esta sección lo guiará a través de los conceptos básicos del desarrollo de una imagen en la vista cuarto oscuro, donde se dispone de un arsenal de módulos para ayudarlo a alcanzar sus objetivos creativos.
+Para comenzar, abra una imagen en el cuarto oscuro haciendo doble clic en su miniatura en la vista mesa de luz.
+Cada cambio que realice en la imagen en el cuarto oscuro se convierte en un elemento de la pila de historial.</description>
+    </item>
+    
+    <item>
+      <title>editar una imagen: flujo de trabajo referido a la escena</title>
+      <link>https://darktable-org.github.io/dtdocs/es/overview/workflow/edit-scene-referred/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      
+      <guid>https://darktable-org.github.io/dtdocs/es/overview/workflow/edit-scene-referred/</guid>
+      <description>El flujo de trabajo referido a escena asume que la mayor parte del procesamiento de imágenes se realizará en la parte lineal del pixelpipe referida a la escena. Esto ayuda a reducir los artefactos y cambios de color que pueden resultar del procesamiento de valores de píxeles no lineales y, al desacoplar el procesamiento de imágenes de las características de una pantalla específica, facilita la adaptación de su trabajo en el futuro a nuevos medios de visualización, como pantallas de alto rango dinámico.</description>
+    </item>
+    
+    <item>
+      <title>editar una imagen: flujo de trabajo referido a la pantalla</title>
+      <link>https://darktable-org.github.io/dtdocs/es/overview/workflow/edit-display-referred/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      
+      <guid>https://darktable-org.github.io/dtdocs/es/overview/workflow/edit-display-referred/</guid>
+      <description>Este es un modo heredado que se conserva para proporcionar compatibilidad con versiones anteriores con ediciones en versiones anteriores de darktable y para permitir a los usuarios continuar con su forma anterior de trabajar sin obligarlos a usar el flujo de trabajo referido a escena más nuevo. No se recomienda para nuevas ediciones.
+El flujo de trabajo referido a pantalla asume que la mayor parte del procesamiento de imágenes se realizará en la parte no lineal referida a pantalla del pixelpipe.</description>
+    </item>
+    
+    <item>
+      <title>exportar y cargar imágenes con metadatos</title>
+      <link>https://darktable-org.github.io/dtdocs/es/overview/workflow/export-metadata-upload/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      
+      <guid>https://darktable-org.github.io/dtdocs/es/overview/workflow/export-metadata-upload/</guid>
+      <description>Los cambios en una imagen no se guardan directamente en el archivo de imagen, ya que están en un editor de imágenes normal (rasterizado). Antes bien, darktable es un editor no destructivo, lo que significa que todos los cambios se registran en la base de datos de la biblioteca de darktable y la imagen original se deja intacta. Por lo tanto, debe exportar imágenes para convertir sus opciones de procesamiento y cambios de metadatos en un archivo de salida que se pueda distribuir fuera de darktable.</description>
+    </item>
+    
+  </channel>
+</rss>

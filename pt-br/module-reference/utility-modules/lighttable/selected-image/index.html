@@ -1,0 +1,544 @@
+<!doctype html>
+<html lang="pt-br">
+    <head>
+      <meta charset="utf-8">
+<meta http-equiv="x-ua-compatible" content="ie=edge">
+<title>darktable 3.6 user manual - imagens selecionadas</title>
+<meta name="description" content="">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+
+
+
+
+
+
+
+      <link rel="stylesheet" href="/dtdocs/css/style.min.0b9ee61b5ab5faa3c51fd0bbc0aea89a51f75f4945f6e6be8bea2f0095b74633.css">
+      
+
+<script src="/dtdocs/js/jquery.js"></script>
+<script src="/dtdocs/js/popper.js" type="module"></script>
+<script src="/dtdocs/js/bootstrap.js"></script>
+<script src="/dtdocs/js/lunr.js"></script>
+<script src="/dtdocs/js/app.js"></script>
+
+
+    </head>
+    <body>
+        
+
+        <header class="navbar navbar-expand-lg sticky-top  navbar-dark bg-dark">
+   <a class="navbar-brand" href="/dtdocs" rel="home" title="darktable 3.6 user manual">
+	darktable 3.6 user manual
+    </a>
+    <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <div class="collapse navbar-collapse" id="navbarSupportedContent">
+        <ul class="navbar-nav ml-auto">
+	    
+	      <li class="nav-item dropdown" aria-describedby="language-picker-description">
+		   <p class="sr-only" id="language-picker-description"></p>
+		   <a class="nav-link dropdown-toggle" href="#" data-toggle="dropdown" role="button" aria-haspopup="true" aria-expanded="false">
+             <img src="https://darktable-org.github.io/dtdocs//language-icons/icon20x24px-exported-transparent.png" alt="Language Icon" height="20" class="translation-icon"/>
+		     <span>Translations</span>
+		   </a>
+		   <div class="dropdown-menu dropdonw-trans" role="listbox">
+		      <a class="dropdown-item" aria-selected="true" hreflang="pt-br" role="option" lang="pt-br" href="https://darktable-org.github.io/dtdocs/pt-br/module-reference/utility-modules/lighttable/selected-image/">Portuguese</a>
+		        
+		      <a class="dropdown-item" hreflang="en-us" role="option" lang="en-us" href="https://darktable-org.github.io/dtdocs/module-reference/utility-modules/lighttable/selected-image/">English</a>
+		    
+		      <a class="dropdown-item" hreflang="de" role="option" lang="de" href="https://darktable-org.github.io/dtdocs/de/module-reference/utility-modules/lighttable/selected-image/">German</a>
+		    
+		      <a class="dropdown-item" hreflang="es" role="option" lang="es" href="https://darktable-org.github.io/dtdocs/es/module-reference/utility-modules/lighttable/selected-image/">Espanol</a>
+		    
+		      <a class="dropdown-item" hreflang="uk" role="option" lang="uk" href="https://darktable-org.github.io/dtdocs/uk/module-reference/utility-modules/lighttable/selected-image/">Ukrainian</a>
+		    
+		   </div>
+	       </li>
+	    
+	</ul>
+        <ul>
+           <form class="form-inline my-2 my-lg-0">
+                <input id="search-input" class="form-control mr-sm-2" type="search" placeholder="Search" autocomplete="off" aria-label="Search">
+           </form>
+        </ul>
+
+
+    </div>
+</header>
+
+<div id="search-results" class="search-results">
+</div>
+
+
+        <div class="container-fluid">
+	    <div class="row">
+		<nav class="navigation col-sm-12 order-sm-12 col-md-3 order-md-1">
+		    <ul>
+   <li class="parent">
+      <i class="fa fa-plus-square toggle"></i>
+   
+
+      <a href="/dtdocs/pt-br/print/" class="">
+          Impressão
+      </a>
+
+   <ul>
+   <li>
+      <i class="no-toggle"></i>
+   
+
+      <a href="/dtdocs/pt-br/print/overview/" class="">
+          visão geral
+      </a>
+
+   </li>
+   
+   <li>
+      <i class="no-toggle"></i>
+   
+
+      <a href="/dtdocs/pt-br/print/print-view-layout/" class="">
+          layout de visualização de impressão
+      </a>
+
+   </li>
+   </ul>
+   </li>
+   
+   <li class="parent">
+      <i class="fa fa-plus-square toggle"></i>
+   
+
+      <a href="/dtdocs/pt-br/lua/" class="">
+          Scripting com Lua
+      </a>
+
+   <ul></ul>
+   </li>
+   
+   <li class="parent">
+      <i class="fa fa-plus-square toggle"></i>
+   
+
+      <a href="/dtdocs/pt-br/guides-tutorials/" class="">
+          Guias e Tutoriais
+      </a>
+
+   <ul>
+   <li>
+      <i class="no-toggle"></i>
+   
+
+      <a href="/dtdocs/pt-br/guides-tutorials/monochrome/" class="">
+          desenvolver imagens monocromáticas
+      </a>
+
+   </li>
+   
+   <li>
+      <i class="no-toggle"></i>
+   
+
+      <a href="/dtdocs/pt-br/guides-tutorials/other-resources/" class="">
+          outros recursos
+      </a>
+
+   </li>
+   </ul>
+   </li>
+   
+   <li class="parent">
+      <i class="fa fa-plus-square toggle"></i>
+   
+
+      <a href="/dtdocs/pt-br/darkroom/" class="">
+          Darkrooms
+      </a>
+
+   <ul>
+   <li>
+      <i class="no-toggle"></i>
+   
+
+      <a href="/dtdocs/pt-br/darkroom/processing-modules/module-header/" class="">
+          cabeçalho de módulo
+      </a>
+
+   </li>
+   
+   <li class="parent">
+      <i class="fa fa-plus-square toggle"></i>
+   
+
+      <a href="/dtdocs/pt-br/darkroom/organization/" class="">
+          organização
+      </a>
+
+   <ul>
+   <li>
+      <i class="no-toggle"></i>
+   
+
+      <a href="/dtdocs/pt-br/darkroom/organization/overview/" class="">
+          visão geral
+      </a>
+
+   </li>
+   
+   <li>
+      <i class="no-toggle"></i>
+   
+
+      <a href="/dtdocs/pt-br/darkroom/organization/quick-access-panel/" class="">
+          painel de acesso rápido
+      </a>
+
+   </li>
+   </ul>
+   </li>
+   </ul>
+   </li>
+   
+   <li class="parent">
+      <i class="fa fa-plus-square toggle"></i>
+   
+
+      <a href="/dtdocs/pt-br/module-reference/" class="">
+          Module-references
+      </a>
+
+   <ul>
+   <li>
+      <i class="no-toggle"></i>
+   
+
+      <a href="/dtdocs/pt-br/module-reference/processing-modules/contrast-brightness-saturation/" class="">
+          contraste brilho saturação
+      </a>
+
+   </li>
+   
+   <li>
+      <i class="no-toggle"></i>
+   
+
+      <a href="/dtdocs/pt-br/module-reference/processing-modules/hot-pixels/" class="">
+          pixels quentes
+      </a>
+
+   </li>
+   </ul>
+   </li>
+   
+   <li class="parent">
+      <i class="fa fa-plus-square toggle"></i>
+   
+
+      <a href="/dtdocs/pt-br/special-topics/" class="">
+          Special-topics
+      </a>
+
+   <ul>
+   <li>
+      <i class="no-toggle"></i>
+   
+
+      <a href="/dtdocs/pt-br/special-topics/program-invocation/darktable-generate-cache/" class="">
+          darktable-generate-cache
+      </a>
+
+   </li>
+   
+   <li class="parent">
+      <i class="fa fa-plus-square toggle"></i>
+   
+
+      <a href="/dtdocs/pt-br/special-topics/opencl/" class="">
+          opencl
+      </a>
+
+   <ul>
+   <li>
+      <i class="no-toggle"></i>
+   
+
+      <a href="/dtdocs/pt-br/special-topics/opencl/activate-opencl/" class="">
+          ativando opencl no darktable
+      </a>
+
+   </li>
+   
+   <li>
+      <i class="no-toggle"></i>
+   
+
+      <a href="/dtdocs/pt-br/special-topics/opencl/setting-up/" class="">
+          configurar opencl
+      </a>
+
+   </li>
+   
+   <li>
+      <i class="no-toggle"></i>
+   
+
+      <a href="/dtdocs/pt-br/special-topics/opencl/problems-solutions/" class="">
+          possíveis problemas e soluções
+      </a>
+
+   </li>
+   
+   <li>
+      <i class="no-toggle"></i>
+   
+
+      <a href="/dtdocs/pt-br/special-topics/opencl/amd-ati/" class="">
+          dispositivos amd/ati
+      </a>
+
+   </li>
+   
+   <li>
+      <i class="no-toggle"></i>
+   
+
+      <a href="/dtdocs/pt-br/special-topics/opencl/still-doesnt-work/" class="">
+          opencl ainda não funciona para mim
+      </a>
+
+   </li>
+   </ul>
+   </li>
+   
+   <li>
+      <i class="no-toggle"></i>
+   
+
+      <a href="/dtdocs/pt-br/special-topics/program-invocation/darktable-cltest/" class="">
+          darktable-cltest
+      </a>
+
+   </li>
+   
+   <li>
+      <i class="no-toggle"></i>
+   
+
+      <a href="/dtdocs/pt-br/special-topics/module-order/" class="">
+          ordem padrão dos módulos
+      </a>
+
+   </li>
+   
+   <li>
+      <i class="no-toggle"></i>
+   
+
+      <a href="/dtdocs/pt-br/special-topics/contributing/" class="">
+          contribuindo para o dtdocs
+      </a>
+
+   </li>
+   
+   <li>
+      <i class="no-toggle"></i>
+   
+
+      <a href="/dtdocs/pt-br/special-topics/translating/" class="">
+          traduzindo dtdocs
+      </a>
+
+   </li>
+   </ul>
+   </li>
+   </ul>
+
+		</nav>
+		<div class="content col-sm-12 order-sm-1 col-md-9 mx-md-auto order-md-12">
+		    
+
+
+
+<div class="crumbs">
+    <span class="crumb">
+	
+
+
+<a href='/dtdocs/pt-br/'>darktable 3.6 user manual</a> / <a href='/dtdocs/pt-br/module-reference/'>Module-references</a> / <a href='/dtdocs/pt-br/module-reference/utility-modules/lighttable/'>mesa de luz</a> / imagens selecionadas
+    </span>
+</div>
+
+<div class="prev-next row">
+    <div class="col-6">
+    
+	<a href="/dtdocs/pt-br/special-topics/translating/" class="next">&lt; traduzindo dtdocs</a>
+	
+    </div>
+    <div class="col-6">
+    
+    </div>
+</div>
+
+
+<article role="main">
+
+    <h1 class="title">
+        imagens selecionadas
+    </h1>
+
+    
+
+    <p>Execute ações em imagens que foram selecionadas na visualização da mesa de luz.</p>
+<h1 id="controles-de-módulo"><a href="#controles-de-m%c3%b3dulo">🔗</a>controles de módulo</h1>
+<p>Os controles do módulo são distribuídos em duas guias para manipular os arquivos de imagem e os metadados relacionados.</p>
+<h2 id="aba-de-imagns"><a href="#aba-de-imagns">🔗</a>aba de imagns</h2>
+<dl>
+<dt>remover</dt>
+<dd>Remove as imagens selecionadas da biblioteca do darktable sem excluí-las. As imagens removidas não podem mais ser visualizadas ou editadas no darktable, mas os arquivos de imagem permanecem no sistema de arquivos junto com quaisquer arquivos auxiliares XMP. Como o darktable mantém os arquivos XMP atualizados com seu histórico de revelação mais recente, você pode restaurar totalmente o seu trabalho posteriormente, importando novamente as imagens.</dd>
+<dt>excluir / deletar (para a lixeira)</dt>
+<dd>Remove as imagens selecionadas da biblioteca do darktable e remove quaisquer arquivos auxiliares XMP associados do sistema de arquivos. Se nenhuma duplicata de uma imagem removida permanecer na biblioteca do darktable, o próprio arquivo de imagem também será excluído. Você pode controlar se esta ação exclui irrevogavelmente os arquivos ou tenta colocá-los na lixeira do sistema com um item de configuração em [preferências &gt; segurança] (../../../preferences-settings/security.md). Um segundo item de configuração na mesma aba permite que você controle se deve ou não ser avisado antes de excluir imagens.</dd>
+<dt>mover</dt>
+<dd>Move as imagens selecionadas (os arquivos de imagem mais todos os arquivos secundários XMP associados) para outra pasta no sistema de arquivos. Se uma imagem com o nome de arquivo fornecido já existir na pasta de destino, a imagem de origem não será movida.</dd>
+<dt>copy</dt>
+<dd>Physically copy selected images (the image file plus all associated XMP sidecars) to another folder on the filesystem. If an image with the given filename already exists in the target folder it will not be overwritten – instead a new duplicate will be generated with the same history stack as the source image.</dd>
+<dt>create hdr</dt>
+<dd>Create a high dynamic range image from the selected images, and add the result to the library as a new image in DNG format. Images need to be properly aligned, which implies that they have been taken on a sturdy tripod. You can also generate HDRs with programs like Luminance HDR, and later import them into darktable for further processing. Note that darktable can only create HDR images from raw files.</dd>
+<dt>duplicar</dt>
+<dd>Cria duplicatas das imagens selecionadas no darktable. Imagens duplicadas compartilham o mesmo arquivo de imagem, mas cada duplicata tem seu próprio arquivo secundário XMP e uma entrada separada no banco de dados da biblioteca do darktable. Isso permite que você teste diferentes edições na mesma imagem.</dd>
+<dt>rotação</dt>
+<dd>Executa uma rotação no sentido horário ou anti-horário nas imagens selecionadas. Um terceiro botão pode ser usado para redefinir a rotação da imagem para o valor armazenado nos dados Exif da imagem. Este recurso está diretamente vinculado ao módulo de processamento <a href="../../../module-reference/processing-modules/orientation.md"><em>orientação</em></a> &ndash; os ajustes feitos aqui são automaticamente convertidos em um item da pilha de histórico para esse módulo.</dd>
+<dt>copiar localmente</dt>
+<dd>Cria cópias locais das imagens selecionadas na unidade local. Essas cópias serão usadas quando as imagens originais não estiverem acessíveis (consulte <a href="../../../overview/sidecar-files/local-copies.md">cópias locais</a>).</dd>
+<dt>ressincronizar cópia local</dt>
+<dd>Sincronize o arquivo secundário XMP da cópia local de cada imagem selecionada com a cópia no armazenamento externo e remova as cópias locais. Observe que se uma cópia local foi modificada e o armazenamento externo não está acessível, a cópia local não será excluída (consulte <a href="../../../overview/sidecar-files/local-copies.md">cópias locais</a>).</dd>
+<dt>grupo</dt>
+<dd>Crie um novo grupo a partir das imagens selecionadas (consulte <a href="../../../lighttable/digital-asset-management/grouping.md">agrupamento de imagens</a>).</dd>
+<dt>desagrupar</dt>
+<dd>Remova as imagens selecionadas de seu grupo (consulte <a href="../../../lighttable/digital-asset-management/grouping.md">agrupamento de imagens</a>).</dd>
+</dl>
+<h2 id="aba-de-metadados"><a href="#aba-de-metadados">🔗</a>aba de metadados</h2>
+<dl>
+<dt>caixas de seleção de tipo de metadados</dt>
+<dd>Escolha os tipos de metadados (classificações, etiquetas, metadados, cores, geoetiquetas) que você deseja operar.</dd>
+<dt>copiar</dt>
+<dd>Copia os tipos de metadados escolhidos da imagem selecionada para a área de transferência. Se você tiver mais de uma imagem selecionada ou nenhuma imagem selecionada, este botão estará indisponível.</dd>
+<dt>colar</dt>
+<dd>Cola quaisquer metadados da área de transferência nas imagens selecionadas.</dd>
+<dt>limpar</dt>
+<dd>Limpe os tipos de metadados escolhidos das imagens selecionadas.</dd>
+<dt>modo</dt>
+<dd>Ao colar metadados em imagens, esta opção controla se os metadados da área de transferência devem ser mesclados com os metadados existentes (<em>mesclar</em>) ou substituí-los inteiramente (<em>sobrescrita</em>).</dd>
+<dt>atualizar exif</dt>
+<dd>Atualiza os dados Exif do arquivo de origem. Aviso: isso pode substituir algumas tags e metadados que você alterou no darktable (como avaliações com estrelas).</dd>
+<dt>monocromático</dt>
+<dd>Sinaliza a imagem como monocromática, o que significa que ela receberá qualquer tratamento de fluxo de trabalho específico para monocromático oferecido pelos módulos de processamento. Consulte a seção <a href="/dtdocs/pt-br/guides-tutorials/monochrome/">revelando imagens monocromáticas</a> para obter mais detalhes.</dd>
+<dt>cor</dt>
+<dd>Remove o sinalizador monocromático da imagem para que ela receba o tratamento de fluxo de trabalho padrão normalmente usado ao revelar fotos coloridas.</dd>
+</dl>
+
+
+    
+    <h3>Translations</h3>
+    <ul>
+        
+        <li><a href="/dtdocs/module-reference/utility-modules/lighttable/selected-image/">
+            English: selected images
+        </a></li>
+        
+        <li><a href="/dtdocs/de/module-reference/utility-modules/lighttable/selected-image/">
+            German: Ausgewählte Bilder
+        </a></li>
+        
+        <li><a href="/dtdocs/es/module-reference/utility-modules/lighttable/selected-image/">
+            Espanol: Imágenes seleccionadas
+        </a></li>
+        
+        <li><a href="/dtdocs/uk/module-reference/utility-modules/lighttable/selected-image/">
+            Ukrainian: дії з вибраними зображеннями
+        </a></li>
+        
+    </ul>
+    
+</article>
+
+<div class="prev-next row">
+    <div class="col-6">
+    
+	<a href="/dtdocs/pt-br/special-topics/translating/" class="next">&lt; traduzindo dtdocs</a>
+	
+    </div>
+    <div class="col-6">
+    
+    </div>
+</div>
+
+
+
+      </div>
+	    </div>
+
+            
+
+        </div>
+
+
+    </body>
+</html>
+
+<script>
+(function($) {
+  
+
+  $.fn.scrollToMiddle = function(options) {
+    var settings = $.extend({
+        duration: 0
+    }, options );
+
+    return this.each(function() {
+      var $el = $(this);
+      var elOffset = $el.offset().top;
+      var elHeight = $el.height();
+      var windowHeight = $(window).height();
+      var offset;
+      if (elHeight < windowHeight) {
+        offset = elOffset - ((windowHeight / 2) - (elHeight / 2));
+      }
+      else {
+        offset = elOffset;
+      }
+      $('.navigation').scrollTop(offset);
+    });
+  };
+}(jQuery));
+
+$('.navigation').css('opacity', '0');
+ $(document).ready(function(){
+     $('.parent ul').hide();
+     $('.navigation').css('opacity', 1.0);
+     $('.active').parents('ul').show();
+     $('.active').siblings('ul').show();
+     $('.active').children('i.toggle').removeClass("fa-plus-squre").addClass("fa-minus-square-o");
+     $('.active').parents('li').children('.toggle').removeClass("fa-plus-square").addClass("fa-minus-square-o");
+     $('.active').scrollToMiddle();
+
+     $('.toggle').on('click', function (e) {
+       e.stopPropagation();
+       $(this).siblings('ul').slideToggle();
+
+       if($(this).hasClass("fa-plus-square")) {
+           $(this).addClass("fa-minus-square-o");
+           $(this).removeClass("fa-plus-square");
+       }
+       else {
+           $(this).addClass("fa-plus-square");
+           $(this).removeClass("fa-minus-square-o");
+       }
+     });
+ });
+
+</script>
+

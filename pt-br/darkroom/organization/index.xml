@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>organização on darktable 3.6 user manual</title>
+    <link>https://darktable-org.github.io/dtdocs/pt-br/darkroom/organization/</link>
+    <description>Recent content in organização on darktable 3.6 user manual</description>
+    <generator>Hugo -- gohugo.io</generator><atom:link href="https://darktable-org.github.io/dtdocs/pt-br/darkroom/organization/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>visão geral</title>
+      <link>https://darktable-org.github.io/dtdocs/pt-br/darkroom/organization/overview/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      
+      <guid>https://darktable-org.github.io/dtdocs/pt-br/darkroom/organization/overview/</guid>
+      <description>Módulos de processamento são organizados e acessados pelo painel no lado direito da sala escura:
+  Clique nos ícones no topo deste painel para revelar, da esquerda para a direita,
+   painel de acesso rápido Um painel configurável permitindo acesso rápido a controles frequentemente usados de módulos.   módulos ativos Um grupo contendo os módulos que estão atualmente ativos na pixelpipe. grupos de módulos Um ou mais grupos de módulos de processamento.</description>
+    </item>
+    
+    <item>
+      <title>painel de acesso rápido</title>
+      <link>https://darktable-org.github.io/dtdocs/pt-br/darkroom/organization/quick-access-panel/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      
+      <guid>https://darktable-org.github.io/dtdocs/pt-br/darkroom/organization/quick-access-panel/</guid>
+      <description>O painel de acesso rápido permite que você acesse ferramentas de vários módulos de processamento em um só lugar.
+  Você pode adicionar novas ferramentas clicando com o botão direito no ícone no canto superior esquerdo ou usando a tela de gerenciamento de layout.
+Clique no ícone à direita do nome do módulo para abrir uma versão completa daquele módulo. Clique no ícone à esquerda do nome do módulo para habilitar/desabilitar o módulo.</description>
+    </item>
+    
+  </channel>
+</rss>

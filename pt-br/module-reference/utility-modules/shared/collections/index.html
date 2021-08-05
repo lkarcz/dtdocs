@@ -1,0 +1,750 @@
+<!doctype html>
+<html lang="pt-br">
+    <head>
+      <meta charset="utf-8">
+<meta http-equiv="x-ua-compatible" content="ie=edge">
+<title>darktable 3.6 user manual - coleções</title>
+<meta name="description" content="">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+
+
+
+
+
+
+
+      <link rel="stylesheet" href="/dtdocs/css/style.min.0b9ee61b5ab5faa3c51fd0bbc0aea89a51f75f4945f6e6be8bea2f0095b74633.css">
+      
+
+<script src="/dtdocs/js/jquery.js"></script>
+<script src="/dtdocs/js/popper.js" type="module"></script>
+<script src="/dtdocs/js/bootstrap.js"></script>
+<script src="/dtdocs/js/lunr.js"></script>
+<script src="/dtdocs/js/app.js"></script>
+
+
+    </head>
+    <body>
+        
+
+        <header class="navbar navbar-expand-lg sticky-top  navbar-dark bg-dark">
+   <a class="navbar-brand" href="/dtdocs" rel="home" title="darktable 3.6 user manual">
+	darktable 3.6 user manual
+    </a>
+    <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <div class="collapse navbar-collapse" id="navbarSupportedContent">
+        <ul class="navbar-nav ml-auto">
+	    
+	      <li class="nav-item dropdown" aria-describedby="language-picker-description">
+		   <p class="sr-only" id="language-picker-description"></p>
+		   <a class="nav-link dropdown-toggle" href="#" data-toggle="dropdown" role="button" aria-haspopup="true" aria-expanded="false">
+             <img src="https://darktable-org.github.io/dtdocs//language-icons/icon20x24px-exported-transparent.png" alt="Language Icon" height="20" class="translation-icon"/>
+		     <span>Translations</span>
+		   </a>
+		   <div class="dropdown-menu dropdonw-trans" role="listbox">
+		      <a class="dropdown-item" aria-selected="true" hreflang="pt-br" role="option" lang="pt-br" href="https://darktable-org.github.io/dtdocs/pt-br/module-reference/utility-modules/shared/collections/">Portuguese</a>
+		        
+		      <a class="dropdown-item" hreflang="en-us" role="option" lang="en-us" href="https://darktable-org.github.io/dtdocs/module-reference/utility-modules/shared/collections/">English</a>
+		    
+		      <a class="dropdown-item" hreflang="fr-fr" role="option" lang="fr-fr" href="https://darktable-org.github.io/dtdocs/fr-fr/module-reference/utility-modules/shared/collections/">Français</a>
+		    
+		      <a class="dropdown-item" hreflang="de" role="option" lang="de" href="https://darktable-org.github.io/dtdocs/de/module-reference/utility-modules/shared/collections/">German</a>
+		    
+		      <a class="dropdown-item" hreflang="es" role="option" lang="es" href="https://darktable-org.github.io/dtdocs/es/module-reference/utility-modules/shared/collections/">Espanol</a>
+		    
+		      <a class="dropdown-item" hreflang="it" role="option" lang="it" href="https://darktable-org.github.io/dtdocs/it/module-reference/utility-modules/shared/collections/">Italian</a>
+		    
+		      <a class="dropdown-item" hreflang="uk" role="option" lang="uk" href="https://darktable-org.github.io/dtdocs/uk/module-reference/utility-modules/shared/collections/">Ukrainian</a>
+		    
+		   </div>
+	       </li>
+	    
+	</ul>
+        <ul>
+           <form class="form-inline my-2 my-lg-0">
+                <input id="search-input" class="form-control mr-sm-2" type="search" placeholder="Search" autocomplete="off" aria-label="Search">
+           </form>
+        </ul>
+
+
+    </div>
+</header>
+
+<div id="search-results" class="search-results">
+</div>
+
+
+        <div class="container-fluid">
+	    <div class="row">
+		<nav class="navigation col-sm-12 order-sm-12 col-md-3 order-md-1">
+		    <ul>
+   <li class="parent">
+      <i class="fa fa-plus-square toggle"></i>
+   
+
+      <a href="/dtdocs/pt-br/print/" class="">
+          Impressão
+      </a>
+
+   <ul>
+   <li>
+      <i class="no-toggle"></i>
+   
+
+      <a href="/dtdocs/pt-br/print/overview/" class="">
+          visão geral
+      </a>
+
+   </li>
+   
+   <li>
+      <i class="no-toggle"></i>
+   
+
+      <a href="/dtdocs/pt-br/print/print-view-layout/" class="">
+          layout de visualização de impressão
+      </a>
+
+   </li>
+   </ul>
+   </li>
+   
+   <li class="parent">
+      <i class="fa fa-plus-square toggle"></i>
+   
+
+      <a href="/dtdocs/pt-br/lua/" class="">
+          Scripting com Lua
+      </a>
+
+   <ul></ul>
+   </li>
+   
+   <li class="parent">
+      <i class="fa fa-plus-square toggle"></i>
+   
+
+      <a href="/dtdocs/pt-br/guides-tutorials/" class="">
+          Guias e Tutoriais
+      </a>
+
+   <ul>
+   <li>
+      <i class="no-toggle"></i>
+   
+
+      <a href="/dtdocs/pt-br/guides-tutorials/monochrome/" class="">
+          desenvolver imagens monocromáticas
+      </a>
+
+   </li>
+   
+   <li>
+      <i class="no-toggle"></i>
+   
+
+      <a href="/dtdocs/pt-br/guides-tutorials/other-resources/" class="">
+          outros recursos
+      </a>
+
+   </li>
+   </ul>
+   </li>
+   
+   <li class="parent">
+      <i class="fa fa-plus-square toggle"></i>
+   
+
+      <a href="/dtdocs/pt-br/darkroom/" class="">
+          Darkrooms
+      </a>
+
+   <ul>
+   <li>
+      <i class="no-toggle"></i>
+   
+
+      <a href="/dtdocs/pt-br/darkroom/processing-modules/module-header/" class="">
+          cabeçalho de módulo
+      </a>
+
+   </li>
+   
+   <li class="parent">
+      <i class="fa fa-plus-square toggle"></i>
+   
+
+      <a href="/dtdocs/pt-br/darkroom/organization/" class="">
+          organização
+      </a>
+
+   <ul>
+   <li>
+      <i class="no-toggle"></i>
+   
+
+      <a href="/dtdocs/pt-br/darkroom/organization/overview/" class="">
+          visão geral
+      </a>
+
+   </li>
+   
+   <li>
+      <i class="no-toggle"></i>
+   
+
+      <a href="/dtdocs/pt-br/darkroom/organization/quick-access-panel/" class="">
+          painel de acesso rápido
+      </a>
+
+   </li>
+   </ul>
+   </li>
+   </ul>
+   </li>
+   
+   <li class="parent">
+      <i class="fa fa-plus-square toggle"></i>
+   
+
+      <a href="/dtdocs/pt-br/module-reference/" class="">
+          Module-references
+      </a>
+
+   <ul>
+   <li>
+      <i class="no-toggle"></i>
+   
+
+      <a href="/dtdocs/pt-br/module-reference/processing-modules/contrast-brightness-saturation/" class="">
+          contraste brilho saturação
+      </a>
+
+   </li>
+   
+   <li>
+      <i class="no-toggle"></i>
+   
+
+      <a href="/dtdocs/pt-br/module-reference/processing-modules/hot-pixels/" class="">
+          pixels quentes
+      </a>
+
+   </li>
+   </ul>
+   </li>
+   
+   <li class="parent">
+      <i class="fa fa-plus-square toggle"></i>
+   
+
+      <a href="/dtdocs/pt-br/special-topics/" class="">
+          Special-topics
+      </a>
+
+   <ul>
+   <li>
+      <i class="no-toggle"></i>
+   
+
+      <a href="/dtdocs/pt-br/special-topics/program-invocation/darktable-generate-cache/" class="">
+          darktable-generate-cache
+      </a>
+
+   </li>
+   
+   <li class="parent">
+      <i class="fa fa-plus-square toggle"></i>
+   
+
+      <a href="/dtdocs/pt-br/special-topics/opencl/" class="">
+          opencl
+      </a>
+
+   <ul>
+   <li>
+      <i class="no-toggle"></i>
+   
+
+      <a href="/dtdocs/pt-br/special-topics/opencl/activate-opencl/" class="">
+          ativando opencl no darktable
+      </a>
+
+   </li>
+   
+   <li>
+      <i class="no-toggle"></i>
+   
+
+      <a href="/dtdocs/pt-br/special-topics/opencl/setting-up/" class="">
+          configurar opencl
+      </a>
+
+   </li>
+   
+   <li>
+      <i class="no-toggle"></i>
+   
+
+      <a href="/dtdocs/pt-br/special-topics/opencl/problems-solutions/" class="">
+          possíveis problemas e soluções
+      </a>
+
+   </li>
+   
+   <li>
+      <i class="no-toggle"></i>
+   
+
+      <a href="/dtdocs/pt-br/special-topics/opencl/amd-ati/" class="">
+          dispositivos amd/ati
+      </a>
+
+   </li>
+   
+   <li>
+      <i class="no-toggle"></i>
+   
+
+      <a href="/dtdocs/pt-br/special-topics/opencl/still-doesnt-work/" class="">
+          opencl ainda não funciona para mim
+      </a>
+
+   </li>
+   </ul>
+   </li>
+   
+   <li>
+      <i class="no-toggle"></i>
+   
+
+      <a href="/dtdocs/pt-br/special-topics/program-invocation/darktable-cltest/" class="">
+          darktable-cltest
+      </a>
+
+   </li>
+   
+   <li>
+      <i class="no-toggle"></i>
+   
+
+      <a href="/dtdocs/pt-br/special-topics/module-order/" class="">
+          ordem padrão dos módulos
+      </a>
+
+   </li>
+   
+   <li>
+      <i class="no-toggle"></i>
+   
+
+      <a href="/dtdocs/pt-br/special-topics/contributing/" class="">
+          contribuindo para o dtdocs
+      </a>
+
+   </li>
+   
+   <li>
+      <i class="no-toggle"></i>
+   
+
+      <a href="/dtdocs/pt-br/special-topics/translating/" class="">
+          traduzindo dtdocs
+      </a>
+
+   </li>
+   </ul>
+   </li>
+   </ul>
+
+		</nav>
+		<div class="content col-sm-12 order-sm-1 col-md-9 mx-md-auto order-md-12">
+		    
+
+
+
+<div class="crumbs">
+    <span class="crumb">
+	
+
+
+<a href='/dtdocs/pt-br/'>darktable 3.6 user manual</a> / <a href='/dtdocs/pt-br/module-reference/'>Module-references</a> / <a href='/dtdocs/pt-br/module-reference/utility-modules/shared/'>compartilhado</a> / coleções
+    </span>
+</div>
+
+<div class="prev-next row">
+    <div class="col-6">
+    
+	<a href="/dtdocs/pt-br/special-topics/translating/" class="next">&lt; traduzindo dtdocs</a>
+	
+    </div>
+    <div class="col-6">
+    
+    </div>
+</div>
+
+
+<article role="main">
+
+    <h1 class="title">
+        coleções
+    </h1>
+
+    
+
+    <p>Filtre as imagens mostradas na visualização da mesa de luz e no painel da tira de filme usando atributos de imagem. Este conjunto de imagens filtradas é conhecido como <em>coleção</em>.</p>
+<p>Importing images into darktable stores information about them (filename, path, Exif data, data from XMP sidecar files etc.) in darktable&rsquo;s library database. A collection may be  defined by applying filtering rules to these attributes, thus creating a subset of images to display in the lighttable view and the filmstrip module.</p>
+<p>A coleção padrão é baseada no atributo <em>rolo de filme</em> e exibe todas as imagens do último rolo de filme importado ou selecionado.</p>
+<h1 id="atributos-de-filtragem"><a href="#atributos-de-filtragem">🔗</a>atributos de filtragem</h1>
+<p>As imagens em uma coleção podem ser filtradas usando os seguintes atributos de imagem:</p>
+<h2 id="arquivos"><a href="#arquivos">🔗</a>arquivos</h2>
+<dl>
+<dt>rolo de filme</dt>
+<dd>O nome do rolo de filme ao qual a imagem pertence (que é igual ao nome da pasta na qual a imagem reside). Clique em um rolo de filme enquanto pressiona Ctrl + Shift para alternar para a pasta correspondente. Clique com o botão direito para remover a coleção ou diga ao darktable que sua localização foi alterada no sistema de arquivos.</dd>
+<dt>pasta</dt>
+<dd>A pasta (caminho) onde o arquivo de imagem está localizado. Clique em uma pasta enquanto pressiona Ctrl+Shift para alternar para o rolo de filme correspondente. Clique com o botão direito para remover a coleção ou diga ao darktable que sua localização foi alterada no sistema de arquivos. Clique duas vezes para mostrar apenas as imagens na pasta selecionada; Ctrl+clique para mostrar apenas as imagens de quaisquer subpastas; Shift+clique para mostrar as imagens da pasta atual mais todas as subpastas.</dd>
+<dt>nome do arquivo</dt>
+<dd>O nome do arquivo da imagem.</dd>
+</dl>
+<h2 id="metadados"><a href="#metadados">🔗</a>metadados</h2>
+<dl>
+<dt>etiqueta</dt>
+<dd>Qualquer etiqueta anexada à imagem. As imagens não marcadas são agrupadas na entrada &ldquo;não marcadas&rdquo;. Quando ativado, uma lista hierárquica de etiquetas conhecidas é exibida</dd>
+<dt>creator</dt>
+<dd>The image&rsquo;s metadata “creator” field.</dd>
+<dt>publisher</dt>
+<dd>The image&rsquo;s metadata “publisher” field.</dd>
+<dt>title</dt>
+<dd>The image&rsquo;s metadata “title” field.</dd>
+<dt>description</dt>
+<dd>The image&rsquo;s metadata “description” field.</dd>
+<dt>rights</dt>
+<dd>The image&rsquo;s metadata “rights” field.</dd>
+<dt>notas</dt>
+<dd>O campo de &ldquo;notas&rdquo; dos metadados da imagem.</dd>
+<dt>color label</dt>
+<dd>Any color label attached to the image (“red”, “yellow”, “green”, “blue”, “purple”).</dd>
+<dt>geoetiquetamento</dt>
+<dd>A localização geográfica da imagem (ver [localizações] (../map/locations.md)).</dd>
+</dl>
+<h2 id="datas"><a href="#datas">🔗</a>datas</h2>
+<dl>
+<dt>data da tomada</dt>
+<dd>A data em que a foto foi tirada, no formato <code>AAAA:MM:DD</code>.</dd>
+<dt>data-hora tirada</dt>
+<dd>A data e hora em que a foto foi tirada, no formato <code>AAAA:MM:DD hh:mm:ss</code>.</dd>
+<dt>carimbo data/hora de importação</dt>
+<dd>A data/hora em que o arquivo foi importado, no formato <code>AAAA:MM:DD hh:mm:ss</code>.</dd>
+<dt>carimbo data/hora de alteração</dt>
+<dd>A data/hora em que o arquivo foi alterado pela última vez, no formato <code>AAAA:MM:DD hh:mm:ss</code>.</dd>
+<dt>carimbo data/hora de exportação</dt>
+<dd>A data/hora em que o arquivo foi exportado pela última vez, no formato <code>AAAA:MM:DD hh:mm:ss</code>.</dd>
+<dt>carimbo data/hora de impressão</dt>
+<dd>A data/hora em que o arquivo foi impresso pela última vez, no formato <code>AAAA:MM:DD hh:mm:ss</code>.</dd>
+</dl>
+<h2 id="detalhes-de-captura"><a href="#detalhes-de-captura">🔗</a>detalhes de captura</h2>
+<dl>
+<dt>câmera</dt>
+<dd>A entrada de dados Exif que descreve a marca e o modelo da câmera.</dd>
+<dt>lente</dt>
+<dd>A descrição da lente, conforme derivado de dados Exif.</dd>
+<dt>abertura</dt>
+<dd>A abertura, conforme derivado dos dados Exif.</dd>
+<dt>exposição</dt>
+<dd>A velocidade do obturador, derivada dos dados Exif.</dd>
+<dt>distância focal</dt>
+<dd>A distância focal, conforme derivado de dados Exif.</dd>
+<dt>ISO</dt>
+<dd>O ISO, conforme derivado de dados Exif.</dd>
+<dt>proporção da tela</dt>
+<dd>A proporção da imagem, incluindo qualquer corte no darktable.</dd>
+</dl>
+<h2 id="darktable"><a href="#darktable">🔗</a>darktable</h2>
+<dl>
+<dt>agrupamento</dt>
+<dd>Escolha entre &ldquo;seguidores do grupo&rdquo; e &ldquo;líderes do grupo&rdquo;.</dd>
+<dt>cópia local</dt>
+<dd>Mostra os arquivos que têm ou não cópias locais.</dd>
+<dt>história</dt>
+<dd>Escolha imagens cujas pilhas de histórico foram alteradas ou não.</dd>
+<dt>módulo</dt>
+<dd>Filtre com base nos módulos de processamento que foram aplicados à imagem.</dd>
+<dt>ordem dos módulos</dt>
+<dd>Escolha para uso nas imagens com as ordens de módulos &lsquo;v3.0&rsquo;, &lsquo;legado&rsquo; ou &lsquo;personalizado&rsquo;.</dd>
+</dl>
+<h1 id="controles-de-módulo"><a href="#controles-de-m%c3%b3dulo">🔗</a>controles de módulo</h1>
+<h2 id="definir-critérios-de-filtro"><a href="#definir-crit%c3%a9rios-de-filtro">🔗</a>definir critérios de filtro</h2>
+<p>A linha superior do módulo pode ser usada para definir os critérios de filtro para sua coleção da seguinte maneira:</p>
+<dl>
+<dt>atributo de imagem</dt>
+<dd>A caixa de seleção à esquerda permite que você escolha qual <a href="#filtering-attributes">atributo</a> usar para filtrar sua coleção.</dd>
+<dt>padrão de pesquisa</dt>
+<dd>No campo de texto à direita da caixa de combinação de atributos, você pode escrever um padrão de correspondência. Esse padrão é comparado com todas as entradas do banco de dados com o atributo selecionado. O mecanismo de filtragem detecta uma correspondência se algum atributo da imagem contiver o padrão em seu texto completo. Você pode usar <code>%</code> como caractere coringa. A coleção será limitada apenas às imagens correspondentes. Deixe o campo de texto vazio para corresponder a todas as imagens com esse atributo. Quando aplicável, uma dica de ferramenta aparecerá se você passar o mouse sobre o atributo ou padrão de pesquisa para fornecer informações adicionais.</dd>
+<dd>
+<p>Atributos com formatos numéricos ou de data/hora podem ser usados combinados com operadores comparativos e de intervalo. Use <code>&lt;</code>, <code>&lt;=</code>, <code>&gt;</code>, <code>&gt; =</code>, <code>&lt;&gt;</code> ou <code>=</code> para selecionar imagens com atributos menores que, menores ou iguais, maiores que, maiores ou iguais, não iguais ou iguais ao valor fornecido, respectivamente. Uma expressão no formato <code>[de;para]</code> pode ser usada para selecionar usando um intervalo de valores.</p>
+</dd>
+<dt>selecione por valor</dt>
+<dd>Além de definir critérios de filtro usando um padrão de pesquisa, você também pode escolher manualmente em uma lista de valores (para o atributo escolhido) tirada do conjunto de imagens correspondentes no momento. Fazer essa seleção preencherá automaticamente o campo &ldquo;padrão de pesquisa&rdquo;.</dd>
+<dd>
+<p>A caixa abaixo do <em>padrão de pesquisa</em> listará os valores para o atributo selecionado que estão presentes nas imagens selecionadas no momento. Esta lista é continuamente atualizada conforme você digita. Você também pode escolher um critério de classificação percorrendo a lista e clicando duas vezes.</p>
+</dd>
+<dd>
+<p>Se você ativar o modo de clique único (consulte <a href="../../../preferences-settings/lighttable.md">preferências&gt; mesa de luz</a>), você pode selecionar com um único clique em vez de duplo clique. Este modo também permite que você selecione uma faixa de valores com o mouse. Isso só funciona para atributos numéricos e de data e hora.</p>
+</dd>
+</dl>
+<h2 id="combinando-vários-filtros"><a href="#combinando-v%c3%a1rios-filtros">🔗</a>combinando vários filtros</h2>
+<p>Você pode combinar vários filtros para criar coleções mais complexas de imagens usando uma série de regras. Uma regra é uma combinação de critérios de filtro junto com uma operação lógica que define como esses critérios são combinados com quaisquer regras anteriores.</p>
+<p>Clique no botão 
+
+
+
+
+
+
+
+
+  
+    
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+<a href="/dtdocs/module-reference/utility-modules/shared/collections/collect-expander.png"><img src="/dtdocs/module-reference/utility-modules/shared/collections/collect-expander.png" alt="collect-expander-icon"  class="icon"    /></a>
+
+ (à direita do campo de pesquisa) para abrir um menu com as seguintes opções:</p>
+<dl>
+<dt>limpar esta regra</dt>
+<dd>Remova a regra atual ou redefina-a se esta for a única regra definida.</dd>
+<dt>restringir a pesquisa</dt>
+<dd>Adicione uma nova regra, que é combinada com a(s) regra(s) anterior(es) em uma operação lógica AND. Uma imagem só é retida como parte da coleção se também atender aos novos critérios.</dd>
+<dt>adicione mais imagens</dt>
+<dd>Adiciona uma nova regra, que é combinada com a(s) regra(s) anterior(es) em uma operação OU lógica. Imagens que atendem aos novos critérios são adicionadas à coleção.</dd>
+<dt>excluir imagens</dt>
+<dd>Adicione uma nova regra, que é combinada com a(s) regra(s) anterior(es) em uma operação EXCETO lógica. As imagens que atendem aos novos critérios são removidas da coleção.</dd>
+</dl>
+<p>Os operadores lógicos que definem como as regras são combinadas são indicados com ícones à direita de cada regra adicionada: E pelo símbolo 
+
+
+
+
+
+
+
+
+  
+    
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+<a href="/dtdocs/module-reference/utility-modules/shared/collections/collect-and.png"><img src="/dtdocs/module-reference/utility-modules/shared/collections/collect-and.png" alt="collect-and-icon"  class="icon"    /></a>
+
+, OU pelo símbolo 
+
+
+
+
+
+
+
+
+  
+    
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+<a href="/dtdocs/module-reference/utility-modules/shared/collections/collect-or.png"><img src="/dtdocs/module-reference/utility-modules/shared/collections/collect-or.png" alt="collect-or-icon"  class="icon"    /></a>
+
+, e EXCETO pelo símbolo 
+
+
+
+
+
+
+
+
+  
+    
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+<a href="/dtdocs/module-reference/utility-modules/shared/collections/collect-except.png"><img src="/dtdocs/module-reference/utility-modules/shared/collections/collect-except.png" alt="collect-except-icon"  class="icon"    /></a>
+
+. Clique em qualquer um desses ícones para alterar a operação lógica dessa regra.</p>
+<h2 id="atualizando-o-caminho-da-pasta-de-imagens-movidas"><a href="#atualizando-o-caminho-da-pasta-de-imagens-movidas">🔗</a>atualizando o caminho da pasta de imagens movidas</h2>
+<p>Embora seja melhor não mexer nos arquivos importados em segundo plano no darktable, este módulo pode ajudá-lo a se recuperar de situações em que você moveu ou renomeou pastas de imagens após importá-las. O módulo de coleções tem um recurso que permite atualizar o banco de dados da biblioteca do darktable com o novo local da pasta. O processo é como se segue:</p>
+<ol>
+<li>
+<p>Defina a caixa de seleção <em>image attribute</em> para &ldquo;pasta&rdquo; ou &ldquo;rolo de filme&rdquo;.</p>
+</li>
+<li>
+<p>O rolo de filme original ou nome da pasta será exibido com formatação <del>tachado</del> para enfatizar que não pode ser localizado.</p>
+</li>
+<li>
+<p>Right-click on the folder or film roll name, select “search filmroll&hellip;”, and then select the new location of the folder.</p>
+</li>
+</ol>
+<h2 id="preferências"><a href="#prefer%c3%aancias">🔗</a>preferências</h2>
+<p>A opção &ldquo;preferências&hellip;&rdquo; no menu de predefinições permite ajustar o comportamento do módulo de coleções da seguinte forma:</p>
+<dl>
+<dt>não defina a entrada &lsquo;não categorizada&rsquo; para as etiquetas</dt>
+<dd>Não defina a categoria &lsquo;não categorizado&rsquo; para etiquetas que não têm filhos (padrão desativado).</dd>
+<dt>sensibilidade de caixa alta das etiquetas</dt>
+<dd>Defina se as etiquetas devem ser sensíveis à maiúsculas ou não - sem a extensão ICU <code>sqlite</code> isso só se aplicará às 26 letras latinas (padrão insensível).</dd>
+<dt>número de níveis de pasta para mostrar nas listas</dt>
+<dd>O número de níveis de pasta para mostrar nos nomes dos rolos de filme, começando da direita (padrão 1).</dd>
+<dt>classificar rolos de filme por</dt>
+<dd>Classifique os rolos de filme por &ldquo;pasta&rdquo; (caminho) ou &ldquo;id&rdquo; (aproximadamente equivalente à data em que os rolos de filme foram importados pela primeira vez) (&ldquo;id&rdquo; padrão).</dd>
+<dt>classificar coleções em ordem decrescente</dt>
+<dd>Classifique as seguintes coleções em ordem decrescente: &ldquo;rolo de filme&rdquo; (quando classificado por pasta), &ldquo;pasta&rdquo;, data/hora (por exemplo, data/hora da tomada) (padrão ativado)</dd>
+</dl>
+
+
+    
+    <h3>Translations</h3>
+    <ul>
+        
+        <li><a href="/dtdocs/module-reference/utility-modules/shared/collections/">
+            English: collections
+        </a></li>
+        
+        <li><a href="/dtdocs/fr-fr/module-reference/utility-modules/shared/collections/">
+            Français: collections
+        </a></li>
+        
+        <li><a href="/dtdocs/de/module-reference/utility-modules/shared/collections/">
+            German: Sammlungen
+        </a></li>
+        
+        <li><a href="/dtdocs/es/module-reference/utility-modules/shared/collections/">
+            Espanol: colecciones
+        </a></li>
+        
+        <li><a href="/dtdocs/it/module-reference/utility-modules/shared/collections/">
+            Italian: raccolte
+        </a></li>
+        
+        <li><a href="/dtdocs/uk/module-reference/utility-modules/shared/collections/">
+            Ukrainian: колекції
+        </a></li>
+        
+    </ul>
+    
+</article>
+
+<div class="prev-next row">
+    <div class="col-6">
+    
+	<a href="/dtdocs/pt-br/special-topics/translating/" class="next">&lt; traduzindo dtdocs</a>
+	
+    </div>
+    <div class="col-6">
+    
+    </div>
+</div>
+
+
+
+      </div>
+	    </div>
+
+            
+
+        </div>
+
+
+    </body>
+</html>
+
+<script>
+(function($) {
+  
+
+  $.fn.scrollToMiddle = function(options) {
+    var settings = $.extend({
+        duration: 0
+    }, options );
+
+    return this.each(function() {
+      var $el = $(this);
+      var elOffset = $el.offset().top;
+      var elHeight = $el.height();
+      var windowHeight = $(window).height();
+      var offset;
+      if (elHeight < windowHeight) {
+        offset = elOffset - ((windowHeight / 2) - (elHeight / 2));
+      }
+      else {
+        offset = elOffset;
+      }
+      $('.navigation').scrollTop(offset);
+    });
+  };
+}(jQuery));
+
+$('.navigation').css('opacity', '0');
+ $(document).ready(function(){
+     $('.parent ul').hide();
+     $('.navigation').css('opacity', 1.0);
+     $('.active').parents('ul').show();
+     $('.active').siblings('ul').show();
+     $('.active').children('i.toggle').removeClass("fa-plus-squre").addClass("fa-minus-square-o");
+     $('.active').parents('li').children('.toggle').removeClass("fa-plus-square").addClass("fa-minus-square-o");
+     $('.active').scrollToMiddle();
+
+     $('.toggle').on('click', function (e) {
+       e.stopPropagation();
+       $(this).siblings('ul').slideToggle();
+
+       if($(this).hasClass("fa-plus-square")) {
+           $(this).addClass("fa-minus-square-o");
+           $(this).removeClass("fa-plus-square");
+       }
+       else {
+           $(this).addClass("fa-plus-square");
+           $(this).removeClass("fa-minus-square-o");
+       }
+     });
+ });
+
+</script>
+

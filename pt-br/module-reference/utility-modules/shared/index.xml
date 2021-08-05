@@ -1,0 +1,106 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>compartilhado on darktable 3.6 user manual</title>
+    <link>https://darktable-org.github.io/dtdocs/pt-br/module-reference/utility-modules/shared/</link>
+    <description>Recent content in compartilhado on darktable 3.6 user manual</description>
+    <generator>Hugo -- gohugo.io</generator><atom:link href="https://darktable-org.github.io/dtdocs/pt-br/module-reference/utility-modules/shared/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>coleções</title>
+      <link>https://darktable-org.github.io/dtdocs/pt-br/module-reference/utility-modules/shared/collections/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      
+      <guid>https://darktable-org.github.io/dtdocs/pt-br/module-reference/utility-modules/shared/collections/</guid>
+      <description>Filtre as imagens mostradas na visualização da mesa de luz e no painel da tira de filme usando atributos de imagem. Este conjunto de imagens filtradas é conhecido como coleção.
+Importing images into darktable stores information about them (filename, path, Exif data, data from XMP sidecar files etc.) in darktable&amp;rsquo;s library database. A collection may be defined by applying filtering rules to these attributes, thus creating a subset of images to display in the lighttable view and the filmstrip module.</description>
+    </item>
+    
+    <item>
+      <title>coleções usadas recentemente</title>
+      <link>https://darktable-org.github.io/dtdocs/pt-br/module-reference/utility-modules/shared/recent-collections/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      
+      <guid>https://darktable-org.github.io/dtdocs/pt-br/module-reference/utility-modules/shared/recent-collections/</guid>
+      <description>Exibe uma lista de coleções usadas recentemente gerada pelo módulo [coleções] (./collections.md).
+Clique em uma entrada para reabrir a coleção selecionada. Isso também atualiza o módulo de coleções com os critérios e regras de filtro apropriados.</description>
+    </item>
+    
+    <item>
+      <title>editor de metadados</title>
+      <link>https://darktable-org.github.io/dtdocs/pt-br/module-reference/utility-modules/shared/metadata-editor/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      
+      <guid>https://darktable-org.github.io/dtdocs/pt-br/module-reference/utility-modules/shared/metadata-editor/</guid>
+      <description>Edite os metadados das imagens selecionadas.
+Metadados são textos em formato livre (título, descrição, criador, editor, direitos, etc.) que descrevem suas imagens.
+🔗controles de módulo  campos de entrada de metadados Um campo separado é exibido para cada item de metadados. Segure Ctrl enquanto rola com o mouse para aumentar a altura de um campo. Pressione Ctrl + Enter para inserir uma nova linha. Pressione Enter para aplicar qualquer texto inserido no campo de metadados atual às imagens selecionadas.</description>
+    </item>
+    
+    <item>
+      <title>etiquetagem</title>
+      <link>https://darktable-org.github.io/dtdocs/pt-br/module-reference/utility-modules/shared/tagging/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      
+      <guid>https://darktable-org.github.io/dtdocs/pt-br/module-reference/utility-modules/shared/tagging/</guid>
+      <description>Gerenciar etiquetas anexadas às imagens.
+As etiquetas fornecem um meio de adicionar informações às imagens usando um dicionário de palavras-chave. Você também pode gerenciar as etiquetas como uma árvore hierárquica, o que pode ser útil quando aumenta a sua quantidade.
+As etiquetas são armazenadas fisicamente em arquivos auxiliares XMP, bem como no banco de dados da biblioteca do darktable e podem ser incluídos em imagens exportadas.
+🔗definições As seguintes definições assumem que você configurou uma única etiqueta chamada &amp;ldquo;locais|França|Nord|Lille&amp;rdquo;.</description>
+    </item>
+    
+    <item>
+      <title>exportar</title>
+      <link>https://darktable-org.github.io/dtdocs/pt-br/module-reference/utility-modules/shared/export/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      
+      <guid>https://darktable-org.github.io/dtdocs/pt-br/module-reference/utility-modules/shared/export/</guid>
+      <description>Exportar imagens selecionadas.
+Quando usado na visualização da sala escura, a imagem editada no momento será exportada se nenhuma outra imagem for selecionada na tira de filme.
+Os arquivos podem ser exportados para um arquivo em disco, e-mail, vários locais de armazenamento online, um álbum da web ou um modelo de livro.
+🔗controles de módulo 🔗opções de armazenamento  local de armazenamento O tipo de local para armazenar as imagens selecionadas.</description>
+    </item>
+    
+    <item>
+      <title>geoetiquetas</title>
+      <link>https://darktable-org.github.io/dtdocs/pt-br/module-reference/utility-modules/shared/geotagging/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      
+      <guid>https://darktable-org.github.io/dtdocs/pt-br/module-reference/utility-modules/shared/geotagging/</guid>
+      <description>Importe e aplique dados de trilha GPX a uma seleção de imagens.
+Este módulo é comum à [mesa de luz] (../../../ lighttable / _index.md) e ao [mapa] (../../../ map / _index.md). A visualização do mapa oferece um modo aprimorado que permite que você visualize a posição das imagens ao longo das trilhas do GPS enquanto ajusta data, hora e o fuso horário das imagens.
+🔗visão geral do fluxo de trabalho Um receptor GPS calcula sua posição atual com base nas informações que recebe dos satélites e a registra em um arquivo GPX junto com a data e a hora atuais.</description>
+    </item>
+    
+    <item>
+      <title>histograma</title>
+      <link>https://darktable-org.github.io/dtdocs/pt-br/module-reference/utility-modules/shared/histogram/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      
+      <guid>https://darktable-org.github.io/dtdocs/pt-br/module-reference/utility-modules/shared/histogram/</guid>
+      <description>Uma representação gráfica dos níveis de luz da imagem desenvolvida.
+  Mova o mouse sobre o painel para mostrar os botões que permitem o ajuste do display. O botão mais à esquerda alterna o modo entre um histograma &amp;ldquo;comum&amp;rdquo;, um histograma em forma de onda, e um vetoroscópio. O botão seguinte controla como os dados para o modo atual são exibidos. No caso dos histogramas regulares e em formato de ondas, os três quadrados coloridos mais à direita são alternadores que habilitam ou desabilitam a exibição dos canais de cor vermelha, verde e azul.</description>
+    </item>
+    
+    <item>
+      <title>informações da imagem</title>
+      <link>https://darktable-org.github.io/dtdocs/pt-br/module-reference/utility-modules/shared/image-information/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      
+      <guid>https://darktable-org.github.io/dtdocs/pt-br/module-reference/utility-modules/shared/image-information/</guid>
+      <description>Exibe informações incorporadas aos dados Exif de uma imagem, bem como vários campos de dados adicionais definidos pelo darktable.
+Ao passar o mouse sobre as miniaturas das imagens, os dados exibidos são atualizados automaticamente para mostrar informações sobre a imagem atualmente sob o cursor do mouse.
+Quando várias imagens são selecionadas e o foco não está em uma única imagem, o módulo exibe apenas as informações que são iguais para todas as imagens.</description>
+    </item>
+    
+    <item>
+      <title>tira de filme</title>
+      <link>https://darktable-org.github.io/dtdocs/pt-br/module-reference/utility-modules/shared/filmstrip/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      
+      <guid>https://darktable-org.github.io/dtdocs/pt-br/module-reference/utility-modules/shared/filmstrip/</guid>
+      <description>A tira de filme pode ser usada para alternar rapidamente entre as imagens em qualquer visualização da mesa escura. As imagens mostradas são iguais às exibidas na visualização da mesa de luz e são definidas pela coleção atualmente selecionada.
+  A tira de filme pode ser ligada e desligada usando o atalho Ctrl + F. A altura do painel da tira de filme pode ser alterada clicando e arrastando sua borda superior.</description>
+    </item>
+    
+  </channel>
+</rss>

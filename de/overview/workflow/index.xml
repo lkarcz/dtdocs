@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Grundlegender Arbeitsablauf on darktable 3.6 user manual</title>
+    <link>https://darktable-org.github.io/dtdocs/de/overview/workflow/</link>
+    <description>Recent content in Grundlegender Arbeitsablauf on darktable 3.6 user manual</description>
+    <generator>Hugo -- gohugo.io</generator><atom:link href="https://darktable-org.github.io/dtdocs/de/overview/workflow/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Importiere, Bewerte und Tagge Bilder</title>
+      <link>https://darktable-org.github.io/dtdocs/de/overview/workflow/import-rate-tag/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      
+      <guid>https://darktable-org.github.io/dtdocs/de/overview/workflow/import-rate-tag/</guid>
+      <description>Um mit darktable mit bearbeiten zu beginnen, müssen Sie zunächst Bilder importieren. Das wird Eingänge in der Datenbank von darktable schaffen, so bist du immer auf dem Laufenden. Es gibt zwei hauptsächliche Methoden für den Import von Bildern:
+ Füge Bilder zur Library hinzu Du kannst Bilder zur Library hinzufügen, ohne diese zu kopieren oder in deinem Filesystem zu bewegen mit dem Knopf &amp;ldquo;füge zur Library hinzu&amp;rdquo; im Import-Modul. Wenn Bilder hinzugefügt werden wird darktable den Inhalt der internen Metadaten und irgendwelche XMP-Dateien analysieren.</description>
+    </item>
+    
+    <item>
+      <title>Bearbeitung eines Bildes: Übersicht des Arbeitsablaufes</title>
+      <link>https://darktable-org.github.io/dtdocs/de/overview/workflow/edit-overview/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      
+      <guid>https://darktable-org.github.io/dtdocs/de/overview/workflow/edit-overview/</guid>
+      <description>In diesem Abschnitt werden die grundlegenden Schritte der Bildentwicklung in der Ansicht Dunkelkammer, wo es ein Arsenal von Modulen gibt, die es dir erlauben deine kreativen Ziele zu erreichen.
+Um zu beginnen, öffne ein Bild in der Dunkelkammer mit Doppelklick mit der linken Maustaste auf das entsprechendes Vorschaubild in der Ansicht Leuchttisch.
+Jede Änderung während der Entwicklung eines Bildes wird im Verlauf aufgeführt. Der Verlauf wird in einer Datenbank und in einer XMP-Datei für das jeweilige Bild gespeichert.</description>
+    </item>
+    
+    <item>
+      <title>Bearbeitung eines Bildes: Arbeitsablauf auf Aufnahme bezogen</title>
+      <link>https://darktable-org.github.io/dtdocs/de/overview/workflow/edit-scene-referred/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      
+      <guid>https://darktable-org.github.io/dtdocs/de/overview/workflow/edit-scene-referred/</guid>
+      <description>Der auf Aufnahme bezogen Arbeitsablauf geht davon aus das Meiste an Bildbearbeitung im linearen auf Aufnahme bezogenen Teil der Pixelpipe zu erledigen. Das hilft die Artefakte und Farbveränderungen, die bei nicht linearen Pixelwerten auftreten können und, durch das Entkoppeln des Bildbearbeitungs-Prozesses von den Eigenschaften eines spezifischen Bildschirmes, wird es leichter dein Werk später an neue Displaymedien zu adaptieren, z.B. Displays mit HDR-Anzeigen.
+Der auf Aufnahme bezogene Arbeitsablauf ist jetzt der empfohlene Weg darktable zu nutzen und als solches gibt dieser Abschnitt einen umfassenderen Überblick als der nächste Abschnitt über den Arbeitsablauf auf Anzeige bezogen.</description>
+    </item>
+    
+    <item>
+      <title>Bearbeitung eines Bildes mit dem Arbeitsablauf auf Anzeige bezogen</title>
+      <link>https://darktable-org.github.io/dtdocs/de/overview/workflow/edit-display-referred/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      
+      <guid>https://darktable-org.github.io/dtdocs/de/overview/workflow/edit-display-referred/</guid>
+      <description>Dies ist ein veralteter Modus, der beibehalten wird, um die Rückwärtskompatibilität zu älteren Versionen von darktable zu gewährleisten und es erlaubt dem Nutzer mit dem früheren Arbeitsablauf weiterzufahren, ohne den neueren Arbeitsablauf auf Aufnahme bezogen nutzen zu müssen. Er wird aber für neue Bearbeitungen nicht empfohlen.
+Der Arbeitsablauf auf Anzeige bezogen geht davon aus, dass die meisten Bilder im nicht linearen auf Anzeige bezogenen Teil der Pixelpipe. Es nutzt standardmäßig das Modul Basiskurve um die Bilder vom linearen auf Aufnahme bezogenen Raum in den auf Anzeige bezogenen Raum zu Tone-Mappen, obwohl auch andere Tonemapping-Werkzeuge (wie das Modul Tonwertkurve) dafür verwendet werden können.</description>
+    </item>
+    
+    <item>
+      <title>Bilder exportieren und Bilder mit Metadaten importieren</title>
+      <link>https://darktable-org.github.io/dtdocs/de/overview/workflow/export-metadata-upload/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      
+      <guid>https://darktable-org.github.io/dtdocs/de/overview/workflow/export-metadata-upload/</guid>
+      <description>Bearbeitungen und Änderungen an einem Bild werden nicht wie bei regulären (Raster) Bildbearbeitungsprogrammen direkt in die Bilddatei geschrieben. darktable ist ein nicht destruktiver Editor, was bedeutet, dass alle Änderungen in der Datenbank von darktable geschrieben werden und das Bild nicht geändert wird. Daher musst du das Bild exportieren, um die Bearbeitungsoptionen fix in eine Ausgabedatei zu schreiben, damit es außerhalb von darktable genutzt werden kann.
+Die Bilder werden mit dem Modul Export exportiert, dieses ist in den Ansichten Leuchttisch und Dunkelkammer zugänglich.</description>
+    </item>
+    
+  </channel>
+</rss>

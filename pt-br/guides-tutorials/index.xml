@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Guias e Tutoriais on darktable 3.6 user manual</title>
+    <link>https://darktable-org.github.io/dtdocs/pt-br/guides-tutorials/</link>
+    <description>Recent content in Guias e Tutoriais on darktable 3.6 user manual</description>
+    <generator>Hugo -- gohugo.io</generator><atom:link href="https://darktable-org.github.io/dtdocs/pt-br/guides-tutorials/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>desenvolver imagens monocromáticas</title>
+      <link>https://darktable-org.github.io/dtdocs/pt-br/guides-tutorials/monochrome/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      
+      <guid>https://darktable-org.github.io/dtdocs/pt-br/guides-tutorials/monochrome/</guid>
+      <description>A fotografia tem uma longa história de produção de imagens monocromáticas, e muitos ainda apreciam este aspecto da fotografia. Embora existam algumas câmeras especializadas/modificadas com sensores genuinamente monocromáticos, a maioria ainda faz uso de câmeras comuns para capturar imagens coloridas e transformá-las em imagens monocromáticas durante o pós-processamento.
+There are two main approaches to this conversion:
+  Uma abordagem física, pela qual tentamos simular como uma emulsão fotográfica baseada em prata reagiria à luz capturada no local.</description>
+    </item>
+    
+    <item>
+      <title>outros recursos</title>
+      <link>https://darktable-org.github.io/dtdocs/pt-br/guides-tutorials/other-resources/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      
+      <guid>https://darktable-org.github.io/dtdocs/pt-br/guides-tutorials/other-resources/</guid>
+      <description>Os locais oficiais para obter informações sobre o darktable são os seguintes:
+  darktable.org
+  Wiki do GitHub
+  Os artigos a seguir fornecem algumas informações úteis sobre o fluxo de trabalho relativo à cena do darktable:
+  darktable 3.0 para iniciantes em 3 módulos
+  darktable 3.0 para iniciantes &amp;ndash; edição hardcore
+  darktable 3.0: RGB ou Lab? Quais módulos? Ajuda!
+  FAQ do filmic do darktable</description>
+    </item>
+    
+  </channel>
+</rss>

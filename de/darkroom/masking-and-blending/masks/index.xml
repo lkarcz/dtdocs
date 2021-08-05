@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Masken on darktable 3.6 user manual</title>
+    <link>https://darktable-org.github.io/dtdocs/de/darkroom/masking-and-blending/masks/</link>
+    <description>Recent content in Masken on darktable 3.6 user manual</description>
+    <generator>Hugo -- gohugo.io</generator><atom:link href="https://darktable-org.github.io/dtdocs/de/darkroom/masking-and-blending/masks/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Übersicht</title>
+      <link>https://darktable-org.github.io/dtdocs/de/darkroom/masking-and-blending/masks/overview/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      
+      <guid>https://darktable-org.github.io/dtdocs/de/darkroom/masking-and-blending/masks/overview/</guid>
+      <description>Masken erlauben es dir den Effekt eines Moduls zu begrenzen, sodass es nur an bestimmte Teile des Bildes angewendet wird.
+Eine Maske kann als Grauskala-Bild angesehen werden, bei der jedes Pixel einen Wert zwischen 0 und 1.0 (oder 0 % und 100 %) hat. Dieser Wert ist die Deckkraft wird gebraucht, um zu bestimmen, wie viel ein Modul jedes Pixel beeinflusst
+Die folgenden Abschnitte zeigen, wie Masken in darktable konstruiert werden.</description>
+    </item>
+    
+    <item>
+      <title>Gezeichnete Masken</title>
+      <link>https://darktable-org.github.io/dtdocs/de/darkroom/masking-and-blending/masks/drawn/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      
+      <guid>https://darktable-org.github.io/dtdocs/de/darkroom/masking-and-blending/masks/drawn/</guid>
+      <description>Mit der Möglichkeit der gezeichneten Maske kannst du eine Maske direkt auf die Bildoberfläche konstruieren. Formen können alleine oder in Kombination gebraucht werden. Wenn eine Form einmal auf ein Bild gezeichnet ist, kann diese angepasst, entfernt oder in anderen Modulen wieder gebraucht werden.
+Formen werden intern als Vektoren gespeichert und werden mit der erforderlichen Auflösung in Prozess der Pixelpipe gerendert. Formen werden im Koordinatensystem des originalen Bildes ausgedrückt und mit dem Rest des Bildes transformiert mit einem aktiven Verzerrungsmodul in der Pipe z.</description>
+    </item>
+    
+    <item>
+      <title>Parametrische Masken</title>
+      <link>https://darktable-org.github.io/dtdocs/de/darkroom/masking-and-blending/masks/parametric/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      
+      <guid>https://darktable-org.github.io/dtdocs/de/darkroom/masking-and-blending/masks/parametric/</guid>
+      <description>Die parametrische Maskenfunktion bietet eine feinkörnige, selektive Kontrolle darüber, wie einzelne Pixel gemischt werden. Dies geschieht durch die automatische Generierung einer Zwischenmaske aus benutzerdefinierten Parametern. Diese Parameter sind Farbkoordinaten und nicht die geometrischen Koordinaten, die in gezeichneten Masken verwendet werden.
+Für jeden Datenkanal eines Moduls (z.B. Lab, RGB) und zusätzlich für mehrere virtuelle Datenkanäle (z. B. Farbton, Sättigung) kann der Anwender eine Funktion der Deckkraft pro Kanal aufbauen. Abhängig vom Pixelwert für diesen Datenkanal bestimmt diese Funktion einen Misch-Faktor zwischen 0 und 1 (oder 100 %) für dieses Pixel.</description>
+    </item>
+    
+    <item>
+      <title>Kombinieren von gezeichneten und parametrischen Masken</title>
+      <link>https://darktable-org.github.io/dtdocs/de/darkroom/masking-and-blending/masks/drawn-and-parametric/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      
+      <guid>https://darktable-org.github.io/dtdocs/de/darkroom/masking-and-blending/masks/drawn-and-parametric/</guid>
+      <description>Gezeichnete und parametrische Masken können kombiniert werden und als eine Einzelmaske auf Bilder angewendet werden.
+Es gibt zwei Hauptelemente, die das Zusammensetzen einzelner Masken steuern: die Polarität jeder einzelnen Maske, (definiert durch die Plus- oder Minustaste), und die Einstellung in der Auswahlbox „kombinierte Masken“.
+Die Auswahlbox &amp;ldquo;kombiniere Masken&amp;rdquo; enthält die folgenden Optionen, die definiert, wie die gezeichnete und die parametrische Maske kombiniert werden:
+ Exklusiv Eine unkomplizierte Methode der Kombination von Masken, exklusiv Modus multipliziert die individuellen Pixelwerte von jeder der Komponenten der Maske.</description>
+    </item>
+    
+    <item>
+      <title>Masken Verfeinerung &amp; zusätzliche Kontrollen</title>
+      <link>https://darktable-org.github.io/dtdocs/de/darkroom/masking-and-blending/masks/refinement-controls/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      
+      <guid>https://darktable-org.github.io/dtdocs/de/darkroom/masking-and-blending/masks/refinement-controls/</guid>
+      <description>Wenn eine parametrische oder gezeichnete Maske aktiv ist, werden mehrere zusätzliche Schieber angezeigt, um die Maske zusätzlich zu verfeinern.
+ Schwellenwert Details Diese Einstellung erlaubt es dir die Deckkraft der Maske basierend der Anzahl der Details im Bild einzustellen. Nutze diesen Schieber um entweder Flächen mit vielen Details (positive Werte) oder Flächen, die flach und wenige Details haben (negative Werte). Der Standard (null) belässt effektiv Detail-Verfeinerung. Dies ist meistens nützlich um Schärfe und Unschärfe zu verleihen, die nicht-fokussierte Teile (Bokeh) ignoriert oder um nur unscharfe Teile zu schärfen, und so ein Überschärfen gut fokussierter Teile zu verhindern.</description>
+    </item>
+    
+    <item>
+      <title>Raster Masken</title>
+      <link>https://darktable-org.github.io/dtdocs/de/darkroom/masking-and-blending/masks/raster/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      
+      <guid>https://darktable-org.github.io/dtdocs/de/darkroom/masking-and-blending/masks/raster/</guid>
+      <description>Wie in den vorgängigen abschnitten beschrieben ist die endgültige Ausgabe der Maske eines Moduls (der kombinierte Effekt einer gezeichneten und parametrischen Maske) ist ein Grau-Skalen-Rasterbild, das den Umfang repräsentiert, an welchen das der Effekt des Moduls an alle Pixel angewendet werden soll. Dieses Raster-Bild wird intern gespeichert für aktive Module und kann nachträglich für andere Module in der Pixelpipe wieder verwendet werden.
+Wie mit jeder Maske, wenn der Deckkraft-Wert für ein Pixel in einer Rastermaske null ist, wird die Eingabe in dieses Modul an die Ausgabe ohne Änderung weitergegeben.</description>
+    </item>
+    
+  </channel>
+</rss>

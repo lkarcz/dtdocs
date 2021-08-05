@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Mapa on darktable 3.6 user manual</title>
+    <link>https://darktable-org.github.io/dtdocs/es/map/</link>
+    <description>Recent content in Mapa on darktable 3.6 user manual</description>
+    <generator>Hugo -- gohugo.io</generator><atom:link href="https://darktable-org.github.io/dtdocs/es/map/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Resumen</title>
+      <link>https://darktable-org.github.io/dtdocs/es/map/overview/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      
+      <guid>https://darktable-org.github.io/dtdocs/es/map/overview/</guid>
+      <description>La vista de mapa le permite ver dónde se tomaron sus imágenes geoetiquetadas y agregar información de ubicación a las imágenes no geoetiquetadas.
+La vista de mapa muestra un mapa del mundo con las imágenes de la colección actual ancladas a su ubicación geoetiquetada (si está disponible). Esto requiere que las imágenes estén etiquetadas con información de ubicación. Algunas cámaras más nuevas, incluidos los teléfonos inteligentes, ya están equipadas con receptores GPS.</description>
+    </item>
+    
+    <item>
+      <title>diseño de la vista de mapa</title>
+      <link>https://darktable-org.github.io/dtdocs/es/map/map-view-layout/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      
+      <guid>https://darktable-org.github.io/dtdocs/es/map/map-view-layout/</guid>
+      <description>🔗panel izquierdo Estos módulos son idénticos a la vista de la mesa de luz. De arriba a abajo:
+ colecciones Filtra la lista de imágenes que se muestran en la vista de mapa. colecciones usadas recientemente Vea colecciones de imágenes usadas recientemente. información de imagen Muestra la información de imagen.  🔗panel derecho Aquí puede encontrar los módulos específicos de la vista de mapa. De arriba a abajo:
+ buscar ubicación Busca un lugar en el mapa.</description>
+    </item>
+    
+  </channel>
+</rss>

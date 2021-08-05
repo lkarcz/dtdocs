@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Темна кімната on darktable 3.6 user manual</title>
+    <link>https://darktable-org.github.io/dtdocs/uk/darkroom/</link>
+    <description>Recent content in Темна кімната on darktable 3.6 user manual</description>
+    <generator>Hugo -- gohugo.io</generator><atom:link href="https://darktable-org.github.io/dtdocs/uk/darkroom/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>огляд</title>
+      <link>https://darktable-org.github.io/dtdocs/uk/darkroom/overview/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      
+      <guid>https://darktable-org.github.io/dtdocs/uk/darkroom/overview/</guid>
+      <description>Режим темної кімнати &amp;ndash; це місце, де ви обробляєте свої зображення. Центральна панель містить зображення, яке наразі редагується.
+🔗масштабування Клік середньою клавішею миші на центральній панелі перемикає між масштабами &amp;ldquo;умістити на екрані&amp;rdquo;, 1:1 та 2:1.
+Крім того, ви можете масштабувати між 1:1 та &amp;ldquo;умістити на екрані&amp;rdquo;, прокручуючи мишу. Прокручуйте, утримуючи клавішу Ctrl, щоб збільшити діапазон масштабування від 2:1 до 1:10.</description>
+    </item>
+    
+    <item>
+      <title>розкладка режиму темної кімнати</title>
+      <link>https://darktable-org.github.io/dtdocs/uk/darkroom/darkroom-view-layout/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      
+      <guid>https://darktable-org.github.io/dtdocs/uk/darkroom/darkroom-view-layout/</guid>
+      <description>🔗ліва панель Зверху вниз:
+ навігація Переміщення в центральної панелі та її масштабування. миттєві знімки Робіть та переглядайте миттєві знімки певного стану редагування для порівняння з поточним редагуванням. менеджер дублікатів Перегляд дублікатів і керування ними. піпетка кольору Вибір та відображення інформації про колір, взятий з частин зображення. теги Керування тегами. інформація про зображення Відображення інформації про поточне зображення. менеджер масок Перегляд та редагування намальованих фігур. експортувати Експорт вибраних зображень до локальних файлів або зовнішніх сервісів.</description>
+    </item>
+    
+  </channel>
+</rss>

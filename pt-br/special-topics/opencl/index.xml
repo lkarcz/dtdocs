@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>opencl on darktable 3.6 user manual</title>
+    <link>https://darktable-org.github.io/dtdocs/pt-br/special-topics/opencl/</link>
+    <description>Recent content in opencl on darktable 3.6 user manual</description>
+    <generator>Hugo -- gohugo.io</generator><atom:link href="https://darktable-org.github.io/dtdocs/pt-br/special-topics/opencl/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>ativando opencl no darktable</title>
+      <link>https://darktable-org.github.io/dtdocs/pt-br/special-topics/opencl/activate-opencl/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      
+      <guid>https://darktable-org.github.io/dtdocs/pt-br/special-topics/opencl/activate-opencl/</guid>
+      <description>O uso do OpenCL no darktable requer que seu PC esteja equipado com uma placa gráfica adequada e que tenha as bibliotecas necessárias instaladas. A maioria das placas gráficas modernas da NVIDIA e AMD vem com suporte total para OpenCL. O compilador OpenCL normalmente é enviado como parte do driver gráfico proprietário e é usado como uma biblioteca dinâmica chamada libOpenCL.so. Esta biblioteca deve estar em uma pasta onde possa ser encontrada pelo vinculador dinâmico do seu sistema.</description>
+    </item>
+    
+    <item>
+      <title>configurar opencl</title>
+      <link>https://darktable-org.github.io/dtdocs/pt-br/special-topics/opencl/setting-up/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      
+      <guid>https://darktable-org.github.io/dtdocs/pt-br/special-topics/opencl/setting-up/</guid>
+      <description>A enorme diversidade de sistemas e as diferenças marcantes entre os fornecedores do OpenCL e as versões do driver tornam impossível dar uma visão geral abrangente de como configurar o OpenCL. Podemos dar apenas um exemplo, neste caso, para a versão 331.89 do driver NVIDIA no Ubuntu 14.04. Esperamos que isso sirva como uma introdução básica e ajude você a resolver quaisquer problemas específicos de sua configuração.
+O princípio do fluxo da função OpenCL se dá dessa forma:</description>
+    </item>
+    
+    <item>
+      <title>possíveis problemas e soluções</title>
+      <link>https://darktable-org.github.io/dtdocs/pt-br/special-topics/opencl/problems-solutions/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      
+      <guid>https://darktable-org.github.io/dtdocs/pt-br/special-topics/opencl/problems-solutions/</guid>
+      <description>o darktable detectará erros de tempo de execução OpenCL automaticamente. Ao detectar um erro, ele irá reprocessar tudo na CPU. Embora isso retarde o processamento, não deve afetar o resultado final.
+Pode haver vários motivos para o OpenCL falhar durante a fase de inicialização. OpenCL depende dos requisitos de hardware e da presença de certos drivers e bibliotecas. Além disso, todos eles devem se ajustar em termos de fabricante, modelo e número de revisão.</description>
+    </item>
+    
+    <item>
+      <title>dispositivos amd/ati</title>
+      <link>https://darktable-org.github.io/dtdocs/pt-br/special-topics/opencl/amd-ati/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      
+      <guid>https://darktable-org.github.io/dtdocs/pt-br/special-topics/opencl/amd-ati/</guid>
+      <description>Embora os dispositivos NVIDIA e a maioria dos dispositivos AMD/ATI modernos geralmente sejam executados fora da caixa, há mais a fazer para as placas de vídeo AMD/ATI mais antigas, ou seja, aquelas anteriores à série HD7xxx. Isso começa com o fato de que esses dispositivos reportarão apenas parte da memória total da GPU para o darktable. Para um dispositivo de 1 GB, isso normalmente equivale a apenas 512 MB, um valor que o darktable em sua configuração padrão recusará como insuficiente.</description>
+    </item>
+    
+    <item>
+      <title>opencl ainda não funciona para mim</title>
+      <link>https://darktable-org.github.io/dtdocs/pt-br/special-topics/opencl/still-doesnt-work/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      
+      <guid>https://darktable-org.github.io/dtdocs/pt-br/special-topics/opencl/still-doesnt-work/</guid>
+      <description>Como foi mencionado, os sistemas OpenCL vêm com uma grande variedade de configurações: diferentes fabricantes e modelos de GPU, quantidades variáveis de memória de GPU, drivers diferentes, distribuições diferentes, etc..
+Muitos dos problemas só aparecerão com combinações muito específicas desses fatores. Como os desenvolvedores do darktable só têm acesso a uma pequena fração dessas variações, entenda que talvez não possamos resolver seu problema específico. Não há muito que possamos fazer se não formos capazes de reproduzir o seu problema.</description>
+    </item>
+    
+  </channel>
+</rss>

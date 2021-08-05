@@ -1,0 +1,558 @@
+<!doctype html>
+<html lang="pt-br">
+    <head>
+      <meta charset="utf-8">
+<meta http-equiv="x-ua-compatible" content="ie=edge">
+<title>darktable 3.6 user manual - desenvolver imagens monocromáticas</title>
+<meta name="description" content="">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+
+
+
+
+
+
+
+      <link rel="stylesheet" href="/dtdocs/css/style.min.0b9ee61b5ab5faa3c51fd0bbc0aea89a51f75f4945f6e6be8bea2f0095b74633.css">
+      
+
+<script src="/dtdocs/js/jquery.js"></script>
+<script src="/dtdocs/js/popper.js" type="module"></script>
+<script src="/dtdocs/js/bootstrap.js"></script>
+<script src="/dtdocs/js/lunr.js"></script>
+<script src="/dtdocs/js/app.js"></script>
+
+
+    </head>
+    <body>
+        
+
+        <header class="navbar navbar-expand-lg sticky-top  navbar-dark bg-dark">
+   <a class="navbar-brand" href="/dtdocs" rel="home" title="darktable 3.6 user manual">
+	darktable 3.6 user manual
+    </a>
+    <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <div class="collapse navbar-collapse" id="navbarSupportedContent">
+        <ul class="navbar-nav ml-auto">
+	    
+	      <li class="nav-item dropdown" aria-describedby="language-picker-description">
+		   <p class="sr-only" id="language-picker-description"></p>
+		   <a class="nav-link dropdown-toggle" href="#" data-toggle="dropdown" role="button" aria-haspopup="true" aria-expanded="false">
+             <img src="https://darktable-org.github.io/dtdocs//language-icons/icon20x24px-exported-transparent.png" alt="Language Icon" height="20" class="translation-icon"/>
+		     <span>Translations</span>
+		   </a>
+		   <div class="dropdown-menu dropdonw-trans" role="listbox">
+		      <a class="dropdown-item" aria-selected="true" hreflang="pt-br" role="option" lang="pt-br" href="https://darktable-org.github.io/dtdocs/pt-br/guides-tutorials/monochrome/">Portuguese</a>
+		        
+		      <a class="dropdown-item" hreflang="en-us" role="option" lang="en-us" href="https://darktable-org.github.io/dtdocs/guides-tutorials/monochrome/">English</a>
+		    
+		      <a class="dropdown-item" hreflang="de" role="option" lang="de" href="https://darktable-org.github.io/dtdocs/de/guides-tutorials/monochrome/">German</a>
+		    
+		      <a class="dropdown-item" hreflang="es" role="option" lang="es" href="https://darktable-org.github.io/dtdocs/es/guides-tutorials/monochrome/">Espanol</a>
+		    
+		      <a class="dropdown-item" hreflang="uk" role="option" lang="uk" href="https://darktable-org.github.io/dtdocs/uk/guides-tutorials/monochrome/">Ukrainian</a>
+		    
+		   </div>
+	       </li>
+	    
+	</ul>
+        <ul>
+           <form class="form-inline my-2 my-lg-0">
+                <input id="search-input" class="form-control mr-sm-2" type="search" placeholder="Search" autocomplete="off" aria-label="Search">
+           </form>
+        </ul>
+
+
+    </div>
+</header>
+
+<div id="search-results" class="search-results">
+</div>
+
+
+        <div class="container-fluid">
+	    <div class="row">
+		<nav class="navigation col-sm-12 order-sm-12 col-md-3 order-md-1">
+		    <ul>
+   <li class="parent">
+      <i class="fa fa-plus-square toggle"></i>
+   
+
+      <a href="/dtdocs/pt-br/print/" class="">
+          Impressão
+      </a>
+
+   <ul>
+   <li>
+      <i class="no-toggle"></i>
+   
+
+      <a href="/dtdocs/pt-br/print/overview/" class="">
+          visão geral
+      </a>
+
+   </li>
+   
+   <li>
+      <i class="no-toggle"></i>
+   
+
+      <a href="/dtdocs/pt-br/print/print-view-layout/" class="">
+          layout de visualização de impressão
+      </a>
+
+   </li>
+   </ul>
+   </li>
+   
+   <li class="parent">
+      <i class="fa fa-plus-square toggle"></i>
+   
+
+      <a href="/dtdocs/pt-br/lua/" class="">
+          Scripting com Lua
+      </a>
+
+   <ul></ul>
+   </li>
+   
+   <li class="parent">
+      <i class="fa fa-plus-square toggle"></i>
+   
+
+      <a href="/dtdocs/pt-br/guides-tutorials/" class="">
+          Guias e Tutoriais
+      </a>
+
+   <ul>
+   <li>
+      <i class="no-toggle"></i>
+   
+
+      <a href="/dtdocs/pt-br/guides-tutorials/monochrome/" class=" active">
+          desenvolver imagens monocromáticas
+      </a>
+
+   </li>
+   
+   <li>
+      <i class="no-toggle"></i>
+   
+
+      <a href="/dtdocs/pt-br/guides-tutorials/other-resources/" class="">
+          outros recursos
+      </a>
+
+   </li>
+   </ul>
+   </li>
+   
+   <li class="parent">
+      <i class="fa fa-plus-square toggle"></i>
+   
+
+      <a href="/dtdocs/pt-br/darkroom/" class="">
+          Darkrooms
+      </a>
+
+   <ul>
+   <li>
+      <i class="no-toggle"></i>
+   
+
+      <a href="/dtdocs/pt-br/darkroom/processing-modules/module-header/" class="">
+          cabeçalho de módulo
+      </a>
+
+   </li>
+   
+   <li class="parent">
+      <i class="fa fa-plus-square toggle"></i>
+   
+
+      <a href="/dtdocs/pt-br/darkroom/organization/" class="">
+          organização
+      </a>
+
+   <ul>
+   <li>
+      <i class="no-toggle"></i>
+   
+
+      <a href="/dtdocs/pt-br/darkroom/organization/overview/" class="">
+          visão geral
+      </a>
+
+   </li>
+   
+   <li>
+      <i class="no-toggle"></i>
+   
+
+      <a href="/dtdocs/pt-br/darkroom/organization/quick-access-panel/" class="">
+          painel de acesso rápido
+      </a>
+
+   </li>
+   </ul>
+   </li>
+   </ul>
+   </li>
+   
+   <li class="parent">
+      <i class="fa fa-plus-square toggle"></i>
+   
+
+      <a href="/dtdocs/pt-br/module-reference/" class="">
+          Module-references
+      </a>
+
+   <ul>
+   <li>
+      <i class="no-toggle"></i>
+   
+
+      <a href="/dtdocs/pt-br/module-reference/processing-modules/contrast-brightness-saturation/" class="">
+          contraste brilho saturação
+      </a>
+
+   </li>
+   
+   <li>
+      <i class="no-toggle"></i>
+   
+
+      <a href="/dtdocs/pt-br/module-reference/processing-modules/hot-pixels/" class="">
+          pixels quentes
+      </a>
+
+   </li>
+   </ul>
+   </li>
+   
+   <li class="parent">
+      <i class="fa fa-plus-square toggle"></i>
+   
+
+      <a href="/dtdocs/pt-br/special-topics/" class="">
+          Special-topics
+      </a>
+
+   <ul>
+   <li>
+      <i class="no-toggle"></i>
+   
+
+      <a href="/dtdocs/pt-br/special-topics/program-invocation/darktable-generate-cache/" class="">
+          darktable-generate-cache
+      </a>
+
+   </li>
+   
+   <li class="parent">
+      <i class="fa fa-plus-square toggle"></i>
+   
+
+      <a href="/dtdocs/pt-br/special-topics/opencl/" class="">
+          opencl
+      </a>
+
+   <ul>
+   <li>
+      <i class="no-toggle"></i>
+   
+
+      <a href="/dtdocs/pt-br/special-topics/opencl/activate-opencl/" class="">
+          ativando opencl no darktable
+      </a>
+
+   </li>
+   
+   <li>
+      <i class="no-toggle"></i>
+   
+
+      <a href="/dtdocs/pt-br/special-topics/opencl/setting-up/" class="">
+          configurar opencl
+      </a>
+
+   </li>
+   
+   <li>
+      <i class="no-toggle"></i>
+   
+
+      <a href="/dtdocs/pt-br/special-topics/opencl/problems-solutions/" class="">
+          possíveis problemas e soluções
+      </a>
+
+   </li>
+   
+   <li>
+      <i class="no-toggle"></i>
+   
+
+      <a href="/dtdocs/pt-br/special-topics/opencl/amd-ati/" class="">
+          dispositivos amd/ati
+      </a>
+
+   </li>
+   
+   <li>
+      <i class="no-toggle"></i>
+   
+
+      <a href="/dtdocs/pt-br/special-topics/opencl/still-doesnt-work/" class="">
+          opencl ainda não funciona para mim
+      </a>
+
+   </li>
+   </ul>
+   </li>
+   
+   <li>
+      <i class="no-toggle"></i>
+   
+
+      <a href="/dtdocs/pt-br/special-topics/program-invocation/darktable-cltest/" class="">
+          darktable-cltest
+      </a>
+
+   </li>
+   
+   <li>
+      <i class="no-toggle"></i>
+   
+
+      <a href="/dtdocs/pt-br/special-topics/module-order/" class="">
+          ordem padrão dos módulos
+      </a>
+
+   </li>
+   
+   <li>
+      <i class="no-toggle"></i>
+   
+
+      <a href="/dtdocs/pt-br/special-topics/contributing/" class="">
+          contribuindo para o dtdocs
+      </a>
+
+   </li>
+   
+   <li>
+      <i class="no-toggle"></i>
+   
+
+      <a href="/dtdocs/pt-br/special-topics/translating/" class="">
+          traduzindo dtdocs
+      </a>
+
+   </li>
+   </ul>
+   </li>
+   </ul>
+
+		</nav>
+		<div class="content col-sm-12 order-sm-1 col-md-9 mx-md-auto order-md-12">
+		    
+
+
+
+<div class="crumbs">
+    <span class="crumb">
+	
+
+<a href='/dtdocs/pt-br/'>darktable 3.6 user manual</a> / <a href='/dtdocs/pt-br/guides-tutorials/'>Guias e Tutoriais</a> / desenvolver imagens monocromáticas
+    </span>
+</div>
+
+<div class="prev-next row">
+    <div class="col-6">
+    
+	<a href="/dtdocs/pt-br/guides-tutorials/" class="next">&lt; Guias e Tutoriais</a>
+	
+    </div>
+    <div class="col-6">
+    
+	<a href="/dtdocs/pt-br/guides-tutorials/other-resources/" class="prev">outros recursos &gt;</a>
+	
+    </div>
+</div>
+
+
+<article role="main">
+
+    <h1 class="title">
+        desenvolver imagens monocromáticas
+    </h1>
+
+    
+
+    <p>A fotografia tem uma longa história de produção de imagens monocromáticas, e muitos ainda apreciam este aspecto da fotografia. Embora existam algumas câmeras especializadas/modificadas com sensores genuinamente monocromáticos, a maioria ainda faz uso de câmeras comuns para capturar imagens coloridas e transformá-las em imagens monocromáticas durante o pós-processamento.</p>
+<p>There are two main approaches to this conversion:</p>
+<ul>
+<li>
+<p>Uma <em>abordagem física</em>, pela qual tentamos simular como uma emulsão fotográfica baseada em prata reagiria à luz capturada no local.</p>
+</li>
+<li>
+<p>Uma <em>abordagem perceptual</em>, onde desenvolvemos uma imagem colorida e reduzimos a saturação da cor em um espaço de cor perceptual como o <em>CIE Lab</em>.</p>
+</li>
+</ul>
+<p>Estas abordagens e outras características atreladas a monocromia no darktable são discutidas nas seções a seguir.</p>
+<h1 id="importar-e-sinalizar-imagens-como-monocromáticas"><a href="#importar-e-sinalizar-imagens-como-monocrom%c3%a1ticas">🔗</a>importar e sinalizar imagens como monocromáticas</h1>
+<p>Ao importar uma imagem, existem várias propriedades que podem ser usadas para indicar que a imagem requer um tratamento monocromático:</p>
+<ul>
+<li>
+<p>Se a imagem foi tirada com uma câmera acromática, a imagem será automaticamente sinalizada como monocromática.</p>
+</li>
+<li>
+<p>Quando você captura uma cena da qual deseja produzir uma imagem monocromática, pode ser útil colocar a câmera em um modo criativo &ldquo;preto e branco&rdquo;. Isso permite que você visualize como a cena ficaria monocromática por meio da tela de visualização ao vivo da sua câmera ou do visor eletrônico. A câmera ainda capturará todos os dados coloridos no arquivo raw, mas a imagem de visualização jpeg incorporada será monocromática. Quando você importa essa imagem, a tabela escura pode sinalizar automaticamente a imagem como monocromática com base na imagem de visualização.</p>
+<p>Verificar se a visualização é monocromática retarda o processo de importação, portanto, está desabilitado por padrão. Você pode habilitar este em <a href="../preferences-settings/processing.md">preferências &gt; processamento &gt; detectar pré-visualizações monocromáticas</a></p>
+</li>
+<li>
+<p>Ao processar um arquivo bruto, uma das primeiras etapas é a <a href="../module-reference/processing-modules/demosaic.md"><em>interpolação cromática</em></a> da imagem. Se você definir o <em>método de interpolação cromática</em> para &quot; (monocromático)&quot;, isso descarta as informações de cor durante o processo de interpolação cromática, e o darktable sinalizará a imagem como monocromática.</p>
+<p><strong>Note:</strong> You should only use this for images taken on a camera where the color filter array has been removed.</p>
+</li>
+<li>
+<p>Depois de importar a imagem, você pode sinalizar manualmente uma imagem como monocromática (ou não) usando a aba <em>metadados</em> no módulo [imagens selecionadas] na mesa de luz (../module-reference/utility-modules/lighttable/selected-image.md),</p>
+</li>
+</ul>
+<p>Se algum dos métodos acima resultar em uma imagem sendo sinalizada como monocromática, os módulos do darktable podem usar essas informações para apresentar ao usuário alguns controles de módulo específicos para monocromático e/ou aplicar processamento especial à imagem.</p>
+<p>A etiqueta <code>darktable|mode|monochrome</code> será aplicada automaticamente a todas as imagens sinalizadas como monocromáticas. Se você tiver habilitado qualquer informação de sobreposição permanente em suas miniaturas na mesa de luz, essas imagens serão marcadas com um indicador visual<code> B&amp;W</code> próximo ao arquivo com as informações. Ao aplicar automaticamente essa marca e indicador visual, o darktable facilita a configuração de filtros para selecionar imagens para tratamento monocromático e para ver rapidamente quais imagens na coleção atual estão com a etiqueta <em>monocromática</em>.</p>
+<h1 id="conversão-monocromática"><a href="#convers%c3%a3o-monocrom%c3%a1tica">🔗</a>conversão monocromática</h1>
+<h2 id="abordagem-física"><a href="#abordagem-f%c3%adsica">🔗</a>abordagem física</h2>
+<p>Essa abordagem tende a trabalhar com dados lineares referentes à cena do sensor e tenta imitar a resposta de um filme fotográfico com uma emulsão de prata. Consiste em três etapas:</p>
+<ol>
+<li>
+<p>Mapeie os canais de cores do sensor em um único canal monocromático. Diferentes tipos de filme fotográfico monocromático têm diferentes níveis de sensibilidade a vários comprimentos de onda de luz, e isso pode ser simulado dando aos três canais de cores diferentes pesos ao combiná-los em um único canal monocromático. O módulo <a href="../module-reference/processing-modules/color-calibration.md"><em>calibração de cores</em></a> permite que os três canais sejam misturados em um canal cinza em quantidades variáveis, e inclui uma série de predefinições que são projetadas para emular as características de alguns tipos bem conhecidos de filme fotográfico.</p>
+</li>
+<li>
+<p>Aplique uma curva de saturação de luminosidade. À medida que um pedaço de filme fotográfico é exposto a uma luz mais intensa, sua resposta diminui à medida que a emulsão de prata fica saturada. Esta curva de saturação pode ser simulada dentro do módulo <a href="../module-reference/processing-modules/filmic-rgb.md"><em>fílmico rgb</em></a>.</p>
+</li>
+<li>
+<p>O desenvolvimento de um filme monocromático na sala escura tradicionalmente envolve &ldquo;esquivar e queimar&rdquo; para controlar o nível de exposição em diferentes partes da imagem. Isso pode ser emulado no darktable usando módulo <a href="../module-reference/processing-modules/exposure.md"><em>exposição</em></a> criando manualmente o módulo <a href="../darkroom/masking-and-blending/overview.md">máscaras</a>, ou usando o módulo <a href="../module-reference/processing-modules/tone-equalizer.md"><em>equalizador de tons</em></a>, que gera uma máscara usando um filtro guiado.</p>
+</li>
+</ol>
+<h2 id="abordagem-em-perceptiva"><a href="#abordagem-em-perceptiva">🔗</a>abordagem em perceptiva</h2>
+<p>A outra opção para produzir uma imagem monocromática é reduzir a saturação de cor na imagem, o que pode ser feito em um espaço de cores linear, ou em um espaço de cores orientado para modelar a percepção humana.</p>
+<ul>
+<li>
+<p>O módulo <a href="../module-reference/processing-modules/color-balance.md"><em>balanço de cores</em></a> opera em RGB linear e permite que você reduza a saturação de cor na imagem usando o controle de saturação de cor de entrada ou saída &ndash; você escolhe se deseja fazer outros ajustes na imagem colorida ou monocromática no módulo de equilíbrio de cores. O módulo de equilíbrio de cores tende a dar um resultado previsível e uniforme.</p>
+</li>
+<li>
+<p>O módulo <a href="../module-reference/processing-modules/monochrome.md"><em>monocromático</em></a> funciona no espaço de cores Lab e permite ao usuário definir graficamente uma combinação ponderada de cores para determinar a densidade dos pretos na imagem monocromática. A interface pode ser um pouco sensível às configurações, com pequenas alterações produzindo grandes efeitos, e você pode ter problemas com o contraste global e / ou artefatos de pixel preto.</p>
+</li>
+<li>
+<p>Outros módulos, como <a href="../module-reference/processing-modules/color-zones.md"><em>zonas de cor</em></a> também pode ser usado para remover a saturação de cor da imagem, mas estes não oferecem nenhuma vantagem real sobre a simplicidade do controle de saturação do módulo <em>balanço de cores</em> .</p>
+</li>
+</ul>
+
+
+    
+    <h3>Translations</h3>
+    <ul>
+        
+        <li><a href="/dtdocs/guides-tutorials/monochrome/">
+            English: developing monochrome images
+        </a></li>
+        
+        <li><a href="/dtdocs/de/guides-tutorials/monochrome/">
+            German: Bearbeitung von Monochrom Bildern
+        </a></li>
+        
+        <li><a href="/dtdocs/es/guides-tutorials/monochrome/">
+            Espanol: desarrollo de imágenes monocromas
+        </a></li>
+        
+        <li><a href="/dtdocs/uk/guides-tutorials/monochrome/">
+            Ukrainian: обробка монохромних зображень
+        </a></li>
+        
+    </ul>
+    
+</article>
+
+<div class="prev-next row">
+    <div class="col-6">
+    
+	<a href="/dtdocs/pt-br/guides-tutorials/" class="next">&lt; Guias e Tutoriais</a>
+	
+    </div>
+    <div class="col-6">
+    
+	<a href="/dtdocs/pt-br/guides-tutorials/other-resources/" class="prev">outros recursos &gt;</a>
+	
+    </div>
+</div>
+
+
+
+      </div>
+	    </div>
+
+            
+
+        </div>
+
+
+    </body>
+</html>
+
+<script>
+(function($) {
+  
+
+  $.fn.scrollToMiddle = function(options) {
+    var settings = $.extend({
+        duration: 0
+    }, options );
+
+    return this.each(function() {
+      var $el = $(this);
+      var elOffset = $el.offset().top;
+      var elHeight = $el.height();
+      var windowHeight = $(window).height();
+      var offset;
+      if (elHeight < windowHeight) {
+        offset = elOffset - ((windowHeight / 2) - (elHeight / 2));
+      }
+      else {
+        offset = elOffset;
+      }
+      $('.navigation').scrollTop(offset);
+    });
+  };
+}(jQuery));
+
+$('.navigation').css('opacity', '0');
+ $(document).ready(function(){
+     $('.parent ul').hide();
+     $('.navigation').css('opacity', 1.0);
+     $('.active').parents('ul').show();
+     $('.active').siblings('ul').show();
+     $('.active').children('i.toggle').removeClass("fa-plus-squre").addClass("fa-minus-square-o");
+     $('.active').parents('li').children('.toggle').removeClass("fa-plus-square").addClass("fa-minus-square-o");
+     $('.active').scrollToMiddle();
+
+     $('.toggle').on('click', function (e) {
+       e.stopPropagation();
+       $(this).siblings('ul').slideToggle();
+
+       if($(this).hasClass("fa-plus-square")) {
+           $(this).addClass("fa-minus-square-o");
+           $(this).removeClass("fa-plus-square");
+       }
+       else {
+           $(this).addClass("fa-plus-square");
+           $(this).removeClass("fa-minus-square-o");
+       }
+     });
+ });
+
+</script>
+

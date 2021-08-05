@@ -1,0 +1,149 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Preferencias y Ajustes on darktable 3.6 user manual</title>
+    <link>https://darktable-org.github.io/dtdocs/es/preferences-settings/</link>
+    <description>Recent content in Preferencias y Ajustes on darktable 3.6 user manual</description>
+    <generator>Hugo -- gohugo.io</generator><atom:link href="https://darktable-org.github.io/dtdocs/es/preferences-settings/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Resumen</title>
+      <link>https://darktable-org.github.io/dtdocs/es/preferences-settings/overview/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      
+      <guid>https://darktable-org.github.io/dtdocs/es/preferences-settings/overview/</guid>
+      <description>darktable viene con una serie de preferencias configurables por el usuario. Estos se pueden ajustar en el cuadro de diálogo de preferencias, al que se puede acceder haciendo clic en el icono de engranaje a la derecha del panel superior. Las preferencias están separadas en pestañas, cada una de las cuales se describe con más detalle en las siguientes secciones.
+Cuando se abre desde las vistas de la mesa de luz o del cuarto oscuro, la pestaña correspondiente se cargará de forma predeterminada para permitirle modificar la configuración de esa vista.</description>
+    </item>
+    
+    <item>
+      <title>general</title>
+      <link>https://darktable-org.github.io/dtdocs/es/preferences-settings/general/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      
+      <guid>https://darktable-org.github.io/dtdocs/es/preferences-settings/general/</guid>
+      <description>Controla el aspecto general y la sensación de darktable.
+ lenguaje de interfaz Establece el idioma de la interfaz de usuario. El predeterminado del sistema está marcado con un * (necesita reiniciarse) tema Establece el tema de la interfaz de usuario. Aparte de cualquier consideración estética, el color de interfaz recomendado para la evaluación del color es el gris medio. La percepción visual se ve afectada por el brillo ambiental y un brillo bajo en la interfaz de usuario provoca todo tipo de ilusiones.</description>
+    </item>
+    
+    <item>
+      <title>importar</title>
+      <link>https://darktable-org.github.io/dtdocs/es/preferences-settings/import/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      
+      <guid>https://darktable-org.github.io/dtdocs/es/preferences-settings/import/</guid>
+      <description>Controle las convenciones de nomenclatura de archivos predeterminadas que se utilizan al importar imágenes.
+🔗opciones de la sesión Las siguientes opciones definen el patrón de nomenclatura predeterminado para usar en las opciones &amp;ldquo;copiar e importar&amp;rdquo; o &amp;ldquo;copiar e importar desde la cámara&amp;rdquo; en el módulo de importación, o al tomar fotos en la vista captura(tethering).
+El patrón de nomenclatura consta de tres partes: una parte base que define la carpeta principal, una parte de la sesión que define un subdirectorio (que es específico de la sesión de importación individual) y una parte del nombre de archivo que define la estructura del nombre de archivo para cada imagen importada.</description>
+    </item>
+    
+    <item>
+      <title>mesa de luz</title>
+      <link>https://darktable-org.github.io/dtdocs/es/preferences-settings/lighttable/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      
+      <guid>https://darktable-org.github.io/dtdocs/es/preferences-settings/lighttable/</guid>
+      <description>Controle la funcionalidad en la vista y los módulos de la mesa de luz.
+🔗general  ocultar los ajustes preestablecidos incorporados para los módulos de utilidades Si está habilitado, solo se mostrarán los ajustes preestablecidos definidos por el usuario en el menú de ajustes preestablecidos para los módulos de utilidades; los ajustes preestablecidos incorporados se ocultarán (predeterminado desactivado). utilizar un solo clic en el módulo de colecciones (use single-click in the collections module) Habilite el modo de &amp;ldquo;un solo clic&amp;rdquo; en el módulo colecciones, que permite seleccionar rangos (predeterminado desactivado).</description>
+    </item>
+    
+    <item>
+      <title>cuarto oscuro</title>
+      <link>https://darktable-org.github.io/dtdocs/es/preferences-settings/darkroom/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      
+      <guid>https://darktable-org.github.io/dtdocs/es/preferences-settings/darkroom/</guid>
+      <description>Funcionalidad de control en la vista cuarto oscuro y módulos asociados.
+🔗general  control de presión del lápiz para pinceles de máscara Controla cómo la lectura de presión de una tableta gráfica afecta las pinceladas de máscara dibujada recién generadas. Puede controlar el ancho, la dureza y la opacidad del pincel. El control “absoluto” significa que la lectura de presión define directamente el atributo con un valor entre 0% y 100%.</description>
+    </item>
+    
+    <item>
+      <title>vistas</title>
+      <link>https://darktable-org.github.io/dtdocs/es/preferences-settings/other-views/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      
+      <guid>https://darktable-org.github.io/dtdocs/es/preferences-settings/other-views/</guid>
+      <description>Controle la funcionalidad en las vistas mapa y presentación de diapositivas.
+🔗mapa / geolocalización  imprime con más calidad la ubicación de la imagen Muestra una representación más legible de la ubicación geográfica en el módulo información de la imagen (predeterminado activado).  🔗vista de diapositivas  tiempo de espera antes de cada imagen en la presentación de diapositivas El número de segundos antes de mostrar la siguiente imagen (predeterminado 5).</description>
+    </item>
+    
+    <item>
+      <title>procesamiento</title>
+      <link>https://darktable-org.github.io/dtdocs/es/preferences-settings/processing/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      
+      <guid>https://darktable-org.github.io/dtdocs/es/preferences-settings/processing/</guid>
+      <description>Controle cómo se procesan las imágenes.
+ utilizar siempre LittleCMS 2 para aplicar el perfil de color de salida Si esta opción está activada, darktable usará la biblioteca del sistema LittleCMS 2 para aplicar el perfil de color de salida en lugar de sus propias rutinas internas. Esto es significativamente más lento que el predeterminado, pero puede dar resultados más precisos en algunos casos.  Si el ICC dado está basado en LUT o contiene tanto una LUT como una matriz, darktable usará LittleCMS 2 para representar los colores independientemente del valor de este parámetro (por defecto desactivado).</description>
+    </item>
+    
+    <item>
+      <title>seguridad</title>
+      <link>https://darktable-org.github.io/dtdocs/es/preferences-settings/security/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      
+      <guid>https://darktable-org.github.io/dtdocs/es/preferences-settings/security/</guid>
+      <description>Controle si se muestran mensajes de advertencia antes de realizar determinadas actividades.
+ pregunte antes de eliminar imágenes de darktable Pregunte siempre antes de eliminar una imagen de la base de datos de la biblioteca de darktable, donde se retiene el archivo image / xmp (predeterminado activado). ask before deleting images from disk Always ask before deleting an image file (default on). preguntar antes de descartar el historial de acciones Preguntar siempre antes de descartar la pila de historial de una imagen (activada por defecto).</description>
+    </item>
+    
+    <item>
+      <title>cpu/gpu/memoria</title>
+      <link>https://darktable-org.github.io/dtdocs/es/preferences-settings/cpu-gpu-memory/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      
+      <guid>https://darktable-org.github.io/dtdocs/es/preferences-settings/cpu-gpu-memory/</guid>
+      <description>Esta pestaña de preferencias contiene principalmente configuraciones relacionadas con el rendimiento:
+ memory in megabytes to use for thumbnail cache In order to speed up the display of film rolls, darktable stores image thumbnails in a cache on disk (primary cache) and loads it into memory at startup. This setting controls the size of the cache in megabytes. Needs a restart if changed (default 512MB). habilitar el backend del disco para la caché de miniaturas Si está activado, darktable almacena todas las miniaturas en el disco como una caché secundaria y, por lo tanto, mantiene accesibles las miniaturas si se eliminan de la caché principal.</description>
+    </item>
+    
+    <item>
+      <title>almacenamiento</title>
+      <link>https://darktable-org.github.io/dtdocs/es/preferences-settings/storage/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      
+      <guid>https://darktable-org.github.io/dtdocs/es/preferences-settings/storage/</guid>
+      <description>Las siguientes opciones están relacionadas con la base de datos de la biblioteca de darktable y archivos XMP sidecar.
+🔗base de datos  comprobar el mantenimiento de la base de datos Indica cuándo darktable debe verificar la fragmentación de la base de datos y realizar el mantenimiento. Las opciones son &amp;ldquo;nunca&amp;rdquo;, &amp;ldquo;al iniciar&amp;rdquo;, &amp;ldquo;al cerrar&amp;rdquo; y &amp;ldquo;en ambos&amp;rdquo;. Cada uno de estos también está disponible con una opción adicional &amp;ldquo;(no preguntar)&amp;rdquo; para realizar las comprobaciones automáticamente sin preguntar (por defecto &amp;ldquo;al cerrar&amp;rdquo;).</description>
+    </item>
+    
+    <item>
+      <title>miscelánea</title>
+      <link>https://darktable-org.github.io/dtdocs/es/preferences-settings/miscellaneous/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      
+      <guid>https://darktable-org.github.io/dtdocs/es/preferences-settings/miscellaneous/</guid>
+      <description>🔗interfaz  listar primero los preajustes incorporados Elige cómo se ordena el menú de ajustes preestablecidos. Si esta opción está habilitada, los ajustes preestablecidos incorporados se muestran primero. Si la opción está deshabilitada, los ajustes preestablecidos del usuario se muestran primero (predeterminado activado). desplazar los módulos del panel lateral con la rueda del ratón por defecto Cuando está habilitado, la rueda del mouse desplaza los paneles laterales de forma predeterminada y Ctrl+Alt+rueda desplaza los campos de entrada de datos.</description>
+    </item>
+    
+    <item>
+      <title>atajos de teclado</title>
+      <link>https://darktable-org.github.io/dtdocs/es/preferences-settings/shortcuts/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      
+      <guid>https://darktable-org.github.io/dtdocs/es/preferences-settings/shortcuts/</guid>
+      <description>Se puede acceder a gran parte de la funcionalidad de darktable a través de atajos usando el teclado o combinaciones de teclado/mouse. Estos atajos son configurables por el usuario a través de la pestaña atajos de teclado.
+Muchas acciones importantes de atajos se proporcionan con combinaciones de teclas predeterminadas, pero la mayoría debe ser configurada manualmente por el usuario. Se puede usar cualquier tecla para un atajo de teclado y se puede combinar con las teclas modificadoras Shift, Control o Alt (o cualquier combinación de las mismas).</description>
+    </item>
+    
+    <item>
+      <title>preajustes</title>
+      <link>https://darktable-org.github.io/dtdocs/es/preferences-settings/presets/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      
+      <guid>https://darktable-org.github.io/dtdocs/es/preferences-settings/presets/</guid>
+      <description>Este menú proporciona una descripción general de los presets que están definidos para los módulos de darktable, y le permite modificar algunas de sus propiedades.
+Los ajustes preestablecidos predefinidos (los que se incluyen por defecto dentro de darktable) se muestran con un símbolo de candado. Sus propiedades no se pueden cambiar.
+Los ajustes preestablecidos definidos por el usuario se pueden importar desde archivos exportados .dtpreset usando el botón&amp;quot; importar &amp;ldquo;en la parte inferior de la pantalla.</description>
+    </item>
+    
+    <item>
+      <title>opciones de lua</title>
+      <link>https://darktable-org.github.io/dtdocs/es/preferences-settings/lua-options/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      
+      <guid>https://darktable-org.github.io/dtdocs/es/preferences-settings/lua-options/</guid>
+      <description> El instalador de scripts lua no se vuelve a mostrar Marque esta casilla para ocultar el instalador de scripts lua en la mesa de luz si no hay scripts lua instalados.  </description>
+    </item>
+    
+  </channel>
+</rss>

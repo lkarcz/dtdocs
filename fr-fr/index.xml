@@ -1,0 +1,426 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>darktable 3.6 user manual</title>
+    <link>https://darktable-org.github.io/dtdocs/fr-fr/</link>
+    <description>Recent content on darktable 3.6 user manual</description>
+    <generator>Hugo -- gohugo.io</generator><atom:link href="https://darktable-org.github.io/dtdocs/fr-fr/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>l&#39;anatomie d&#39;un module de traitement</title>
+      <link>https://darktable-org.github.io/dtdocs/fr-fr/darkroom/pixelpipe/the-anatomy-of-a-module/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      
+      <guid>https://darktable-org.github.io/dtdocs/fr-fr/darkroom/pixelpipe/the-anatomy-of-a-module/</guid>
+      <description>Les éléments de base du traitement d&amp;rsquo;image dans darktable sont les modules de traitement. Afin de traiter une image raw, un certain nombre de ces modules agissent en séquence sur l&amp;rsquo;image d&amp;rsquo;entrée, chacun effectuant une opération différente sur les données de l&amp;rsquo;image. Pour ceux qui sont familiers avec Adobe Photoshop, le concept d&amp;rsquo;un module de traitement dans darktable est analogue à celui d&amp;rsquo;un calque d&amp;rsquo;ajustement car tous les deux effectuent un ajustement incrémentiel de l&amp;rsquo;image, en s&amp;rsquo;appuyant sur les ajustements précédents.</description>
+    </item>
+    
+    <item>
+      <title>navigateur de fichiers</title>
+      <link>https://darktable-org.github.io/dtdocs/fr-fr/lighttable/lighttable-modes/filemanager/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      
+      <guid>https://darktable-org.github.io/dtdocs/fr-fr/lighttable/lighttable-modes/filemanager/</guid>
+      <description>Dans le mode par défaut, les images sont affichées dans une grille avec un nombre réglable d&amp;rsquo;images par ligne.
+🔗contrôles  zoomer Le nombre d&amp;rsquo;images dans chaque ligne peut être modifié à l&amp;rsquo;aide du curseur dans le panneau inférieur ou en maintenant la touche Ctrl enfoncée tout en faisant défiler la vue centrale avec votre souris. navigate You can navigate through the images using the arrow keys (←/→/↑/↓) or by scrolling with your mouse.</description>
+    </item>
+    
+    <item>
+      <title>présentation</title>
+      <link>https://darktable-org.github.io/dtdocs/fr-fr/module-reference/overview/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      
+      <guid>https://darktable-org.github.io/dtdocs/fr-fr/module-reference/overview/</guid>
+      <description>Les modules de cette section de référence sont divisés en deux types :
+ les modules de traitement Les modules de traitement sont utilisés exclusivement dans la vue chambre noire. Chaque module effectue une opération de traitement sur l&amp;rsquo;image avant de transmettre le résultat au module suivant pour un traitement ultérieur. Ensemble, cette séquence d&amp;rsquo;étapes de traitement forme le pipeline graphique. les modules techniques Les modules techniques peuvent être utilisés dans n&amp;rsquo;importe quelle vue de darktable.</description>
+    </item>
+    
+    <item>
+      <title>présentation</title>
+      <link>https://darktable-org.github.io/dtdocs/fr-fr/preferences-settings/overview/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      
+      <guid>https://darktable-org.github.io/dtdocs/fr-fr/preferences-settings/overview/</guid>
+      <description>darktable est livré avec un certain nombre de préférences configurables par l&amp;rsquo;utilisateur. Celles-ci peuvent être ajustées dans la boîte de dialogue des préférences, accessible en cliquant sur l&amp;rsquo;icône d&amp;rsquo;engrenage à droite du panneau supérieur. Les préférences sont séparées en onglets, dont chacun est décrit plus en détail dans les sections suivantes.
+Lorsqu&amp;rsquo;il est ouvert depuis les vues table lumineuse ou chambre noire, l&amp;rsquo;onglet approprié sera chargé par défaut pour vous permettre de modifier les paramètres de cette vue.</description>
+    </item>
+    
+    <item>
+      <title>présentation</title>
+      <link>https://darktable-org.github.io/dtdocs/fr-fr/print/overview/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      
+      <guid>https://darktable-org.github.io/dtdocs/fr-fr/print/overview/</guid>
+      <description>Cette vue vous permet d&amp;rsquo;imprimer vos photos. Parce qu&amp;rsquo;imprimer n&amp;rsquo;est pas aisé, de nombreux aspects techniques doivent être pris en compte.
+Après avoir sélectionné une image dans la table lumineuse vous pouvez entrer dans le module paramètres d&amp;rsquo;impression pour ajuster les paramètres d&amp;rsquo;impression et lancer l&amp;rsquo;impression.
+Ce module prend en charge le profil ICC de l&amp;rsquo;imprimante, ce qui est quelque peu obligatoire si vous souhaitez obtenir une impression de haute qualité proche de l&amp;rsquo;image affichée à l&amp;rsquo;écran.</description>
+    </item>
+    
+    <item>
+      <title>disposition de la vue capture</title>
+      <link>https://darktable-org.github.io/dtdocs/fr-fr/tethering/tethering-view-layout/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      
+      <guid>https://darktable-org.github.io/dtdocs/fr-fr/tethering/tethering-view-layout/</guid>
+      <description>🔗panneau gauche  image information Display image information.  🔗panneau droit De haut en bas :
+ histogramme L&amp;rsquo;histogramme de l&amp;rsquo;image courante.  session : Paramètres de la session.
+live view : Paramètres de l&amp;rsquo;affichage en direct.
+paramètres de la caméra : Paramètres de la caméra.
+ éditeur de métadonnées Éditer les métadonnées des images sélectionnées. mots-clés Étiqueter les images sélectionnées.  🔗panneau inférieur De gauche à droite :
+évaluation par étoiles : Appliquer des notes par étoiles aux images</description>
+    </item>
+    
+    <item>
+      <title>disposition de la vue impression</title>
+      <link>https://darktable-org.github.io/dtdocs/fr-fr/print/print-view-layout/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      
+      <guid>https://darktable-org.github.io/dtdocs/fr-fr/print/print-view-layout/</guid>
+      <description>La zone centrale affiche la disposition de l&amp;rsquo;image sur le papier (la zone blanche). Des bordures grises peuvent être affichées autour de l&amp;rsquo;image pour représenter la zone imprimable (la page moins les bordures) non remplie par l&amp;rsquo;image.
+La pellicule sous l&amp;rsquo;image vous permet de sélectionner plus d&amp;rsquo;images.
+🔗panneau gauche filtres de collection : filtrer la liste des images affichées dans la table lumineuse.
+informations de l&amp;rsquo;image : afficher les informations de l&amp;rsquo;image</description>
+    </item>
+    
+    <item>
+      <title>importer des fichiers liés générés par d&#39;autres applications</title>
+      <link>https://darktable-org.github.io/dtdocs/fr-fr/overview/sidecar-files/sidecar-import/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      
+      <guid>https://darktable-org.github.io/dtdocs/fr-fr/overview/sidecar-files/sidecar-import/</guid>
+      <description>Lorsqu&amp;rsquo;il importe une image, darktable teste automatiquement s&amp;rsquo;il est accompagné d&amp;rsquo;un fichier lié. En plus de rechercher les fichiers nommés &amp;lt;basename&amp;gt;.&amp;lt;extension&amp;gt;.xmp et &amp;lt;basename&amp;gt;_nn.&amp;lt;extension&amp;gt;.xmp (les formats de dénomination des fichiers XMP de darktable), il vérifie également la présence d&amp;rsquo;un fichier sous la forme &amp;lt;basename&amp;gt; .xmp (le format de dénomination des fichiers lié XMP de Lighroom). Les fichiers avec ce dernier format de dénomination seront lus par darktable mais il n&amp;rsquo;y écrira pas.</description>
+    </item>
+    
+    <item>
+      <title>usage</title>
+      <link>https://darktable-org.github.io/dtdocs/fr-fr/special-topics/darktable-chart/usage/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      
+      <guid>https://darktable-org.github.io/dtdocs/fr-fr/special-topics/darktable-chart/usage/</guid>
+      <description>L&amp;rsquo;outil comporte trois onglets dans la partie supérieure et un cadre de sortie de texte dans la partie inférieure.
+  Le premier onglet est utilisé pour définir l&amp;rsquo;image source, le deuxième onglet définit les valeurs de référence (cible) et le troisième onglet contient les contrôles pour générer le style darktable résultant.</description>
+    </item>
+    
+    <item>
+      <title>darktable-generate-cache</title>
+      <link>https://darktable-org.github.io/dtdocs/fr-fr/special-topics/program-invocation/darktable-generate-cache/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      
+      <guid>https://darktable-org.github.io/dtdocs/fr-fr/special-topics/program-invocation/darktable-generate-cache/</guid>
+      <description>L&amp;rsquo;exécutable darktable-generate-cache met à jour le cache des miniatures. Vous pouvez lancer ce programme, en arrière-plan quand votre ordinateur est inactif, pour générer toutes les miniatures manquantes .
+darktable-generate-cache est appelé avec les paramètres suivants de la ligne de commande :
+darktable-generate-cache [-h, --help] [--version] [--min-mip &amp;lt;0-7&amp;gt;] [-m, --max-mip &amp;lt;0 - 7&amp;gt;] [--min-imgid &amp;lt;N&amp;gt;] [--max-imgid &amp;lt;N&amp;gt;] [--core &amp;lt;darktable options&amp;gt;] Tous les paramètres sont optionnels. S&amp;rsquo;il est démarré sans paramètre darktable-generate-cache utilise des valeurs par défaut raisonnables.</description>
+    </item>
+    
+    <item>
+      <title>l&#39;historique</title>
+      <link>https://darktable-org.github.io/dtdocs/fr-fr/darkroom/pixelpipe/history-stack/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      
+      <guid>https://darktable-org.github.io/dtdocs/fr-fr/darkroom/pixelpipe/history-stack/</guid>
+      <description>L&#39;historique stocke l&amp;rsquo;intégralité de l&amp;rsquo;historique de développement pour une image donnée, dans l&amp;rsquo;ordre dans lequel les modifications ont été appliquées. Il est enregistré dans la base de données de la bibliothèque de darktable et dans le fichier lié XMP de l&amp;rsquo;image et persiste entre les sessions d&amp;rsquo;édition.
+Chaque fois qu&amp;rsquo;un module de traitement est activé, désactivé, déplacé ou modifié, une nouvelle entrée est ajoutée en haut de l&#39;historique.
+L’historique peut être consulté et modifié dans le module historique de la chambre noire.</description>
+    </item>
+    
+    <item>
+      <title>table lumineuse</title>
+      <link>https://darktable-org.github.io/dtdocs/fr-fr/preferences-settings/lighttable/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      
+      <guid>https://darktable-org.github.io/dtdocs/fr-fr/preferences-settings/lighttable/</guid>
+      <description>Control functionality in the lighttable view and modules.
+🔗général  cacher les préréglages internes des modules utilitaires Si cette option est activée, seuls les préréglages définis par l&amp;rsquo;utilisateur seront affichés dans le menu des préréglages des modules utilitaires &amp;ndash; les préréglages intégrés seront masqués (par défaut désactivé).  utiliser un seul clic pour les collections : Activer le mode &amp;ldquo;simple clic&amp;rdquo; dans le module filtres de collection. Cela permet aussi de sélectionner des plages de dates et de valeurs numériques (désactivée par défaut).</description>
+    </item>
+    
+    <item>
+      <title>darktable-cltest</title>
+      <link>https://darktable-org.github.io/dtdocs/fr-fr/special-topics/program-invocation/darktable-cltest/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      
+      <guid>https://darktable-org.github.io/dtdocs/fr-fr/special-topics/program-invocation/darktable-cltest/</guid>
+      <description>L&amp;rsquo;exécutable darktable-cltest vérifie s&amp;rsquo;il y a sur votre système un environnement OpenCL utilisable par darktable. Il émet une sortie de débogage équivalente à celle qu&amp;rsquo;on obtient par l&amp;rsquo;appel darktable -d opencl et puis s&amp;rsquo;arrête.
+darktable-cltest est appelé sans paramètre sur la ligne de commande.</description>
+    </item>
+    
+    <item>
+      <title>autres vues</title>
+      <link>https://darktable-org.github.io/dtdocs/fr-fr/preferences-settings/other-views/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      
+      <guid>https://darktable-org.github.io/dtdocs/fr-fr/preferences-settings/other-views/</guid>
+      <description>Control functionality in the map and slideshow views.
+🔗carte/géolocalisation  affichage plus clair de la localisation d&amp;rsquo;image Afficher une représentation plus lisible de la géolocalisation dans le module informations de l&amp;rsquo;image (activé par défaut).  🔗diaporama  temporisation entre chaque image du diaporama Le nombre de secondes avant d&amp;rsquo;afficher l&amp;rsquo;image suivante (5 par défaut).  </description>
+    </item>
+    
+    <item>
+      <title>darktable-cmstest</title>
+      <link>https://darktable-org.github.io/dtdocs/fr-fr/special-topics/program-invocation/darktable-cmstest/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      
+      <guid>https://darktable-org.github.io/dtdocs/fr-fr/special-topics/program-invocation/darktable-cmstest/</guid>
+      <description>L&amp;rsquo;exécutable darktable-cmstest (sous Linux uniquement) détermine si le sous-système de votre ordinateur gérant la couleur est correctement configuré et affiche des informations utiles sur le(s) profil(s)-moniteur installé(s) .
+darktable-cmstest est appelé sans paramètre sur la ligne de commande.</description>
+    </item>
+    
+    <item>
+      <title>variables</title>
+      <link>https://darktable-org.github.io/dtdocs/fr-fr/special-topics/variables/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      
+      <guid>https://darktable-org.github.io/dtdocs/fr-fr/special-topics/variables/</guid>
+      <description>darktable prend en charge la substitution de variables dans un certain nombre de modules et dans les préférences. Par exemple :
+  Définition des noms de fichiers dans le module exporter sélection
+  Affichage des informations de l&amp;rsquo;image dans la ligne d&amp;rsquo;informations de l&amp;rsquo;image de la chambre noire
+  Affichage des informations de l&amp;rsquo;image dans les superpositions et les info-bulles de la table lumineuse (voir préférences &amp;gt; table lumineuse)</description>
+    </item>
+    
+    <item>
+      <title>ordre des modules par défaut</title>
+      <link>https://darktable-org.github.io/dtdocs/fr-fr/special-topics/module-order/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      
+      <guid>https://darktable-org.github.io/dtdocs/fr-fr/special-topics/module-order/</guid>
+      <description>Les sections suivantes décrivent l&amp;rsquo;ordre des modules par défaut dans le nouveau flux de travail relatif à la scène et le flux de travail originel relatif à l&amp;rsquo;affichage. Notez que dans les sections suivantes, l&amp;rsquo;ordre des modules va du haut (fichier d&amp;rsquo;entrée) au bas (image de sortie).
+🔗ordre des modules relatif à la scène L&amp;rsquo;ordre par défaut des modules lors de l&amp;rsquo;utilisation du nouveau flux de travail relatif à la scène est le suivant :</description>
+    </item>
+    
+    <item>
+      <title>contribuer à dtdocs</title>
+      <link>https://darktable-org.github.io/dtdocs/fr-fr/special-topics/contributing/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      
+      <guid>https://darktable-org.github.io/dtdocs/fr-fr/special-topics/contributing/</guid>
+      <description>Cette page définit le guide de style pour dtdocs et donne des informations sur la manière de contribuer au projet.
+La page est incluse dans le manuel de l&amp;rsquo;utilisateur afin que vous puissiez voir comment elle est écrite et rendue. Veuillez aller sur GitHub pour voir la source de cette page.
+The manual structure and content have been carefully considered based on the following critera:
+ The manual should be comprehensive &amp;ndash; it should describe all of the functionality available in darktable It should have a consistent and logical structure and every piece of functionality should have its own logical place within that structure It should be as long as necessary but as short as possible &amp;ndash; brevity is a must It should be objective Functionality should be explained once and only once (with the exception of the basic workflow guidelines in the overview section) Images should be included only where necessary to improve understanding of key principles and should not contain text unless it is unavoidable  We are generally not interested in:</description>
+    </item>
+    
+    <item>
+      <title>opencl ne fonctionne toujours pas pour moi</title>
+      <link>https://darktable-org.github.io/dtdocs/fr-fr/special-topics/opencl/still-doesnt-work/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      
+      <guid>https://darktable-org.github.io/dtdocs/fr-fr/special-topics/opencl/still-doesnt-work/</guid>
+      <description>Comme nous l’avons dit précédemment, les systèmes OpenCL possèdent une énorme variété de configurations : différents fabricants de GPU, différents modèles de GPU, une quantité de mémoire variable pour le GPU, différents pilotes, différentes distributions, etc.
+Beaucoup des problèmes potentiels n&amp;rsquo;apparaîtront qu&amp;rsquo;avec une combinaison spécifique de ces facteurs. Comme les développeurs de darktable ont seulement accès à un nombre limité de ces variantes, comprenez que nous pouvons ne pas être à même de résoudre votre problème spécifique.</description>
+    </item>
+    
+    <item>
+      <title>stockage</title>
+      <link>https://darktable-org.github.io/dtdocs/fr-fr/preferences-settings/storage/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      
+      <guid>https://darktable-org.github.io/dtdocs/fr-fr/preferences-settings/storage/</guid>
+      <description>Les options suivantes sont relatives à la base de données de darktable et aux fichiers liés XMP.
+🔗base de données  vérifier pour la maintenance de la base de données Indique quand darktable doit vérifier la fragmentation de la base de données et effectuer la maintenance. Les options sont &amp;ldquo;jamais&amp;rdquo;, &amp;ldquo;au démarrage&amp;rdquo;, &amp;ldquo;à la fermeture&amp;rdquo;, et &amp;ldquo;au deux&amp;rdquo;. Chacun de ceux-ci est également disponible avec une option supplémentaire &amp;ldquo;(sans confirmation)&amp;rdquo; pour effectuer les vérifications automatiquement et sans invite (par défaut &amp;ldquo;à la fermeture&amp;rdquo;).</description>
+    </item>
+    
+    <item>
+      <title>traduire dtdocs</title>
+      <link>https://darktable-org.github.io/dtdocs/fr-fr/special-topics/translating/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      
+      <guid>https://darktable-org.github.io/dtdocs/fr-fr/special-topics/translating/</guid>
+      <description>Traduire la documentation de darktable se fait via notre instance de Weblate.
+Vous pouvez soit utiliser l&amp;rsquo;interface utilisateur Web de Weblate pour traduire la documentation, soit télécharger la traduction de Weblate sur votre ordinateur, la modifier, puis téléverser les modifications.
+Veuillez effectuer tous les travaux de traduction via Weblate. Nous n&amp;rsquo;accepterons pas les pull resquests directement sur github pour mettre à jour les fichiers PO.
+🔗Créer une nouvelle branche dans git  Make a new branch to work on it in git.</description>
+    </item>
+    
+    <item>
+      <title>divers</title>
+      <link>https://darktable-org.github.io/dtdocs/fr-fr/preferences-settings/miscellaneous/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      
+      <guid>https://darktable-org.github.io/dtdocs/fr-fr/preferences-settings/miscellaneous/</guid>
+      <description>🔗interface  trier les préréglages internes en premier Choisir comment le menu des préréglages est trié. Si cette option est activée, les préréglages internes sont montrés en premier. Si cette option est désactivée, les préréglages de l&amp;rsquo;utilisateur sont montrés en premier (activée par défaut). déplacement des panneaux latéraux avec la molette Lorsqu&amp;rsquo;elle est activée, par défaut, la molette de la souris fait défiler les panneaux latéraux et Ctrl+Alt+molette fait défiler les champs de saisie de données.</description>
+    </item>
+    
+    <item>
+      <title>autres ressources</title>
+      <link>https://darktable-org.github.io/dtdocs/fr-fr/guides-tutorials/other-resources/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      
+      <guid>https://darktable-org.github.io/dtdocs/fr-fr/guides-tutorials/other-resources/</guid>
+      <description>Les sites officiels pour obtenir des informations concernant darktable sont les suivants :
+  darktable.org
+  GitHub wiki
+  Les articles suivants fournissent des informations générales utiles sur le flux de travail relatif à la scène de darktable :
+  darktable 3.0 for dummies in 3 modules
+  darktable 3.0 for dummies &amp;ndash; hardcore edition
+  darktable 3.0 : RGB or Lab ? Which modules ?</description>
+    </item>
+    
+    <item>
+      <title>options lua</title>
+      <link>https://darktable-org.github.io/dtdocs/fr-fr/preferences-settings/lua-options/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      
+      <guid>https://darktable-org.github.io/dtdocs/fr-fr/preferences-settings/lua-options/</guid>
+      <description> ne plus montrer l&amp;rsquo;installeur de scripts lua Cochez cette case pour masquer dans la table lumineuse le programme d&amp;rsquo;installation des scripts lua si aucun script lua n&amp;rsquo;est installé.  </description>
+    </item>
+    
+    <item>
+      <title>adoucir (effet Orton)</title>
+      <link>https://darktable-org.github.io/dtdocs/fr-fr/module-reference/processing-modules/soften/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      
+      <guid>https://darktable-org.github.io/dtdocs/fr-fr/module-reference/processing-modules/soften/</guid>
+      <description>Créer une image adoucie en utilisant l&#39;effet Orton.
+Michael Orton a obtenu ses résultats sur des diapositives en utilisant deux expositions de la même scène, une bien exposée et une surexposée. Il a ensuite utilisé une technique de chambre noire pour fusionner ces deux images en une image finale où l&amp;rsquo;image surexposée était floue.
+Ce module est une quasi-copie du processus analogique d&amp;rsquo;Orton dans le domaine numérique.
+🔗les contrôles du module  taille La taille du flou de l&amp;rsquo;image surexposée.</description>
+    </item>
+    
+    <item>
+      <title>ajustements de base (déprécié)</title>
+      <link>https://darktable-org.github.io/dtdocs/fr-fr/module-reference/processing-modules/basic-adjustments/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      
+      <guid>https://darktable-org.github.io/dtdocs/fr-fr/module-reference/processing-modules/basic-adjustments/</guid>
+      <description>Please note that this module is deprecated from darktable 3.6 and should no longer be used for new edits. Please use the quick access panel instead.
+ Un module pratique qui combine les contrôles des modules exposition, reconstruction des hautes lumières, balance couleur et vibrance en un seul module.
+Bien que ce module puisse fournir un moyen rapide et pratique d&amp;rsquo;effectuer des ajustements simples d&amp;rsquo;une image, il doit être utilisé avec précaution.</description>
+    </item>
+    
+    <item>
+      <title>cadre décoratif</title>
+      <link>https://darktable-org.github.io/dtdocs/fr-fr/module-reference/processing-modules/framing/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      
+      <guid>https://darktable-org.github.io/dtdocs/fr-fr/module-reference/processing-modules/framing/</guid>
+      <description>Générer un cadre autour de l&amp;rsquo;image.
+Le cadre se compose d&amp;rsquo;une bordure (d&amp;rsquo;une couleur définie par l&amp;rsquo;utilisateur) et d&amp;rsquo;une ligne de cadre à l&amp;rsquo;intérieur de cette bordure (d&amp;rsquo;une deuxième couleur définie par l&amp;rsquo;utilisateur). Différentes options sont disponibles pour contrôler la géométrie et la couleur du cadre.
+🔗les contrôles du module  taille du cadre La taille du cadre en pourcentage de l&amp;rsquo;image complète sous-jacente. aspect Le rapport hauteur/largeur de la sortie finale du module (c&amp;rsquo;est-à-dire de l&amp;rsquo;image sous-jacente plus le cadre) orientation L&amp;rsquo;orientation du cadre (portrait/paysage).</description>
+    </item>
+    
+    <item>
+      <title>collections</title>
+      <link>https://darktable-org.github.io/dtdocs/fr-fr/module-reference/utility-modules/shared/collections/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      
+      <guid>https://darktable-org.github.io/dtdocs/fr-fr/module-reference/utility-modules/shared/collections/</guid>
+      <description>Filtrer les images affichées dans la table lumineuse et le bandeau pellicule en utilisant les attributs des images. Cet ensemble d&amp;rsquo;images filtrées est appelé collection.
+Importing images into darktable stores information about them (filename, path, Exif data, data from XMP sidecar files etc.) in darktable&amp;rsquo;s library database. A collection may be defined by applying filtering rules to these attributes, thus creating a subset of images to display in the lighttable view and the filmstrip module.</description>
+    </item>
+    
+    <item>
+      <title>collections récentes</title>
+      <link>https://darktable-org.github.io/dtdocs/fr-fr/module-reference/utility-modules/shared/recent-collections/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      
+      <guid>https://darktable-org.github.io/dtdocs/fr-fr/module-reference/utility-modules/shared/recent-collections/</guid>
+      <description>Affiche une liste des collections récemment utilisées, générées par le module collections.
+Cliquez sur une entrée pour rouvrir la collection sélectionnée. Cela met également à jour le module de collections avec les critères et règles de filtrage appropriés.</description>
+    </item>
+    
+    <item>
+      <title>détection de focus</title>
+      <link>https://darktable-org.github.io/dtdocs/fr-fr/module-reference/utility-modules/shared/focus-peaking/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      
+      <guid>https://darktable-org.github.io/dtdocs/fr-fr/module-reference/utility-modules/shared/focus-peaking/</guid>
+      <description>Identifie quelles parties de l&amp;rsquo;image contiennent des bords nets, ce qui indique généralement que ces zones sont au point.
+Le module s&amp;rsquo;active en cliquant sur l&amp;rsquo;icône (  ). Il met en évidence les parties nettes de l&amp;rsquo;image avec un affichage en surbrillance jaune, vert et bleu :
+Le module fonctionne en filtrant le bruit de l&amp;rsquo;image, en mesurant les gradients d&amp;rsquo;intensité dans l&amp;rsquo;image et en calculant des statistiques de moyenne et d&amp;rsquo;écart type.</description>
+    </item>
+    
+    <item>
+      <title>géolocalisation</title>
+      <link>https://darktable-org.github.io/dtdocs/fr-fr/module-reference/utility-modules/shared/geotagging/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      
+      <guid>https://darktable-org.github.io/dtdocs/fr-fr/module-reference/utility-modules/shared/geotagging/</guid>
+      <description>Importe et applique les données de traces GPX à une sélection d&amp;rsquo;images.
+Ce module est commun aux vues table lumineuse et carte. La vue carte fournit un mode avancé qui vous permet de prévisualiser la position des images le long des traces GPS tout en ajustant la date/heure (décalage) et le fuseau horaire des images.
+🔗présentation des flux de travail Un récepteur GPS calcule sa position courante à partir des informations qu&amp;rsquo;il reçoit des satellites et les enregistre – avec la date et l&amp;rsquo;heure courante – dans un fichier GPX.</description>
+    </item>
+    
+    <item>
+      <title>histogramme</title>
+      <link>https://darktable-org.github.io/dtdocs/fr-fr/module-reference/utility-modules/shared/histogram/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      
+      <guid>https://darktable-org.github.io/dtdocs/fr-fr/module-reference/utility-modules/shared/histogram/</guid>
+      <description>Une représentation graphique des niveaux de lumière de l&amp;rsquo;image développée.
+  Survolez le graphique pour faire apparaître les boutons de contrôle d&amp;rsquo;affichage. Le bouton le plus à gauche permet de changer le mode d&amp;rsquo;affichage entre histogramme, forme d&amp;rsquo;onde, ou radar. Le bouton d&amp;rsquo;à côté définit comment s&amp;rsquo;affiche les données du mode courant. Dans le cas des modes histogramme et forme d&amp;rsquo;onde, les trois carrés colorés de droite permettent l&amp;rsquo;affichage ou non des canaux rouge, vert et bleu.</description>
+    </item>
+    
+    <item>
+      <title>informations de l&#39;image</title>
+      <link>https://darktable-org.github.io/dtdocs/fr-fr/module-reference/utility-modules/shared/image-information/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      
+      <guid>https://darktable-org.github.io/dtdocs/fr-fr/module-reference/utility-modules/shared/image-information/</guid>
+      <description>Affiche les informations contenues dans les données EXIF d&amp;rsquo;une image ainsi qu&amp;rsquo;un certain nombre de champs spécifiques à darktable.
+Lorsque vous passez la souris sur les vignettes des images, les données affichées sont automatiquement mises à jour avec les informations de l&amp;rsquo;image actuellement sous le curseur de la souris.
+Lorsque plusieurs images sont sélectionnées et que le focus n&amp;rsquo;est pas sur une seule image, le module n&amp;rsquo;affiche que des informations qui sont les mêmes pour toutes les images.</description>
+    </item>
+    
+    <item>
+      <title>paramètres d&#39;impression</title>
+      <link>https://darktable-org.github.io/dtdocs/fr-fr/module-reference/utility-modules/print/print-settings/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      
+      <guid>https://darktable-org.github.io/dtdocs/fr-fr/module-reference/utility-modules/print/print-settings/</guid>
+      <description>Gérer les paramètre de la vue impression et lancer l&amp;rsquo;impression.
+🔗les contrôles du module 🔗imprimante imprimante : sélectionner l&amp;rsquo;une des imprimantes installées.
+type de papier : le type de papier de l&amp;rsquo;imprimante (papier ordinaire, papier photo lustré, etc.).
+ profil le profil ICC de l&amp;rsquo;imprimante pour le papier chargé. C&amp;rsquo;est le profil spécifique à l&amp;rsquo;imprimante et au papier de l&amp;rsquo;imprimante. Ce profil est la dernière transformation d&amp;rsquo;espace colorimétrique faite à l&amp;rsquo;image dont le but est de créer une impression de haute qualité.</description>
+    </item>
+    
+    <item>
+      <title>paramètres de la capture</title>
+      <link>https://darktable-org.github.io/dtdocs/fr-fr/module-reference/utility-modules/tethering/camera-settings/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      
+      <guid>https://darktable-org.github.io/dtdocs/fr-fr/module-reference/utility-modules/tethering/camera-settings/</guid>
+      <description>Configurer une opération de capture d&amp;rsquo;image
+Celle-ci peut comporter une séquence, un bracketing ou une prise de vue retardée. Vous pouvez aussi contrôler d’autres paramètres de l’appareil comme le mode de mise au point, l’ouverture, la vitesse d’obturation, la sensibilité ISO et la balance des blancs.</description>
+    </item>
+    
+    <item>
+      <title>pellicule</title>
+      <link>https://darktable-org.github.io/dtdocs/fr-fr/module-reference/utility-modules/shared/filmstrip/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      
+      <guid>https://darktable-org.github.io/dtdocs/fr-fr/module-reference/utility-modules/shared/filmstrip/</guid>
+      <description>La pellicule peut être utilisée pour basculer rapidement entre les images dans n&amp;rsquo;importe quelle vue de darktable. Les images dont les miniatures sont affichées dans la pellicules sont les mêmes que celles qui sont affichées dans la vue table lumineuse et sont définies par la collection actuellement sélectionnée.
+  La pellicule peut être activée et désactivée à l&amp;rsquo;aide du raccourci Ctrl+F. La hauteur du panneau de la pellicule peut être modifiée en cliquant et en faisant glisser sa bordure supérieure.</description>
+    </item>
+    
+    <item>
+      <title>session</title>
+      <link>https://darktable-org.github.io/dtdocs/fr-fr/module-reference/utility-modules/tethering/session/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      
+      <guid>https://darktable-org.github.io/dtdocs/fr-fr/module-reference/utility-modules/tethering/session/</guid>
+      <description>Définit un code de session pour permettre la création d&amp;rsquo;une nouvelle pellicule.
+Dans la vue capture une session est une séquence de prises de vues qui vont être mises dans une même pellicule. Une nouvelle session signifie une nouvelle pellicule.
+Le module session vous permet de définir un numéro de tâche, qui peut être utilisé pour créer votre nouvelle pellicule. Voir préférences &amp;gt; importer &amp;gt; options de session pour plus de détails sur la création de nouvelles pellicules en utilisant la variable $(JOBCODE) dans le module session.</description>
+    </item>
+    
+    <item>
+      <title>visée directe</title>
+      <link>https://darktable-org.github.io/dtdocs/fr-fr/module-reference/utility-modules/tethering/live-view/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      
+      <guid>https://darktable-org.github.io/dtdocs/fr-fr/module-reference/utility-modules/tethering/live-view/</guid>
+      <description>Contrôle le mode &amp;ldquo;Live view&amp;rdquo; de votre appareil photo.
+Les fonctionnalités telles que le réglage de la mise au point, la rotation, l&amp;rsquo;ajout de guides et de superpositions sont pris en charge.</description>
+    </item>
+    
+    <item>
+      <title>éditeur de métadonnées</title>
+      <link>https://darktable-org.github.io/dtdocs/fr-fr/module-reference/utility-modules/shared/metadata-editor/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      
+      <guid>https://darktable-org.github.io/dtdocs/fr-fr/module-reference/utility-modules/shared/metadata-editor/</guid>
+      <description>Modifie les métadonnées des images sélectionnées.
+Les métadonnées sont du texte au format libre (titre, description, créateur, éditeur, droits, etc.) décrivant vos images.
+🔗les contrôles du module  champs de saisie des métadonnées Un champ distinct est affiché pour chaque élément des métadonnées. Maintenez la touche CTRL enfoncée tout en déroulant avec la molette souris pour augmenter la hauteur d&amp;rsquo;un champ. Appuyez sur CTRL + Entrée pour insérer une nouvelle ligne.</description>
+    </item>
+    
+  </channel>
+</rss>

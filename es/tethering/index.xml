@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Captura on darktable 3.6 user manual</title>
+    <link>https://darktable-org.github.io/dtdocs/es/tethering/</link>
+    <description>Recent content in Captura on darktable 3.6 user manual</description>
+    <generator>Hugo -- gohugo.io</generator><atom:link href="https://darktable-org.github.io/dtdocs/es/tethering/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Resumen</title>
+      <link>https://darktable-org.github.io/dtdocs/es/tethering/overview/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      
+      <guid>https://darktable-org.github.io/dtdocs/es/tethering/overview/</guid>
+      <description>La vista de captura te permite capturar imágenes directamente en darktable desde una cámara conectada.
+Para utilizar la función de anclaje a red, primero debe conectar su cámara a su PC mediante un cable USB. Es posible que su computadora le solicite montar o mostrar la cámara conectada. No monte ni muestre la cámara. Si su cámara se monta o se muestra automáticamente, deberá &amp;ldquo;desmontar/expulsar&amp;rdquo; la cámara antes de que darktable pueda acceder a ella.</description>
+    </item>
+    
+    <item>
+      <title>Diseño de la vista captura (tethering)</title>
+      <link>https://darktable-org.github.io/dtdocs/es/tethering/tethering-view-layout/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      
+      <guid>https://darktable-org.github.io/dtdocs/es/tethering/tethering-view-layout/</guid>
+      <description>🔗panel izquierdo  información de imagen Muestra la información de imagen.  🔗panel derecho De arriba a abajo:
+ Histograma El histograma para la imagen actual. sesión Ajustes de sesión. Vista en vivo (Live view) Ajustes de vista en vivo. Ajustes de cámara Ajustes de cámara. editor de metadatos Edita los metadatos de las imágenes seleccionadas. etiquetado Etiqueta las imágenes seleccionadas.  🔗Panel inferior De izquierda a derecha:
+ calificación por estrellas Aplica calificación mediante estrellas a las imágenes.</description>
+    </item>
+    
+    <item>
+      <title>ejemplos</title>
+      <link>https://darktable-org.github.io/dtdocs/es/tethering/examples/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      
+      <guid>https://darktable-org.github.io/dtdocs/es/tethering/examples/</guid>
+      <description>Las siguientes secciones muestran dos casos de uso típicos para la vista de captura.
+🔗Disposición de estudio con revisión en pantalla Este es un caso de uso bastante común. Tiene su estudio y sujeto configurado, la cámara está conectada a su computadora y la vista de captura está activa en darktable. Trabajas frente a la cámara y tomas imágenes. Siempre que lo desee, puede revisar las imágenes directamente en el monitor de su computadora en lugar de usar la pantalla LCD de la cámara.</description>
+    </item>
+    
+    <item>
+      <title>solución de problemas</title>
+      <link>https://darktable-org.github.io/dtdocs/es/tethering/troubleshooting/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      
+      <guid>https://darktable-org.github.io/dtdocs/es/tethering/troubleshooting/</guid>
+      <description>Esta guía de solución de problemas se puede utilizar para verificar si su cámara se puede utilizar con anclaje a red (captura). Esto se hace usando la misma herramienta (gphoto2) que usa darktable para interactuar con su cámara.
+Before you start, you first need to find your camera port name. Usually the port &amp;ldquo;usb:&amp;rdquo; is sufficient and is therefore used in the following guide.
+🔗¿Se detecta su cámara? El siguiente comando verificará que su cámara esté conectada a la computadora y que gphoto2 la detecte.</description>
+    </item>
+    
+  </channel>
+</rss>

@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>invocación del programa on darktable 3.6 user manual</title>
+    <link>https://darktable-org.github.io/dtdocs/es/special-topics/program-invocation/</link>
+    <description>Recent content in invocación del programa on darktable 3.6 user manual</description>
+    <generator>Hugo -- gohugo.io</generator><atom:link href="https://darktable-org.github.io/dtdocs/es/special-topics/program-invocation/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>darktable</title>
+      <link>https://darktable-org.github.io/dtdocs/es/special-topics/program-invocation/darktable/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      
+      <guid>https://darktable-org.github.io/dtdocs/es/special-topics/program-invocation/darktable/</guid>
+      <description>El binario darktable comienza darktable con su GUI y funcionalidad completa. Esta es la forma estándar de usar darktable.
+Se puede llamar a darktable con los siguientes parámetros de línea de comando:
+darktable [-d {all,cache,camctl,camsupport,control,dev, fswatch,input,lighttable,lua,masks,memory,nan, opencl,perf,pwstorage,print,sql,ioporder, imageio,undo,signal}] [&amp;lt;fichero de entrada&amp;gt;|&amp;lt;carpeta de imágenes&amp;gt;] [--version] [--disable-opencl] [--library &amp;lt;fichero de biblioteca&amp;gt;] [--datadir &amp;lt;directorio de datos&amp;gt;] [--moduledir &amp;lt;directorio de módulos&amp;gt;] [--tmpdir &amp;lt;directorio temporal&amp;gt;] [--configdir &amp;lt;directorio de configuración de usuario&amp;gt;] [--cachedir &amp;lt;directorio de caché de usuario&amp;gt;] [--localedir &amp;lt;directorio locale&amp;gt;] [--luacmd &amp;lt;comandos lua&amp;gt;] [--noiseprofiles &amp;lt;fichero de perfiles de ruido json&amp;gt;] [--d-signal &amp;lt;señal&amp;gt;] [--d-signal-act &amp;lt;all,raise,connect,disconnect,print-trace&amp;gt;] [--conf &amp;lt;key&amp;gt;=&amp;lt;valor&amp;gt;] [-t &amp;lt;num openmp threads&amp;gt;] Todos los parámetros son opcionales.</description>
+    </item>
+    
+    <item>
+      <title>darktable-cli</title>
+      <link>https://darktable-org.github.io/dtdocs/es/special-topics/program-invocation/darktable-cli/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      
+      <guid>https://darktable-org.github.io/dtdocs/es/special-topics/program-invocation/darktable-cli/</guid>
+      <description>El binario darktable-cli inicia la variante de interfaz de línea de comandos de darktable que permite exportar imágenes.
+Esta variante no abre ninguna pantalla &amp;ndash; funciona en modo de consola puro sin iniciar una GUI. Este modo es particularmente útil para servidores que ejecutan trabajos en segundo plano.
+darktable-cli se puede llamar con los siguientes parámetros de línea de comando:
+darktable-cli [&amp;lt;fichero o carpeta de entrada&amp;gt;] [&amp;lt;fichero xmp&amp;gt;] &amp;lt;fichero o carpeta de salida&amp;gt; [--width &amp;lt;ancho máx&amp;gt;] [--height &amp;lt;altura máx&amp;gt;] [--bpp &amp;lt;bpp&amp;gt;] [--hq &amp;lt;0|1|true|false&amp;gt;] [--upscale &amp;lt;0|1|true|false&amp;gt;] [--style &amp;lt;nombre de estilo&amp;gt;] [--style-overwrite] [--apply-custom-presets &amp;lt;0|1|false|true&amp;gt;] [--out-ext &amp;lt;extensión&amp;gt;] [--import &amp;lt;fichero o directorio&amp;gt;] [--icc-type &amp;lt;tipo&amp;gt;] [--icc-file &amp;lt;fichero&amp;gt;] [--icc-intent &amp;lt;intent&amp;gt;] [--verbose] [--help [option]] [--core &amp;lt;opciones de darktable&amp;gt;] El usuario debe proporcionar un nombre de archivo de entrada y un nombre de archivo de salida.</description>
+    </item>
+    
+    <item>
+      <title>darktable-generate-cache</title>
+      <link>https://darktable-org.github.io/dtdocs/es/special-topics/program-invocation/darktable-generate-cache/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      
+      <guid>https://darktable-org.github.io/dtdocs/es/special-topics/program-invocation/darktable-generate-cache/</guid>
+      <description>El binario darktable-generate-cache actualiza el caché de miniaturas de darktable. Invoque este programa para generar todas las miniaturas que faltan en segundo plano cuando su computadora esté inactiva.
+darktable-generate-cache se puede llamar con los siguientes parámetros de línea de comando:
+darktable-generate-cache [-h, --help] [--version] [--min-mip &amp;lt;0-7&amp;gt;] [-m, --max-mip &amp;lt;0 - 7&amp;gt;] [--min-imgid &amp;lt;N&amp;gt;] [--max-imgid &amp;lt;N&amp;gt;] [--core &amp;lt;opciones de darktable&amp;gt;] Todos los parámetros son opcionales. Si se inicia sin parámetros, darktable-generate-cache utiliza valores predeterminados razonables.</description>
+    </item>
+    
+    <item>
+      <title>darktable-chart</title>
+      <link>https://darktable-org.github.io/dtdocs/es/special-topics/program-invocation/darktable-chart/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      
+      <guid>https://darktable-org.github.io/dtdocs/es/special-topics/program-invocation/darktable-chart/</guid>
+      <description>El binario darktable-chart es una utilidad dedicada para crear estilos a partir de pares de imágenes como RAW + JPEG con procesamiento en la cámara. Los detalles sobre su uso se pueden encontrar en la sección usando darktable-chart.
+darktable-chart puede iniciar una GUI o usarse como un programa de línea de comandos.
+darktable-chart [--help] [&amp;lt;fichero Lab pfm de entrada&amp;gt;] [&amp;lt;fichero cht&amp;gt;] [&amp;lt;fichero de referencia cgats/it8 or Lab pfm&amp;gt;] Todos los parámetros son opcionales, sin embargo, si desea proporcionar el segundo nombre de archivo, también debe proporcionar el primero.</description>
+    </item>
+    
+    <item>
+      <title>darktable-cltest</title>
+      <link>https://darktable-org.github.io/dtdocs/es/special-topics/program-invocation/darktable-cltest/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      
+      <guid>https://darktable-org.github.io/dtdocs/es/special-topics/program-invocation/darktable-cltest/</guid>
+      <description>El binario darktable-cltest comprueba si hay un entorno OpenCL utilizable en su sistema que darktable pueda usar. Emite una salida de depuración que es equivalente a llamar a darktable -d opencl y luego termina.
+darktable-cltest se llama sin parámetros de línea de comando.</description>
+    </item>
+    
+    <item>
+      <title>darktable-cmstest</title>
+      <link>https://darktable-org.github.io/dtdocs/es/special-topics/program-invocation/darktable-cmstest/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      
+      <guid>https://darktable-org.github.io/dtdocs/es/special-topics/program-invocation/darktable-cmstest/</guid>
+      <description>El binario darktable-cmstest (solo Linux) investiga si el subsistema de gestión del color de su computadora está configurado correctamente y muestra información útil sobre los perfiles de monitor instalados.
+darktable-cmstest se llama sin parámetros de línea de comando.</description>
+    </item>
+    
+  </channel>
+</rss>
