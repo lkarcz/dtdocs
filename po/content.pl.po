@@ -7,17 +7,17 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "POT-Creation-Date: 2026-12-21 03:30+0000\n"
-"PO-Revision-Date: 2026-12-21 16:59+0000\n"
-"Last-Translator: Łukasz Karcz <pan.karcz@users.noreply.hosted.weblate.org>\n"
-"Language-Team: Polish <https://hosted.weblate.org/projects/darktable-"
+"PO-Revision-Date: 2026-12-21 19:49+0000\n"
+"Last-Translator: admin <admin@localhost>\n"
+"Language-Team: Polish <http://localhost:8080/projects/darktable-"
 "documentation/dtdocs-github/pl/>\n"
 "Language: pl\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"Plural-Forms: nplurals=3; plural=(n==1 ? 0 : n%10>=2 && n%10<=4 && (n%100<10 "
-"|| n%100>=20) ? 1 : 2);\n"
-"X-Generator: Weblate 2027.1.0.dev0\n"
+"Plural-Forms: nplurals=3; plural=n==1 ? 0 : n%10>=2 && n%10<=4 && (n%100<10 "
+"|| n%100>=20) ? 1 : 2;\n"
+"X-Generator: Weblate 2026.12.2\n"
 
 #. type: Yaml Front Matter Hash Value: title
 #: content/lighttable/digital-asset-management/_index.md
@@ -374,7 +374,13 @@ msgstr "Miniatura jest generowana po raz pierwszy przy imporcie zdjęcia do dark
 #: content/lighttable/digital-asset-management/thumbnails.md
 #, no-wrap
 msgid "When an image is imported for the first time darktable can either try to extract an embedded thumbnail from the input image (most raw files contain these, usually in JPEG format) or process the raw image itself using default settings. You can define how darktable obtains its thumbnails in [preferences > lighttable > thumbnails](../../../preferences-settings/lighttable.md#thumbnails).\n"
-msgstr "Kiedy zdjęcie importowane jest po raz pierwszy, darktable próbuje albo pobrać osadzoną miniaturę z pliku wejściowego (posiada ją większość surowych plików, na ogół w formacie JPG), albo wywołać w tym celu surowy plik przy użyciu domyślnych ustawień. Możesz określić, jak darktable pozyskuje miniatury w [ustawienia > stół podświetlany > miniaturki](../../../preferences-settings/lighttable.md#miniaturki).\n"
+msgstr ""
+"Kiedy zdjęcie importowane jest po raz pierwszy, darktable próbuje albo "
+"pobrać osadzoną miniaturę z pliku wejściowego (posiada ją większość surowych "
+"plików, na ogół w formacie JPG), albo wywołać w tym celu surowy plik przy "
+"użyciu domyślnych ustawień. Możesz określić, jak darktable pozyskuje "
+"miniatury w [ustawienia > stół podświetlany > miniaturki](../../../"
+"preferences-settings/lighttable.md#thumbnails).\n"
 
 #. type: Plain text
 #: content/lighttable/digital-asset-management/thumbnails.md
@@ -1427,7 +1433,10 @@ msgstr ""
 #: content/_index.md
 #, no-wrap
 msgid "<span class=\"webonly\">You can also click on the following links to download the manual in [PDF](darktable_user_manual.pdf) or [epub](darktable_user_manual.epub) format.</span>\n"
-msgstr "<span class=\"webonly\">Po kliknięciu na poniższe linki będziesz mógł pobrać ten podręcznik w formacie [PDF](darktable_user_manual.pdf) lub [epub].</span>\n"
+msgstr ""
+"<span class=\"webonly\">Po kliknięciu na poniższe linki będziesz mógł pobrać "
+"ten podręcznik w formatach [PDF](darktable_user_manual.pdf) lub [epub]"
+"(darktable_user_manual.epub).</span>\n"
 
 #. type: Plain text
 #: content/_index.md
@@ -2310,9 +2319,14 @@ msgid ""
 ": Define what information is overlaid on to thumbnails in the lighttable/filmstrip.\n"
 ": You can define different settings depending on the thumbnail size. See [preferences > lighttable](../../preferences-settings/lighttable.md#thumbnails) for details of how size delimiters are set.\n"
 msgstr ""
-"![top panel_overlays icon](./top-panel/top-panel_overlays.png#icon) nakładki miniatur\n"
-": Określa informacje, wyświetlane na miniaturkach na stole podświetlanym / rolce filmu.\n"
-": W zależności od rozmiaru miniaturki możesz określać różne ustawienia. Zobacz [ustawienia > stół podświetlany](../../preferences-settings/lighttable.md#miniaturki), aby uzyskać szczegółowe informacje na temat ustawiania ograniczników rozmiaru.\n"
+"![top panel_overlays icon](./top-panel/top-panel_overlays.png#icon) nakładki "
+"miniatur\n"
+": Określa informacje, wyświetlane na miniaturkach na stole podświetlanym / "
+"rolce filmu.\n"
+": W zależności od rozmiaru miniaturki możesz określać różne ustawienia. "
+"Zobacz [ustawienia > stół podświetlany](../../preferences-settings/"
+"lighttable.md#thumbnails), aby uzyskać szczegółowe informacje na temat "
+"ustawiania ograniczników rozmiaru.\n"
 
 #. type: Plain text
 #: content/overview/user-interface/top-panel.md
@@ -2494,7 +2508,13 @@ msgstr "praca ze zdjęciem"
 #: content/overview/workflow/process.md
 #, no-wrap
 msgid "This section is intended to get you comfortable processing images in the darkroom view using a _scene-referred_ workflow. You are advised to follow the guidelines provided below, up to the end of the [_image processing in 3 modules_](#image-processing-in-3-modules) section and then choose other areas to learn as-and-when you need to use those techniques in your images. \n"
-msgstr "Ta sekcja ma na celu łagodne wprowadzenie cię w zagadnienia wywoływania obrazów w widoku ciemni przy użyciu _scenocentrycznego_ przepływu pracy. Zalecamy postępować zgodnie z poniższymi wskazówkami, aż do końca sekcji [_przetwarzanie obrazu w 3 modułach_](#przetwarzanie-obrazu-w-trzech-modulach), a następnie wybierać inne obszary do nauki, by w miarę potrzeb wykorzystać te techniki w swoich zdjęciach. \n"
+msgstr ""
+"Ta sekcja ma na celu łagodne wprowadzenie cię w zagadnienia wywoływania "
+"obrazów w widoku ciemni przy użyciu _scenocentrycznego_ przepływu pracy. "
+"Zalecamy postępować zgodnie z poniższymi wskazówkami, aż do końca sekcji "
+"[_przetwarzanie obrazu w 3 modułach_](#image-processing-in-3-modules), a "
+"następnie wybierać inne obszary do nauki, by w miarę potrzeb wykorzystać te "
+"techniki w swoich zdjęciach. \n"
 
 #. type: Title #
 #: content/overview/workflow/process.md
@@ -2730,7 +2750,10 @@ msgstr "   Na tym etapie nie martw się, że najjaśniejsze fragmenty zdjęcia t
 #: content/overview/workflow/process.md
 #, no-wrap
 msgid "   _**Note:** The [lens correction](#correct-lens-distortions) module can also affect the image brightness so you may want to consider enabling it before adjusting exposure._\n"
-msgstr "   _**Uwaga:** moduł [korekcji obiektywu](#korekta-zniekształceń-optycznych) może również wpływać na jasność obrazu, więc warto rozważyć jego włączenie przed dostosowaniem ekspozycji._\n"
+msgstr ""
+"   _**Uwaga:** moduł [korekcji obiektywu](#correct-lens-distortions) może "
+"również wpływać na jasność obrazu, więc warto rozważyć jego włączenie przed "
+"dostosowaniem ekspozycji._\n"
 
 #. type: Bullet: '2. '
 #: content/overview/workflow/process.md
@@ -2743,7 +2766,17 @@ msgstr "**Ustaw punkty bieli i czerni**: W dwóch następnych krokach użyjesz m
 #: content/overview/workflow/process.md
 #, no-wrap
 msgid "**Adjust the contrast**: Now move to the [_look tab_](../../module-reference/processing-modules/filmic-rgb.md#look) in _filmic rgb_ (for now we will skip the [_reconstruct tab_](../../module-reference/processing-modules/filmic-rgb#reconstruct)). Enable the [_look only_ view](../../module-reference/processing-modules/filmic-rgb.md#graphic-display) at the top of the module to see a representation of the filmic tone curve, which consists of a straight section in the middle (used to set the contrast of the mid-tones) and curved sections at the top and bottom (where the shadows and highlights are compressed to fit the dynamic range of the display). \n"
-msgstr "**Dostosuj kontrast**: Teraz przejdź do zakładki [_wyglądu_](../../module-reference/processing-modules/filmic-rgb.md#wygl%c4%85d) w _krzywej filmowej rgb_ (na razie pominiemy [ _zakładkę rekonstrukcji_](../../module-reference/processing-modules/filmic-rgb#rekonstrukcja)). Włącz [widok _tylko wygląd_](../../module-reference/processing-modules/filmic-rgb.md##wy%c5%9bwietlacz-graficzny) u góry modułu, aby zobaczyć reprezentację filmowej krzywej tonalnej, która składa się z prostego fragmentu pośrodku (używanego do ustawienia kontrastu tonów średnich) oraz zakrzywionych fragmentów u góry i u dołu (gdzie cienie i światła są kompresowane, aby dopasować się do zakresu dynamicznego monitora). \n"
+msgstr ""
+"**Dostosuj kontrast**: Teraz przejdź do zakładki [_wyglądu_](../../module-"
+"reference/processing-modules/filmic-rgb.md#look) w _krzywej filmowej rgb_ "
+"(na razie pominiemy [ _zakładkę rekonstrukcji_](../../module-reference/"
+"processing-modules/filmic-rgb#reconstruct)). Włącz [widok _tylko wygląd_](../"
+"../module-reference/processing-modules/filmic-rgb.md#graphic-display) u góry "
+"modułu, aby zobaczyć reprezentację filmowej krzywej tonalnej, która składa "
+"się z prostego fragmentu pośrodku (używanego do ustawienia kontrastu tonów "
+"średnich) oraz zakrzywionych fragmentów u góry i u dołu (gdzie cienie i "
+"światła są kompresowane, aby dopasować się do zakresu dynamicznego monitora)"
+". \n"
 
 #. type: Plain text
 #: content/overview/workflow/process.md
@@ -2756,7 +2789,14 @@ msgstr "   Suwak _kontrast_ zmienia nachylenie prostego odcinka krzywej (kontras
 #: content/overview/workflow/process.md
 #, no-wrap
 msgid "   _**Note:** The highlight compression in the filmic rgb module can cause detail to be lost in the highlights. You can mitigate this to some extent by reducing the _white relative exposure_, adjusting the _shadows/highlights balance_ or changing the _contrast in highlights_ setting in the [options tab](../../module-reference/processing-modules/filmic-rgb.md#options). The [tone equalizer](../../module-reference/processing-modules/tone-equalizer.md) module can also be used to reduce the relative brightness of the sky._\n"
-msgstr "   _**Uwaga:** kompresja świateł w module krzywej filmowej rgb może spowodować utratę szczegółów w światłach. Możesz to do pewnego stopnia złagodzić, zmniejszając _względną ekspozycję bieli_, dostosowując _balans cieni-świateł_ lub zmieniając ustawienie _kontrastu w światłach_ na karcie [opcji](../../module-reference/processing-modules/filmic-rgb.md#opcje). Do zmniejszenia względnej jasności nieba można również użyć modułu [korektora tonów](../../module-reference/processing-modules/tone-equalizer.md)._\n"
+msgstr ""
+"   _**Uwaga:** kompresja świateł w module krzywej filmowej rgb może "
+"spowodować utratę szczegółów w światłach. Możesz to do pewnego stopnia "
+"złagodzić, zmniejszając _względną ekspozycję bieli_, dostosowując _balans "
+"cieni-świateł_ lub zmieniając ustawienie _kontrastu w światłach_ na karcie "
+"[opcji](../../module-reference/processing-modules/filmic-rgb.md#options). Do "
+"zmniejszenia względnej jasności nieba można również użyć modułu [korektora "
+"tonów](../../module-reference/processing-modules/tone-equalizer.md)._\n"
 
 #. type: Bullet: '4. '
 #: content/overview/workflow/process.md
@@ -2775,7 +2815,11 @@ msgstr "**Nasycenie**: Twój obraz prawdopodobnie nie będzie teraz wyglądał z
 #: content/overview/workflow/process.md
 #, no-wrap
 msgid "   _**Note:** This guide assumes that the white balance of the image has been correctly captured by your camera. If this is not the case, you may need to make some corrections in the [color calibration](#color-calibration) module first._\n"
-msgstr "   _**Uwaga:** w tym przewodniku zakładamy, że balans bieli obrazu został prawidłowo uchwycony przez aparat. Jeśli tak nie jest, być może trzeba będzie najpierw wprowadzić poprawki w module [kalibracji kolorów](#kalibracja-koloru)._\n"
+msgstr ""
+"   _**Uwaga:** w tym przewodniku zakładamy, że balans bieli obrazu został "
+"prawidłowo uchwycony przez aparat. Jeśli tak nie jest, być może trzeba "
+"będzie najpierw wprowadzić poprawki w module [kalibracji kolorów](#color-"
+"calibration)._\n"
 
 #. type: Plain text
 #: content/overview/workflow/process.md
@@ -2799,7 +2843,10 @@ msgstr "Przy odpowiedniej wprawie powyższy przepływ pracy może szybko zapewni
 #: content/overview/workflow/process.md
 #, no-wrap
 msgid "As a general rule, you should begin with the basic steps outlined in the previous section, then perform [_corrections_](#corrections) and finish with [_creative adjustments_](#creative-adjustments).\n"
-msgstr "Zasadniczo należy zacząć od podstawowych czynności opisanych w poprzedniej sekcji, następnie wykonać [_korekcje_](#korekcje) i zakończyć [_korektami kreatywnymi_](#korekty-kreatywne).\n"
+msgstr ""
+"Zasadniczo należy zacząć od podstawowych czynności opisanych w poprzedniej "
+"sekcji, następnie wykonać [_korekcje_](#corrections) i zakończyć [_korektami "
+"kreatywnymi_](#creative-adjustments).\n"
 
 #. type: Title ##
 #: content/overview/workflow/process.md
@@ -2819,13 +2866,27 @@ msgstr "kalibracja koloru"
 #: content/overview/workflow/process.md
 #, no-wrap
 msgid "Traditional white balance correction attempts to ensure that whites and grays are really neutral (R = G = B) and doesn’t really try to manage the impact on other colors. The [_CAT tab of the color calibration module_](../../module-reference/processing-modules/color-calibration.md#white-balance-in-the-chromatic-adaptation-transformation-cat-tab) extends this treatment to handle the remainder of the color range and works in a color space designed specifically for chromatic (color) adaptation. As with traditional white balance controls you can select a patch of neutral gray in your image to calculate the white balance, or use a selection of other automatic and manual methods. The default settings use the white balance from the image's Exif data and are usually sufficient.\n"
-msgstr "Tradycyjna korekcja balansu bieli próbuje zapewnić, że biele i szarości są naprawdę neutralne (R = G = B) i tak naprawdę nie próbuje zarządzać wpływem na inne kolory. [_Karta CAT modułu kalibracji koloru_](../../module-reference/processing-modules/color-calibration.md#balans-bieli-w-zak%c5%82adce-cat-transformacji-adaptacji-chromatycznej-ang-chromatic-adaptation-transformation) rozszerza ten zabieg, aby obsłużyć pozostałą część gamy kolorów i działa w przestrzeni kolorów, zaprojektowanej specjalnie do adaptacji chromatycznej (koloru). Podobnie jak w przypadku tradycyjnych elementów sterujących balansem bieli, możesz wybrać na zdjęciu obszar neutralnej szarości, aby obliczyć balans bieli, lub skorzystać z innych automatycznych i ręcznych metod. Ustawienia domyślne wykorzystują balans bieli z danych Exif obrazu i zwykle są wystarczające.\n"
+msgstr ""
+"Tradycyjna korekcja balansu bieli próbuje zapewnić, że biele i szarości są "
+"naprawdę neutralne (R = G = B) i tak naprawdę nie próbuje zarządzać wpływem "
+"na inne kolory. [_Karta CAT modułu kalibracji koloru_](../../module-"
+"reference/processing-modules/color-calibration.md#white-balance-in-the-"
+"chromatic-adaptation-transformation-cat-tab) rozszerza ten zabieg, aby "
+"obsłużyć pozostałą część gamy kolorów i działa w przestrzeni kolorów, "
+"zaprojektowanej specjalnie do adaptacji chromatycznej (koloru). Podobnie jak "
+"w przypadku tradycyjnych elementów sterujących balansem bieli, możesz wybrać "
+"na zdjęciu obszar neutralnej szarości, aby obliczyć balans bieli, lub "
+"skorzystać z innych automatycznych i ręcznych metod. Ustawienia domyślne "
+"wykorzystują balans bieli z danych Exif obrazu i zwykle są wystarczające.\n"
 
 #. type: Plain text
 #: content/overview/workflow/process.md
 #, no-wrap
 msgid "If you need to make adjustments in the _color calibration_ module, you may want to also revisit any saturation corrections you made earlier in the _color balance rgb_ module.\n"
-msgstr "Jeśli potrzebujesz dokonać regulacji w module kalibracji kolorów, możesz również ponownie sprawdzić wszelkie poprawki nasycenia, wprowadzone wcześniej w module balansu kolorów rgb.\n"
+msgstr ""
+"Jeśli potrzebujesz dokonać regulacji w module _kalibracji kolorów_, możesz "
+"również ponownie sprawdzić wszelkie poprawki nasycenia, wprowadzone "
+"wcześniej w module balansu kolorów rgb.\n"
 
 #. type: Title ###
 #: content/overview/workflow/process.md
@@ -2946,7 +3007,14 @@ msgstr "dostosowanie kąta i perspektywy"
 #: content/overview/workflow/process.md
 #, no-wrap
 msgid "The [_rotate and perspective_](../../module-reference/processing-modules/rotate-perspective.md) module can be used to adjust the angle of the image or to simulate the functionality of a tilt/shift lens by altering the perspective, making converging horizontal and/or vertical lines parallel (keystone correction). This latter technique is most commonly used for architectural photography. If you just want to correct the angle of the horizon you can do this by right-clicking and dragging along the horizon line.\n"
-msgstr "Moduł [_obrotu i perspektywy_](../../module-reference/processing-modules/rotate-perspective.md) może być używany do regulacji kąta obrazu lub symulowania funkcji pochylania/przesuwania obiektywu poprzez zmianę perspektywy oraz wyrównanie zbiegających się linii poziomych i/lub pionowych (korekta trapezowa). Ta ostatnia technika jest najczęściej stosowana w fotografii architektonicznej. Jeśli chcesz tylko poprawić kąt horyzontu, możesz to zrobić, klikając PPM i przeciągając wzdłuż linii horyzontu.\n"
+msgstr ""
+"Moduł [_obrotu i perspektywy_](../../module-reference/processing-modules/"
+"rotate-perspective.md) może być używany do regulacji kąta obrazu lub "
+"symulowania funkcji pochylania/przesuwania obiektywu poprzez zmianę "
+"perspektywy oraz wyrównanie zbiegających się linii poziomych i/lub pionowych "
+"(korekta trapezowa). Ta ostatnia technika jest najczęściej stosowana w "
+"fotografii architektonicznej. Jeśli chcesz tylko poprawić kąt horyzontu, "
+"możesz to zrobić, klikając ppm i przeciągając wzdłuż linii horyzontu.\n"
 
 #. type: Title ###
 #: content/overview/workflow/process.md
@@ -3024,7 +3092,12 @@ msgstr "konwersja do monochromatyczności"
 #: content/overview/workflow/process.md
 #, no-wrap
 msgid "darktable provides a number of ways to remove the color from your image. The most flexible method is to use the [_gray tab of the color calibration module_](../../module-reference/processing-modules/color-calibration.md#gray-tab). A number of film emulation presets are available in this module to provide you with a starting point.\n"
-msgstr "darktable zapewnia wiele sposobów usunięcia koloru z obrazu. Najbardziej elastyczną metodą jest użycie [_zakładki szarości w module kalibracji kolorów_](../../module-reference/processing-modules/color-calibration.md#zak%c5%82adka-szaro%c5%9bci). W tym module dostępnych jest wiele presetów emulacji klisz, które mogą stanowić punkt wyjścia do dalszych prac.\n"
+msgstr ""
+"darktable zapewnia wiele sposobów usunięcia koloru z obrazu. Najbardziej "
+"elastyczną metodą jest użycie [_zakładki szarości w module kalibracji "
+"kolorów_](../../module-reference/processing-modules/color-"
+"calibration.md#gray-tab). W tym module dostępnych jest wiele presetów "
+"emulacji klisz, które mogą stanowić punkt wyjścia do dalszych prac.\n"
 
 #. type: Plain text
 #: content/overview/workflow/process.md
@@ -3259,9 +3332,16 @@ msgstr "surowe pliki aparatu"
 #. type: Plain text
 #: content/overview/supported-file-formats.md
 #, no-wrap
-#| msgid "darktable reads raw files using the open source library [RawSpeed](https://github.com/darktable-org/rawspeed), originally developed by Klaus Post and now maintained as part of the darktable project. The number of supported cameras and file formats is constantly increasing. Most modern camera models are supported, and new ones tend to get added very quickly. It is beyond the scope of this manual to give an exhaustive list.\n"
 msgid "darktable reads raw files using the open source library [RawSpeed](https://github.com/darktable-org/rawspeed), originally developed by Klaus Post and now maintained as part of the darktable project. If RawSpeed cannot load the file, darktable will attempt to load it with the [LibRaw](https://github.com/LibRaw/LibRaw) library. The number of supported cameras and file formats is constantly increasing. Most modern camera models are supported, and new ones tend to get added very quickly. It is beyond the scope of this manual to give an exhaustive list.\n"
-msgstr "darktable odczytuje pliki RAW za pomocą otwartoźródłowej biblioteki [RawSpeed](https://github.com/darktable-org/rawspeed), pierwotnie opracowanej przez Klausa Posta, a obecnie utrzymywanej w ramach projektu darktable. Jeśli RawSpeed nie może wczytać pliku, darktable spróbuje użyć biblioteki [LibRaw](https://github.com/LibRaw/LibRaw). Liczba obsługiwanych aparatów i formatów plików stale rośnie. Większość współczesnych modeli aparatów jest obsługiwana, a obsługa nowych modeli zwykle pojawia się bardzo szybko. Podanie wyczerpującej listy wykracza poza zakres tego podręcznika.\n"
+msgstr ""
+"darktable odczytuje pliki raw za pomocą otwartoźródłowej biblioteki "
+"[RawSpeed](https://github.com/darktable-org/rawspeed), pierwotnie "
+"opracowanej przez Klausa Posta, a obecnie utrzymywanej w ramach projektu "
+"darktable. Jeśli RawSpeed nie może wczytać pliku, darktable spróbuje użyć "
+"biblioteki [LibRaw](https://github.com/LibRaw/LibRaw). Liczba obsługiwanych "
+"aparatów i formatów plików stale rośnie. Większość współczesnych modeli "
+"aparatów jest obsługiwana, a obsługa nowych modeli zwykle pojawia się bardzo "
+"szybko. Podanie wyczerpującej listy wykracza poza zakres tego podręcznika.\n"
 
 #. type: Plain text
 #: content/overview/supported-file-formats.md
@@ -3660,7 +3740,10 @@ msgstr "Właściwości presetu użytkownika edytujesz, wybierając je i naciskaj
 #: content/preferences-settings/presets.md
 #, no-wrap
 msgid "See the [creating and editing presets](../darkroom/processing-modules/presets.md#creating-and-editing-presets) section for more information about the other properties that can be edited in this dialog.\n"
-msgstr "Zobacz sekcję [tworzenie i edycja presetów](../darkroom/processing-modules/presets.md#tworzenie-i-edycja-preset%c3%b3w), aby uzyskać więcej informacji o innych właściwościach, które można edytować w tym oknie dialogowym.\n"
+msgstr ""
+"Zobacz sekcję [tworzenie i edycja presetów](../darkroom/processing-modules/"
+"presets.md#creating-and-editing-presets), aby uzyskać więcej informacji o "
+"innych właściwościach, które można edytować w tym oknie dialogowym.\n"
 
 #. type: Yaml Front Matter Hash Value: title
 #: content/preferences-settings/storage.md
@@ -4117,7 +4200,9 @@ msgstr ": -_duże_ angażuje ok. 75% pamięci systemowej oraz 90% pamięci GPU. 
 #: content/preferences-settings/processing.md
 #, no-wrap
 msgid ": See the [memory & performance tuning](../special-topics/mem-performance.md#darktable-resources) section for more information.\n"
-msgstr ": Zajrzyj do sekcji [dostrajanie pamięci i wydajności](../special-topics/mem-performance.md#zasoby-darktable), aby dowiedzieć się więcej.\n"
+msgstr ""
+": Zajrzyj do sekcji [dostrajanie pamięci i wydajności](../special-topics/mem-"
+"performance.md#darktable-resources), aby dowiedzieć się więcej.\n"
 
 #. type: Yaml Front Matter Hash Value: title
 #: content/preferences-settings/processing.md
@@ -4461,7 +4546,12 @@ msgid ""
 ": If you have chosen to show extended overlay text over thumbnail images, this setting allows you to define what information is displayed. This pattern can use any of the variables defined in the [variables](../special-topics/variables.md) section. You can also include [formatting](../special-topics/variables.md#formatting) (bold, italic, colors etc).\n"
 msgstr ""
 "szablon rozszerzonej nakładki dla miniatur\n"
-": Jeśli wybrałeś wyświetlanie rozszerzonego tekstu nakładki na obrazach miniatur, to ustawienie pozwala określić, jakie informacje mają być wyświetlane. Ten wzorzec może wykorzystywać dowolne zmienne, zdefiniowane w sekcji [zmienne](../special-topics/variables.md). Możesz również zastosować [formatowanie](../special-topics/variables.md#formatowanie) (pogrubienie, kursywę, kolory, itp.).\n"
+": Jeśli wybrałeś wyświetlanie rozszerzonego tekstu nakładki na obrazach "
+"miniatur, to ustawienie pozwala określić, jakie informacje mają być "
+"wyświetlane. Ten wzorzec może wykorzystywać dowolne zmienne, zdefiniowane w "
+"sekcji [zmienne](../special-topics/variables.md). Możesz również zastosować "
+"[formatowanie](../special-topics/variables.md#formatting) (pogrubienie, "
+"kursywę, kolory, itp.).\n"
 
 #. type: Plain text
 #: content/preferences-settings/lighttable.md
@@ -5113,7 +5203,11 @@ msgid ""
 ": Set the information to be displayed in the [image information line](../module-reference/utility-modules/darkroom/image-info-line.md). You can use any variables in the [variables](../special-topics/variables.md) section as well as `$(NL)` for a new line. You can also include [formatting](../special-topics/variables.md#formatting) (bold, italic, colors etc).\n"
 msgstr ""
 "wzór linii informacji o zdjęciu\n"
-": Określa format informacji do wyświetlenia w [linii informacji o obrazie](../module-reference/utility-modules/darkroom/image-info-line.md). Możesz korzystać z dowolnych [zmiennych](../special-topics/variables.md) oraz z `$(NL)` dla nowej linii. Możesz także zastosować [formatowanie](../special-topics/variables.md#formatowanie) (pogrubienie, kursywę, kolory, etc).\n"
+": Określa format informacji do wyświetlenia w [linii informacji o obrazie]"
+"(../module-reference/utility-modules/darkroom/image-info-line.md). Możesz "
+"korzystać z dowolnych [zmiennych](../special-topics/variables.md) oraz z `$"
+"(NL)` dla nowej linii. Możesz także zastosować [formatowanie](../special-"
+"topics/variables.md#formatting) (pogrubienie, kursywę, kolory, etc).\n"
 
 #. type: Plain text
 #: content/preferences-settings/darkroom.md
@@ -5199,7 +5293,12 @@ msgid ""
 ": Control how [processing modules](../module-reference/processing-modules) are expanded in the darkroom. If this option is enabled, expanding a module by clicking collapses any currently expanded module. If you want to expand a module without collapsing the others you can do so with Shift+click. Disabling this option inverts the meaning of click and Shift+click (default on).\n"
 msgstr ""
 "rozwiń jeden moduł na raz\n"
-": Kontroluj, w jaki sposób [moduły produkcyjne](../module-reference/processing-modules) są rozwijane w ciemni. Jeśli ta opcja jest włączona, rozwinięcie modułu przez kliknięcie powoduje zwinięcie dowolnego aktualnie rozwiniętego modułu. Jeśli chcesz rozwinąć moduł bez zwijania innych, możesz to zrobić, naciskając Shift+LPM. Wyłączenie tej opcji zamienia znaczenie kliknięcia i Shift+LPM (domyślnie włączone).\n"
+": Kontroluj, w jaki sposób [moduły produkcyjne](../module-reference/"
+"processing-modules) są rozwijane w ciemni. Jeśli ta opcja jest włączona, "
+"rozwinięcie modułu przez kliknięcie powoduje zwinięcie dowolnego aktualnie "
+"rozwiniętego modułu. Jeśli chcesz rozwinąć moduł bez zwijania innych, możesz "
+"to zrobić, naciskając Shift+lpm. Wyłączenie tej opcji zamienia znaczenie "
+"kliknięcia i Shift+lpm (domyślnie włączone).\n"
 
 #. type: Plain text
 #: content/preferences-settings/darkroom.md
@@ -6100,7 +6199,11 @@ msgid ""
 ": A shortcut can sometimes have multiple possible _effects_ on a given _element_. For example, a button can be activated as if it was pressed with a plain mouse-click or as if it was pressed with Ctrl+click. A slider's value can be edited, increased/decreased or reset.\n"
 msgstr ""
 "efekt\n"
-": Skrót może czasami wywierać wiele możliwych _efektów_ na dany _element_. Na przykład, przycisk może być aktywowany tak, jakby został naciśnięty zwykłym kliknięciem myszy lub tak, jakby został naciśnięty za pomocą Ctrl+LPM. Wartość suwaka można edytować, zwiększać/zmniejszać lub resetować.\n"
+": Skrót może czasami wywierać wiele możliwych _efektów_ na dany _element_. "
+"Na przykład, przycisk może być aktywowany tak, jakby został naciśnięty "
+"zwykłym kliknięciem myszy lub tak, jakby został naciśnięty za pomocą "
+"Ctrl+lpm. Wartość suwaka można edytować, zwiększać/zmniejszać lub "
+"resetować.\n"
 
 #. type: Plain text
 #: content/preferences-settings/shortcuts.md
@@ -7246,7 +7349,9 @@ msgstr "powiększenie"
 #: content/darkroom/overview.md
 #, no-wrap
 msgid "Middle-click on the center panel cycle between \"fit to screen\", 1:1 and 2:1 zoom. \n"
-msgstr "Kliknij ŚPM na środkowym panelu, aby przełączać się pomiędzy \"dopasowaniem do ekranu\" oraz powiększeniami 1:1 i 2:1. \n"
+msgstr ""
+"Kliknij śpm na środkowym panelu, aby przełączać się pomiędzy \"dopasowaniem "
+"do ekranu\" oraz powiększeniami 1:1 i 2:1. \n"
 
 #. type: Plain text
 #: content/darkroom/overview.md
@@ -7357,7 +7462,10 @@ msgid ""
 ": A graphical depiction of the image's light levels and colors. This module can be moved to the left-hand panel if desired (see [preferences > miscellaneous > position of the scopes module](../preferences-settings/miscellaneous.md)).\n"
 msgstr ""
 "[analiza obrazu](../module-reference/utility-modules/shared/scopes.md)\n"
-": Graficzne przedstawienie poziomów świateł i kolorów zdjęcia.\n"
+": Graficzne przedstawienie poziomów świateł i kolorów zdjęcia. Ten moduł "
+"może w razie potrzeby zostać przesunięty do lewego panelu (p. [ustawienia > "
+"różne > położenie modułu analizy obrazu](../preferences-settings/"
+"miscellaneous.md)).\n"
 
 #. type: Plain text
 #: content/darkroom/darkroom-view-layout.md
@@ -7781,7 +7889,14 @@ msgstr "Kolejność wywołania modułów wewnątrz kolejki przetwarzania został
 #: content/darkroom/pixelpipe/the-pixelpipe-and-module-order.md
 #, no-wrap
 msgid "One of the main reasons to change the module order came about with darktable version 3.0, which introduced the new _scene-referred_ way of working. Version 3.2 formalised this by introducing the _display-referred_ and _scene-referred_ workflows, which are controlled by the [preferences > processing > auto-apply pixel workflow defaults](../../../preferences-settings/processing.md) setting. Starting with version 3.6, _scene-referred_ workflow is now the official recommended (and default) way to use darktable.\n"
-msgstr "Jeden z głównych powodów zmiany kolejności modułów nadszedł wraz z wersją darktable 3.0, wprowadzającą scenocentryczną organizację pracy. Zostało to sformalizowane w wersji 3.2, oferującej już ekrano- i scenocentryczną organizację pracy, kontrolowane przez [ustawienia > przetwarzanie > automatycznie zastosuj model pracy z obrazem](../../../preferences-settings/processing.md). Począwszy od wersji 3.6, scenocentryczna organizacja pracy jest zalecanym (i domyślnym) sposobem korzystania z darktable.\n"
+msgstr ""
+"Jeden z głównych powodów zmiany kolejności modułów nadszedł wraz z wersją "
+"darktable 3.0, wprowadzającą _scenocentryczną_ organizację pracy. Zostało to "
+"sformalizowane w wersji 3.2, oferującej już _ekrano-_ i _scenocentryczną_ "
+"organizację pracy, kontrolowane przez [ustawienia > przetwarzanie > "
+"automatycznie zastosuj model pracy z obrazem](../../../preferences-settings/"
+"processing.md). Począwszy od wersji 3.6, _scenocentryczna_ organizacja pracy "
+"jest zalecanym (i domyślnym) sposobem korzystania z darktable.\n"
 
 #. type: Plain text
 #: content/darkroom/pixelpipe/the-pixelpipe-and-module-order.md
@@ -7817,7 +7932,9 @@ msgstr "W pewnym momencie kolejki przetwarzania wartości pikseli są kompresowa
 #: content/darkroom/pixelpipe/the-pixelpipe-and-module-order.md
 #, no-wrap
 msgid "The remaining modules operate in the non-linear _display-referred_ section of the pixelpipe to produce the final output image.\n"
-msgstr "Pozostałe moduły operują w nieliniowej, ekranocentrycznej sekcji kolejki przetwarzania dla wygenerowania finalnego zdjęcia.\n"
+msgstr ""
+"Pozostałe moduły operują w nieliniowej, _ekranocentrycznej_ sekcji kolejki "
+"przetwarzania dla wygenerowania finalnego zdjęcia.\n"
 
 #. type: Title ##
 #: content/darkroom/pixelpipe/the-pixelpipe-and-module-order.md
@@ -8677,7 +8794,9 @@ msgstr "kontrolki elementów"
 #: content/darkroom/masking-and-blending/masks/parametric.md
 #, no-wrap
 msgid "![parametric element controls](./parametric/parametric-controls.png#w33)\n"
-msgstr "![parametric element controls](./parametric/parametric-controls.png#w33)\n"
+msgstr ""
+"![kontrolki elementu parametrycznego](./parametric/parametric-"
+"controls.png#w33)\n"
 
 #. type: Plain text
 #: content/darkroom/masking-and-blending/masks/parametric.md
@@ -9059,7 +9178,7 @@ msgstr "Kliknij jeden z przycisków kształtów na [pasku narzędzi](./mask-pane
 #: content/darkroom/masking-and-blending/masks/drawn.md
 #, no-wrap
 msgid "![shape icons](./drawn/shape-icons.png#w33)\n"
-msgstr "![shape icons](./drawn/shape-icons.png#w33)\n"
+msgstr "![ikony kształtu](./drawn/shape-icons.png#w33)\n"
 
 #. type: Plain text
 #: content/darkroom/masking-and-blending/masks/drawn.md
@@ -10737,7 +10856,11 @@ msgstr "Poniższe obrazy przedstawiają efekt działania grupy składającej si�
 #: content/darkroom/masking-and-blending/masks/groups-and-operators.md
 #, no-wrap
 msgid "![maximum (union)](./groups-and-operators/op-maximum.png#w25#inline) ![minimum (intersection)](./groups-and-operators/op-minimum.png#w25#inline) ![difference](./groups-and-operators/op-difference.png#w25#inline) ![exclusion](./groups-and-operators/op-exclusion.png#w25#inline)\n"
-msgstr "![maximum (union)](./groups-and-operators/op-maximum.png#w25#inline) ![minimum (intersection)](./groups-and-operators/op-minimum.png#w25#inline) ![difference](./groups-and-operators/op-difference.png#w25#inline) ![exclusion](./groups-and-operators/op-exclusion.png#w25#inline)\n"
+msgstr ""
+"![maximum (unia)](./groups-and-operators/op-maximum.png#w25#inline) "
+"![minimum (różnica)](./groups-and-operators/op-minimum.png#w25#inline) "
+"![difference](./groups-and-operators/op-difference.png#w25#inline) "
+"![wyłączenie](./groups-and-operators/op-exclusion.png#w25#inline)\n"
 
 #. type: Plain text
 #: content/darkroom/masking-and-blending/masks/groups-and-operators.md
@@ -10801,19 +10924,28 @@ msgstr "Maski nie ograniczają się jedynie do stanu „włączona” lub „wy�
 #: content/darkroom/masking-and-blending/masks/groups-and-operators.md
 #, no-wrap
 msgid "![maximum (union)](./groups-and-operators/soft-maximum.png#w33#inline) ![screen (smooth union)](./groups-and-operators/soft-screen.png#w33#inline) ![sum (additive union)](./groups-and-operators/soft-sum.png#w33#inline)\n"
-msgstr "![maximum (union)](./groups-and-operators/soft-maximum.png#w33#inline) ![screen (smooth union)](./groups-and-operators/soft-screen.png#w33#inline) ![sum (additive union)](./groups-and-operators/soft-sum.png#w33#inline)\n"
+msgstr ""
+"![maximum (unia)](./groups-and-operators/soft-maximum.png#w33#inline) "
+"![przesiewanie (gładka unia)](./groups-and-operators/soft-"
+"screen.png#w33#inline) ![suma (unia addytywna)](./groups-and-operators/soft-"
+"sum.png#w33#inline)\n"
 
 #. type: Plain text
 #: content/darkroom/masking-and-blending/masks/groups-and-operators.md
 #, no-wrap
 msgid "_From left to right: maximum (union), screen (smooth union), sum (additive union), with feathered circles._\n"
-msgstr "_Od lewej: maksimum (suma), ekranowanie (screen / wygładzona suma), suma (suma addytywna) – z użyciem kół o miękkich krawędziach._\n"
+msgstr ""
+"_Od lewej: maksimum (suma), przesiewanie (screen / wygładzona suma), suma "
+"(suma addytywna) – z użyciem kół o miękkich krawędziach._\n"
 
 #. type: Plain text
 #: content/darkroom/masking-and-blending/masks/groups-and-operators.md
 #, no-wrap
 msgid "![minimum (intersection)](./groups-and-operators/soft-minimum.png#w33#inline) ![product (smooth intersection)](./groups-and-operators/soft-product.png#w33#inline)\n"
-msgstr "![minimum (intersection)](./groups-and-operators/soft-minimum.png#w33#inline) ![product (smooth intersection)](./groups-and-operators/soft-product.png#w33#inline)\n"
+msgstr ""
+"![minimum (różnica)](./groups-and-operators/soft-minimum.png#w33#inline) "
+"![iloczyn (gładka różnica)](./groups-and-operators/soft-"
+"product.png#w33#inline)\n"
 
 #. type: Plain text
 #: content/darkroom/masking-and-blending/masks/groups-and-operators.md
@@ -10873,7 +11005,10 @@ msgstr "Operator _różnica_ zachowuje najniższy element i wycina z niego wszys
 #: content/darkroom/masking-and-blending/masks/groups-and-operators.md
 #, no-wrap
 msgid "![difference](./groups-and-operators/order-difference.png#w33#inline) ![difference, members swapped](./groups-and-operators/order-difference-swapped.png#w33#inline)\n"
-msgstr "![difference](./groups-and-operators/order-difference.png#w33#inline) ![difference, members swapped](./groups-and-operators/order-difference-swapped.png#w33#inline)\n"
+msgstr ""
+"![różnica](./groups-and-operators/order-difference.png#w33#inline) "
+"![różnica, zamiana członków](./groups-and-operators/order-difference-"
+"swapped.png#w33#inline)\n"
 
 #. type: Plain text
 #: content/darkroom/masking-and-blending/masks/groups-and-operators.md
@@ -10933,7 +11068,7 @@ msgstr "Przypuśćmy, że chcesz przyciemnić niebo na tym zdjęciu za pomocą m
 #: content/darkroom/masking-and-blending/masks/groups-and-operators.md
 #, no-wrap
 msgid "![the photo](./groups-and-operators/sky-tree.png#w50)\n"
-msgstr "![the photo](./groups-and-operators/sky-tree.png#w50)\n"
+msgstr "![fotografia](./groups-and-operators/sky-tree.png#w50)\n"
 
 #. type: Plain text
 #: content/darkroom/masking-and-blending/masks/groups-and-operators.md
@@ -10963,7 +11098,7 @@ msgstr "Odczytujemy to jako „sumę _nieba_ i _drzewa_”, a więc maska obejmu
 #: content/darkroom/masking-and-blending/masks/groups-and-operators.md
 #, no-wrap
 msgid "![sky and tree](./groups-and-operators/sky-tree-union.png#w50)\n"
-msgstr "![sky and tree](./groups-and-operators/sky-tree-union.png#w50)\n"
+msgstr "![niebo i drzewa](./groups-and-operators/sky-tree-union.png#w50)\n"
 
 #. type: Plain text
 #: content/darkroom/masking-and-blending/masks/groups-and-operators.md
@@ -10993,7 +11128,8 @@ msgstr "Czyta się to jako „_niebo_ minus _drzewo_”, co jest dokładnie tym,
 #: content/darkroom/masking-and-blending/masks/groups-and-operators.md
 #, no-wrap
 msgid "![sky minus tree](./groups-and-operators/sky-tree-difference.png#w50)\n"
-msgstr "![sky minus tree](./groups-and-operators/sky-tree-difference.png#w50)\n"
+msgstr ""
+"![niebo minus drzewa](./groups-and-operators/sky-tree-difference.png#w50)\n"
 
 #. type: Plain text
 #: content/darkroom/masking-and-blending/masks/groups-and-operators.md
@@ -11005,7 +11141,8 @@ msgstr "Jeśli zamienisz te dwa elementy miejscami, otrzymasz „_drzewo_ minus 
 #: content/darkroom/masking-and-blending/masks/groups-and-operators.md
 #, no-wrap
 msgid "![tree minus sky](./groups-and-operators/sky-tree-swapped.png#w50)\n"
-msgstr "![tree minus sky](./groups-and-operators/sky-tree-swapped.png#w50)\n"
+msgstr ""
+"![drzewo minus niebo](./groups-and-operators/sky-tree-swapped.png#w50)\n"
 
 #. type: Title ##
 #: content/darkroom/masking-and-blending/masks/groups-and-operators.md
@@ -11023,7 +11160,7 @@ msgstr "Załóżmy teraz, że na zdjęciu znajduje się również jezioro, któr
 #: content/darkroom/masking-and-blending/masks/groups-and-operators.md
 #, no-wrap
 msgid "![the photo with a lake](./groups-and-operators/lake-sky-tree.png#w50)\n"
-msgstr "![the photo with a lake](./groups-and-operators/lake-sky-tree.png#w50)\n"
+msgstr "![zdjęcie z jeziorem](./groups-and-operators/lake-sky-tree.png#w50)\n"
 
 #. type: Plain text
 #: content/darkroom/masking-and-blending/masks/groups-and-operators.md
@@ -11055,7 +11192,9 @@ msgstr "_Różnica_ usuwa wszystko, co znajduje się powyżej jej najniższego e
 #: content/darkroom/masking-and-blending/masks/groups-and-operators.md
 #, no-wrap
 msgid "![sky minus lake and tree](./groups-and-operators/lake-sky-tree-difference.png#w50)\n"
-msgstr "![sky minus lake and tree](./groups-and-operators/lake-sky-tree-difference.png#w50)\n"
+msgstr ""
+"![niebo minus jezioro i drzewo](./groups-and-operators/lake-sky-tree-"
+"difference.png#w50)\n"
 
 #. type: Plain text
 #: content/darkroom/masking-and-blending/masks/groups-and-operators.md
@@ -11089,7 +11228,8 @@ msgstr "Odczytujemy to jako „obszar _do przyciemnienia_ minus _drzewo_”, prz
 #: content/darkroom/masking-and-blending/masks/groups-and-operators.md
 #, no-wrap
 msgid "![the correct mask](./groups-and-operators/lake-sky-tree-correct.png#w50)\n"
-msgstr "![the correct mask](./groups-and-operators/lake-sky-tree-correct.png#w50)\n"
+msgstr ""
+"![poprawna maska](./groups-and-operators/lake-sky-tree-correct.png#w50)\n"
 
 #. type: Plain text
 #: content/darkroom/masking-and-blending/masks/groups-and-operators.md
@@ -11129,7 +11269,9 @@ msgstr "Wybierz układ, który lepiej odpowiada twojemu sposobowi myślenia o zd
 #: content/darkroom/masking-and-blending/masks/groups-and-operators.md
 #, no-wrap
 msgid "![the example in the mask panel](./groups-and-operators/sky-lake-tree-panel.png#w50)\n"
-msgstr "![the example in the mask panel](./groups-and-operators/sky-lake-tree-panel.png#w50)\n"
+msgstr ""
+"![przykład w panelu maski](./groups-and-operators/sky-lake-tree-"
+"panel.png#w50)\n"
 
 #. type: Plain text
 #: content/darkroom/masking-and-blending/masks/groups-and-operators.md
@@ -12352,7 +12494,7 @@ msgstr "Podczas tworzenia lub edycji presetu dostępne jest poniższe okno dialo
 #: content/darkroom/processing-modules/presets.md
 #, no-wrap
 msgid "![new preset](./presets/new_preset.png#w50)\n"
-msgstr "![new preset](./presets/new_preset.png#w50)\n"
+msgstr "![nowy preset](./presets/new_preset.png#w50)\n"
 
 #. type: Plain text
 #: content/darkroom/processing-modules/presets.md
@@ -12391,8 +12533,14 @@ msgid ""
 "auto apply this preset to matching images _(processing modules only)_\n"
 ": Check this box to automatically apply this preset to matching images when they are opened in the darkroom for the first time (you can reapply such automatic presets by Ctrl+clicking on the _reset_ button in the [module header](./module-header.md)). Additional controls will appear to allow you to define which images the preset will be applied to based on image Exif data (see below).\n"
 msgstr ""
-"automatycznie zastosuj to ustawienie do pasujących zdjęć (tylko _moduły produkcyjne_)\n"
-": Zaznacz tę opcję, jeśli chcesz, aby preset był automatycznie stosowany do pasujących zdjęć, kiedy otwierane są po raz pierwszy w ciemni (możesz ponownie zastosować takie automatyczne presety poprzez Ctrl+LPM na klawiszu _resetu_ na [nagłówku modułu](./module-header.md)). Pojawią się dodatkowe kontrolki dla określenia danych Exif, które zdjęcia muszą spełniać, aby ten preset został do nich automatycznie zastosowany (p. niżej).\n"
+"automatycznie zastosuj to ustawienie do pasujących zdjęć (tylko _moduły "
+"produkcyjne_)\n"
+": Zaznacz tę opcję, jeśli chcesz, aby preset był automatycznie stosowany do "
+"pasujących zdjęć, kiedy otwierane są po raz pierwszy w ciemni (możesz "
+"ponownie zastosować takie automatyczne presety poprzez Ctrl+lpm na klawiszu "
+"_resetu_ na [nagłówku modułu](./module-header.md)). Pojawią się dodatkowe "
+"kontrolki dla określenia danych Exif, które zdjęcia muszą spełniać, aby ten "
+"preset został do nich automatycznie zastosowany (p. niżej).\n"
 
 #. type: Plain text
 #: content/darkroom/processing-modules/presets.md
@@ -12411,7 +12559,11 @@ msgstr ": W powyższym przykładzie w oknie dialogowym zdefiniowano następując
 #: content/darkroom/processing-modules/presets.md
 #, no-wrap
 msgid ": _The [image information](../../module-reference/utility-modules/shared/image-information.md) module displays the camera model and lens name for each image. Use this to ensure you have the correct spelling._\n"
-msgstr ": Moduł [informacji o obrazie](../../module-reference/utility-modules/shared/image-information.md) wyświetla dla każdego zdjęcia model aparatu i nazwę obiektywu. Skorzystaj z tej opcji, jeśli chcesz dokładnie sprawdzić te nazwy.\n"
+msgstr ""
+": _Moduł [informacji o obrazie](../../module-reference/utility-modules/"
+"shared/image-information.md) wyświetla dla każdego zdjęcia model aparatu i "
+"nazwę obiektywu. Skorzystaj z tej opcji, jeśli chcesz dokładnie sprawdzić te "
+"nazwy_.\n"
 
 #. type: Plain text
 #: content/darkroom/processing-modules/presets.md
@@ -12631,7 +12783,9 @@ msgstr "Gdy tylko parametry modułu zostaną zmienione w taki sposób, że nie b
 #: content/darkroom/processing-modules/presets.md
 #, no-wrap
 msgid "This functionality can be disabled in [preferences > darkroom > automatically update module name](../../preferences-settings/darkroom.md#modules).\n"
-msgstr "Tę funkcjonalność można wyłączyć w [ustawienia > ciemnia > automatycznie aktualizuj nazwę modułu](../../preferences-settings/darkroom.md#modu%c5%82y).\n"
+msgstr ""
+"Tę funkcjonalność można wyłączyć w [ustawienia > ciemnia > automatycznie "
+"aktualizuj nazwę modułu](../../preferences-settings/darkroom.md#modules).\n"
 
 #. type: Yaml Front Matter Hash Value: title
 #: content/darkroom/processing-modules/multiple-instances.md
@@ -12649,7 +12803,11 @@ msgstr "Sporo modułów może zostać wykorzystanych w kolejce więcej, niż tyl
 #: content/darkroom/processing-modules/multiple-instances.md
 #, no-wrap
 msgid "As with the base instance of a module, all instances can be moved independently within the pixelpipe either by holding Ctrl+Shift while dragging & dropping or by choosing \"move up\" or \"move down\" in the _multiple instances_ drop-down menu.\n"
-msgstr "Tak jak pierwsza instancja, również wszystkie inne mogą być przesuwane w kolejce albo przez przeciąganie z trzymanymi Ctrl+Shift, albo przez przeciąganie i upuszczenie, albo przez wybór opcji \"przenieś w górę\" lub \"przenieś w dół\" z rozwijalnego menu instancji.\n"
+msgstr ""
+"Tak jak pierwsza instancja, również wszystkie inne mogą być przesuwane w "
+"kolejce albo przez przeciąganie z trzymanymi Ctrl+Shift, albo przez "
+"przeciąganie i upuszczenie, albo przez wybór opcji \"przenieś w górę\" lub "
+"\"przenieś w dół\" z rozwijalnego menu _wielu instancji_.\n"
 
 #. type: Plain text
 #: content/darkroom/processing-modules/multiple-instances.md
@@ -12831,7 +12989,9 @@ msgstr "Falka to oscylacyjna funkcja matematyczna, rozpoczynająca i kończąca 
 #: content/darkroom/processing-modules/wavelets.md
 #, no-wrap
 msgid "![diagram of wavelet functions at three scales above a black-and-white close-up portrait](./wavelets/wavelets-overview.png#w50)\n"
-msgstr "![diagram of wavelet functions at three scales above a black-and-white close-up portrait](./wavelets/wavelets-overview.png#w50)\n"
+msgstr ""
+"![diagram faletki w trzech skalach nad czarno-błaym portretem w zbliżeniu](./"
+"wavelets/wavelets-overview.png#w50)\n"
 
 #. type: Plain text
 #: content/darkroom/processing-modules/wavelets.md
@@ -13046,7 +13206,15 @@ msgstr "węzły"
 #: content/darkroom/processing-modules/curves.md
 #, no-wrap
 msgid "In their default state, curves are straight lines, defined by two anchor nodes at the top-right and bottom-left of the graph. You can move the nodes to modify the curve or generate new nodes by clicking on the curve. Ctrl+click to generate a new node at the x-location of the mouse pointer and the corresponding y-location of the current curve -- this adds a node without the risk of accidentally modifying the curve. Up to 20 nodes can be defined per curve. To remove a node, click on it and drag it out of the widget area.\n"
-msgstr "W domyślnym kształcie krzywe są liniami prostymi, ograniczonymi dwoma węzłami w lewym dolnym i prawym górnym rogu ekranu. W celu modyfikacji krzywej może przesuwać węzły oraz tworzyć nowe, klikając na krzywej. Ctrl+LPM utworzy nowy węzeł o współrzędnej x, odpowiadającej pozycji kursora, i odpowiedniej pozycji y na krzywej – umożliwia to dodanie węzła bez przypadkowej modyfikacji krzywej. Na jedną krzywą możesz zdefiniować maksymalnie 20 węzłów. Jeśli chcesz usunąć węzeł, kliknij na niego i przesuń go poza obszar kontrolki.\n"
+msgstr ""
+"W domyślnym kształcie krzywe są liniami prostymi, ograniczonymi dwoma "
+"węzłami w lewym dolnym i prawym górnym rogu ekranu. W celu modyfikacji "
+"krzywej może przesuwać węzły oraz tworzyć nowe, klikając na krzywej. "
+"Ctrl+lpm utworzy nowy węzeł o współrzędnej x, odpowiadającej pozycji "
+"kursora, i odpowiedniej pozycji y na krzywej – umożliwia to dodanie węzła "
+"bez przypadkowej modyfikacji krzywej. Na jedną krzywą możesz zdefiniować "
+"maksymalnie 20 węzłów. Jeśli chcesz usunąć węzeł, kliknij na niego i przesuń "
+"go poza obszar kontrolki.\n"
 
 #. type: Title #
 #: content/darkroom/processing-modules/curves.md
@@ -13212,7 +13380,13 @@ msgstr ""
 #: content/darkroom/processing-modules/module-header.md
 #, no-wrap
 msgid ": Ctrl+click on the on/off button to toggle whether the module has focus. The focus state is usually used to activate any overlays that a module places over the image to control its functionality. For example, the [_crop_](../../../module-reference/processing-modules/crop.md) module only shows the composition and crop guide lines on the image if it has focus. Modules are automatically given focus when expanded.\n"
-msgstr ": Wciśnij Ctrl+LPM na przycisku włączenia, aby przełączyć fokus modułu. Stan fokusu jest głównie używany po to, aby aktywować w module nakładki graficzne, umieszczane na zdjęciu do kontroli działania modułu. Przykładowo moduł [_przycięcia_](../../../module-reference/processing-modules/crop.md) pokazuje na zdjęciu linie kompozycji i cięcia tylko wtedy, kiedy posiada fokus. Moduły automatycznie zyskują fokus, kiedy zostają rozwijane.\n"
+msgstr ""
+": Wciśnij Ctrl+lpm na przycisku włączenia, aby przełączyć fokus modułu. Stan "
+"fokusu jest głównie używany po to, aby aktywować w module nakładki "
+"graficzne, umieszczane na zdjęciu do kontroli działania modułu. Przykładowo "
+"moduł [_przycięcia_](../../../module-reference/processing-modules/crop.md) "
+"pokazuje na zdjęciu linie kompozycji i cięcia tylko wtedy, kiedy posiada "
+"fokus. Moduły automatycznie zyskują fokus, kiedy zostają rozwijane.\n"
 
 #. type: Plain text
 #: content/darkroom/processing-modules/module-header.md
@@ -13248,7 +13422,9 @@ msgid ""
 ": This menu allows you to create, delete, move and rename module instances. Right-click on this icon to directly create a new instance of the module. See the [multiple instances](./multiple-instances.md) section for more information.\n"
 msgstr ""
 "menu wielu instancji\n"
-": Menu pozwala na tworzenie, usuwanie, przesuwanie i zmianę nazwy instancji modułów. PPM na tej ikonie tworzy od razu nową instancję modułu. Zob. [wiele instancji](./multiple-instances.md).\n"
+": Menu pozwala na tworzenie, usuwanie, przesuwanie i zmianę nazwy instancji "
+"modułów. ppm na tej ikonie tworzy od razu nową instancję modułu. Zob. [wiele "
+"instancji](./multiple-instances.md).\n"
 
 #. type: Plain text
 #: content/darkroom/processing-modules/module-header.md
@@ -13258,7 +13434,10 @@ msgid ""
 ": Click to reset all module controls to their default values. Ctrl+click to reapply any automatic [presets](./presets.md) for the module -- if no automatic presets are applicable for this module, Ctrl+click will simply reset to default values (same as click).\n"
 msgstr ""
 "zresetuj parametry\n"
-": Kliknij, aby zresetować wszystkie elementy sterujące modułu do ich wartości domyślnych. Ctrl+LPM, aby ponownie zastosować automatyczne [presety](./presets.md) dla tego modułu – jeśli ich nie ma, Ctrl+PPM zresetuje je po prostu do wartości domyślnych (identycznie, jak LPM).\n"
+": Kliknij, aby zresetować wszystkie elementy sterujące modułu do ich "
+"wartości domyślnych. Ctrl+lpm, aby ponownie zastosować automatyczne [presety]"
+"(./presets.md) dla tego modułu – jeśli ich nie ma, Ctrl+ppm zresetuje je po "
+"prostu do wartości domyślnych (identycznie, jak lpm).\n"
 
 #. type: Plain text
 #: content/darkroom/processing-modules/module-header.md
@@ -13274,7 +13453,10 @@ msgstr ""
 #: content/darkroom/processing-modules/module-header.md
 #, no-wrap
 msgid "The visibility of the four icons to the right of the module name can be controlled in [preferences > darkroom > show right-side buttons in processing module headers](../../preferences-settings/darkroom.md#modules).\n"
-msgstr "Widoczność czterech ikon po prawej stronie nazwy modułu może być kontrolowana przez [ustawienia > ciemnia >pokazuj przyciski z prawej strony nagłówków modułów](../../preferences-settings/darkroom.md#modu%c5%82y).\n"
+msgstr ""
+"Widoczność czterech ikon po prawej stronie nazwy modułu może być "
+"kontrolowana przez [ustawienia > ciemnia >pokazuj przyciski z prawej strony "
+"nagłówków modułów](../../preferences-settings/darkroom.md#modules).\n"
 
 #. type: Title #
 #: content/darkroom/processing-modules/module-controls.md
@@ -13397,8 +13579,11 @@ msgid ""
 "left-click (set)\n"
 ": Click anywhere in the slider area to set the value. You can also click and drag to change it. You don't have to aim for the triangle or even the line -- you can click anywhere in the entire height of the slider, including the label.\n"
 msgstr ""
-"kliknięcie LPM\n"
-": Kliknij gdziekolwiek w obszarze suwaka, żeby ustawić jego wartość. Możesz również kliknąć i przesunąć suwak w celu zmiany jego wartości. Nie musisz klikać dokładnie w trójkąt czy linię -- możesz kliknąć gdziekolwiek w obszarze suwaka, nawet na jego etykietę.\n"
+"kliknięcie lpm\n"
+": Kliknij gdziekolwiek w obszarze suwaka, żeby ustawić jego wartość. Możesz "
+"również kliknąć i przesunąć suwak w celu zmiany jego wartości. Nie musisz "
+"klikać dokładnie w trójkąt czy linię -- możesz kliknąć gdziekolwiek w "
+"obszarze suwaka, nawet na jego etykietę.\n"
 
 #. type: Plain text
 #: content/darkroom/processing-modules/module-controls.md
@@ -13408,7 +13593,11 @@ msgid ""
 ": Hover over the slider with your mouse, then use your mouse wheel to adjust the value. You can alter the default speed at which the mouse scroll adjusts a slider by scrolling over that slider while in [visual shortcut mapping mode](../../preferences-settings/shortcuts.md#visual-shortcut-mapping).\n"
 msgstr ""
 "rolka myszy (dostosuj)\n"
-": Najedź kursorem myszy na suwak, a następnie użyj rolki myszy, aby dostosować wartość. Możesz zmienić domyślną prędkość, z jaką przewijanie myszy dostosowuje suwak, przewijając ten suwak w [trybie wizualnego mapowania skrótów](../../preferences-settings/shortcuts.md#wizualne-mapowanie-skr%c3%b3t%c3%b3w-klawiszowych).\n"
+": Najedź kursorem myszy na suwak, a następnie użyj rolki myszy, aby "
+"dostosować wartość. Możesz zmienić domyślną prędkość, z jaką przewijanie "
+"myszy dostosowuje suwak, przewijając ten suwak w [trybie wizualnego "
+"mapowania skrótów](../../preferences-settings/shortcuts.md#visual-shortcut-"
+"mapping).\n"
 
 #. type: Plain text
 #: content/darkroom/processing-modules/module-controls.md
@@ -13418,7 +13607,9 @@ msgid ""
 ": When the slider has focus you can hover over the slider with your mouse, then use your keyboard's arrow keys (←/↓ and →/↑) to adjust the value. In order to give focus to the widget without changing the current value you can right-click, then right-click again.\n"
 msgstr ""
 "klawisze strzałek na klawiaturze (dostosowywanie)\n"
-": Kiedy suwak jest wybrany, możesz przesunąć nad niego kursor myszy, by przy pomocy klawiszy strzałek (←/↓ oraz →/↑) określić wskazywaną wartość. W celu wyboru suwaka bez zmiany bieżącej wartości kliknij dwa razy PPM.\n"
+": Kiedy suwak jest wybrany, możesz przesunąć nad niego kursor myszy, by przy "
+"pomocy klawiszy strzałek (←/↓ oraz →/↑) określić wskazywaną wartość. W celu "
+"wyboru suwaka bez zmiany bieżącej wartości kliknij dwa razy ppm.\n"
 
 #. type: Plain text
 #: content/darkroom/processing-modules/module-controls.md
@@ -13427,8 +13618,10 @@ msgid ""
 "right-click (pop-up edit)\n"
 ": When your mouse is over a slider right-clicking enables a multi-functional pop-up below the slider for fine control with your mouse or numerical entry using the keyboard.\n"
 msgstr ""
-"PPM (menu kontekstowe)\n"
-": Kiedy kursor znajduje się nad suwakiem, PPM wyświetli pod suwakiem kontrolkę, którą możesz sterować przy użyciu myszki lub klawiszy numerycznych z klawiatury.\n"
+"ppm (menu kontekstowe)\n"
+": Kiedy kursor znajduje się nad suwakiem, ppm wyświetli pod suwakiem "
+"kontrolkę, którą możesz sterować przy użyciu myszki lub klawiszy "
+"numerycznych z klawiatury.\n"
 
 #. type: Plain text
 #: content/darkroom/processing-modules/module-controls.md
@@ -13656,7 +13849,7 @@ msgstr "Moduły produkcyjne znajdują się w prawym panelu ciemni:\n"
 #: content/darkroom/organization/overview.md
 #, no-wrap
 msgid "![organization](./organization/organization.png#w33)\n"
-msgstr "![organization](./organization/organization.png#w33)\n"
+msgstr "![organizacja](./organization/organization.png#w33)\n"
 
 #. type: Plain text
 #: content/darkroom/organization/overview.md
@@ -13705,7 +13898,9 @@ msgid ""
 ": A menu that allows you to access stored module layout presets and create your own (via the \"manage presets..\" option). You can also directly access the \"manage presets\" dialog by Ctrl+clicking on the presets menu.\n"
 msgstr ""
 "[menu presetów](./manage-module-layouts.md)\n"
-": Menu dające dostęp to zapisanych presetów modułów i tworzenia własnych (z opcji \"zarządzaj presetami...\"). Opcję \"zarządzaj presetami\" możesz również wywołać bezpośrednio poprzez Ctrl+LPM na menu presetów.\n"
+": Menu dające dostęp to zapisanych presetów modułów i tworzenia własnych (z "
+"opcji \"zarządzaj presetami...\"). Opcję \"zarządzaj presetami\" możesz "
+"również wywołać bezpośrednio poprzez Ctrl+lpm na menu presetów.\n"
 
 #. type: Plain text
 #: content/darkroom/organization/overview.md
@@ -13717,7 +13912,10 @@ msgstr "Kliknij raz na ikonie grup modułów (włączając aktywną grupę), aby
 #: content/darkroom/organization/overview.md
 #, no-wrap
 msgid "You can change which widgets appear in the quick access panel and which modules appear in the module groups, by right-clicking the appropriate icon.\n"
-msgstr "Możesz decydować, które widżety pojawią się w panelu szybkiego dostępu oraz które moduły pojawią się w grupach modułów, klikając PPM na odpowiedniej ikonie.\n"
+msgstr ""
+"Możesz decydować, które widżety pojawią się w panelu szybkiego dostępu oraz "
+"które moduły pojawią się w grupach modułów, klikając ppm na odpowiedniej "
+"ikonie.\n"
 
 #. type: Title #
 #: content/darkroom/organization/overview.md
@@ -13830,7 +14028,10 @@ msgstr "_organizacja pracy: scenocentryczna_ i _organizacja pracy: ekranocentryc
 #: content/darkroom/organization/module-groups.md
 #, no-wrap
 msgid "These presets define groups of modules relevant to the [scene-referred and display-referred workflows](../pixelpipe/the-pixelpipe-and-module-order.md#module-order-and-workflows), sorted into groups as shown below:\n"
-msgstr "Te presety definiują grupy modułów, odnoszące się do [sceno- i ekranocentrycznej](../pixelpipe/the-pixelpipe-and-module-order.md#kolejno%c5%9b%c4%87-modu%c5%82%c3%b3w-i-organizacja-pracy) organizacji pracy i poukładane w grupach, jak poniżej:\n"
+msgstr ""
+"Te presety definiują grupy modułów, odnoszące się do [sceno- i "
+"ekranocentrycznej](../pixelpipe/the-pixelpipe-and-module-order.md#module-"
+"order-and-workflows) organizacji pracy i poukładane w grupach, jak poniżej:\n"
 
 #. type: Plain text
 #: content/darkroom/organization/module-groups.md
@@ -13987,7 +14188,11 @@ msgstr "![zarządzanie układami modułu](./manage-module-layouts/manage-module-
 #: content/darkroom/organization/manage-module-layouts.md
 #, no-wrap
 msgid "This maintenance screen can be accessed from the _presets_ menu beside the module search box or module group icons (below the scopes module in the darkroom view). Ctrl+click on the preset menu to open this screen directly.\n"
-msgstr "To okno może być wywołane z menu _presetów_, znajdującym się powyżej paska wyszukiwania modułów lub ikon grup modułów (poniżej modułu analizy obrazu w widoku ciemni). Ctrl+LPM na menu presetów oferuje bezpośredni dostęp do tego ekranu.\n"
+msgstr ""
+"To okno może być wywołane z menu _presetów_, znajdującym się powyżej paska "
+"wyszukiwania modułów lub ikon grup modułów (poniżej modułu analizy obrazu w "
+"widoku ciemni). Ctrl+lpm na menu presetów oferuje bezpośredni dostęp do tego "
+"ekranu.\n"
 
 #. type: Plain text
 #: content/darkroom/organization/manage-module-layouts.md
@@ -14045,7 +14250,9 @@ msgid ""
 ": Rename the current preset (user-defined presets only). Right-click to bring up a menu that can be used to copy, paste, select all, delete or insert an emoji).\n"
 msgstr ""
 "zmień nazwę\n"
-": Zmienia nazwę bieżącego presetu (tylko presety użytkownika). PPM, jeśli chcesz przywołać okienko, w którym możesz skopiować, wkleić, wybrać wszystkie, usunąć bądź wstawić emoji).\n"
+": Zmienia nazwę bieżącego presetu (tylko presety użytkownika). ppm, jeśli "
+"chcesz przywołać okienko, w którym możesz skopiować, wkleić, wybrać "
+"wszystkie, usunąć bądź wstawić emoji).\n"
 
 #. type: Plain text
 #: content/darkroom/organization/manage-module-layouts.md
@@ -14171,7 +14378,9 @@ msgid ""
 ": Rename a module group by clicking on the group name and typing. Right-click to bring up a menu that can be used to copy, paste, select all, delete or insert an emoji)\n"
 msgstr ""
 "zmiana nazwy grupy\n"
-": Nazwę grupy zmienisz, klikając na jej nazwie i wprowadzając nową. PPM wyświetli menu, pozwalające na kopiowanie, wklejanie, zaznaczenie całości, usunięcie nazwy bądź wstawienie emoji.\n"
+": Nazwę grupy zmienisz, klikając na jej nazwie i wprowadzając nową. ppm "
+"wyświetli menu, pozwalające na kopiowanie, wklejanie, zaznaczenie całości, "
+"usunięcie nazwy bądź wstawienie emoji.\n"
 
 #. type: Yaml Front Matter Hash Value: title
 #: content/special-topics/mem-performance.md
@@ -14892,7 +15101,7 @@ msgstr "Na narzędzie składają się trzy karty w górnej części oraz wyjści
 #: content/special-topics/darktable-chart/usage.md
 #, no-wrap
 msgid "![usage](./usage/darktable-chart-usage.png#w75)\n"
-msgstr "![usage](./usage/darktable-chart-usage.png#w75)\n"
+msgstr "![użycie](./usage/darktable-chart-usage.png#w75)\n"
 
 #. type: Plain text
 #: content/special-topics/darktable-chart/usage.md
@@ -15437,7 +15646,9 @@ msgstr "Wszystkie wzorce traktowane są jako proste porównania łańcuchów zna
 #: content/special-topics/variables.md
 #, no-wrap
 msgid "The following string replacement functions are provided, where `var` is one of the variables listed above:\n"
-msgstr "Poniżej znajduje się lista funkcji zamieniających łańcuchy znakowe, gdzie 'var' jest jedną ze zmiennych, opisanych poniżej:\n"
+msgstr ""
+"Poniżej znajduje się lista funkcji zamieniających łańcuchy znakowe, gdzie "
+"`var` jest jedną ze zmiennych, opisanych poniżej:\n"
 
 #. type: Fenced code block
 #: content/special-topics/variables.md
@@ -15531,7 +15742,10 @@ msgstr "Wzorce informacji o obrazie obsługują [znaczniki markup](https://docs.
 #: content/special-topics/variables.md
 #, no-wrap
 msgid "`<span alpha='1%'>$(OPENCL_ACTIVATED/no/<span foreground='red' weight='heavy' size='xx-large' alpha='100%'>OPENCL ACTIVATION FAILED</span>$(NL))</span>`\n"
-msgstr "`<span alpha='1%'>$(OPENCL_ACTIVATED/no/<span foreground='red' weight='heavy' size='xx-large' alpha='100%'>OPENCL ACTIVATION FAILED</span>$(NL))</span>`\n"
+msgstr ""
+"`<span alpha='1%'>$(OPENCL_ACTIVATED/no/<span foreground='red' "
+"weight='heavy' size='xx-large' alpha='100%'>AKTYWACJA OPENCL NIEUDANA</span>$"
+"(NL))</span>`\n"
 
 #. type: Yaml Front Matter Hash Value: title
 #: content/special-topics/test-environment.md
@@ -15710,7 +15924,9 @@ msgstr ""
 #: content/special-topics/test-environment.md
 #, no-wrap
 msgid "  /Applications/darktable-nightly.app/Contents/MacOS/darktable --configdir /path/to/new/config/dir\n"
-msgstr "  /Applications/darktable-nightly.app/Contents/MacOS/darktable --configdir /path/to/new/config/dir\n"
+msgstr ""
+"  /Applications/darktable-nightly.app/Contents/MacOS/darktable --configdir /"
+"nowy/katalog/konfiguracyjny\n"
 
 #. type: Plain text
 #: content/special-topics/test-environment.md
@@ -15788,7 +16004,9 @@ msgstr ""
 #: content/special-topics/test-environment.md
 #, no-wrap
 msgid "  --configdir /path-to-test-config-dir --conf write_sidecar_files=never\n"
-msgstr "  --configdir /path-to-test-config-dir --conf write_sidecar_files=never\n"
+msgstr ""
+"  --configdir /ścieżka/do/katalogu/testowego/configu --conf "
+"write_sidecar_files=never\n"
 
 #. type: Plain text
 #: content/special-topics/test-environment.md
@@ -15804,19 +16022,25 @@ msgstr ""
 #: content/special-topics/test-environment.md
 #, no-wrap
 msgid "  --configdir \"C:\\path-to-test-config\" --conf \"write_sidecar_files=never\"\n"
-msgstr "  --configdir \"C:\\path-to-test-config\" --conf \"write_sidecar_files=never\"\n"
+msgstr ""
+"  --configdir \"C:\\ścieżka-do-konfigu-testowego\" --conf "
+"\"write_sidecar_files=never\"\n"
 
 #. type: Fenced code block
 #: content/special-topics/test-environment.md
 #, no-wrap
 msgid "  --configdir /path-to-test-config-dir --conf write_sidecar_files=never --library :memory:\n"
-msgstr "  --configdir /path-to-test-config-dir --conf write_sidecar_files=never --library :memory:\n"
+msgstr ""
+"  --configdir /ścieżka-do-konfiguracji --conf write_sidecar_files=never --"
+"library :memory:\n"
 
 #. type: Fenced code block
 #: content/special-topics/test-environment.md
 #, no-wrap
 msgid "  --configdir \"C:\\path-to-test-config\" --conf \"write_sidecar_files=never\" --library \":memory:\"\n"
-msgstr "  --configdir \"C:\\path-to-test-config\" --conf \"write_sidecar_files=never\" --library \":memory:\"\n"
+msgstr ""
+"  --configdir \"C:\\ścieżka-do-konfiguracji-testowej\" --conf "
+"\"write_sidecar_files=never\" --library \":memory:\"\n"
 
 #. type: Plain text
 #: content/special-topics/test-environment.md
@@ -16546,7 +16770,7 @@ msgid ""
 "for execution on the device\n"
 msgstr ""
 "migraphx_program_compile: Error: ... no kernel image is available\n"
-"for execution on the device\n"
+"do wykonania na urządzeniu\n"
 
 #. type: Plain text
 #: content/special-topics/ai/gpu-acceleration.md
@@ -16683,9 +16907,8 @@ msgstr "`darktable-cltest` jest wywoływane bez parametrów linii poleceń.\n"
 #. type: Yaml Front Matter Hash Value: title
 #: content/special-topics/program-invocation/gimp-integration.md
 #, no-wrap
-#| msgid "image information"
 msgid "gimp integration"
-msgstr "integracja z programem GIMP"
+msgstr "integracja z programem gimp"
 
 #. type: Plain text
 #: content/special-topics/program-invocation/gimp-integration.md
@@ -16702,8 +16925,8 @@ msgid ""
 "                 [thumb <path> <dim>]\n"
 msgstr ""
 "darktable --gimp [version]\n"
-"                 [file <path>]\n"
-"                 [thumb <path> <dim>]\n"
+"                 [file <ścieżka>]\n"
+"                 [thumb <ścieżka> <rozmiar>]\n"
 
 #. type: Plain text
 #: content/special-topics/program-invocation/gimp-integration.md
@@ -16720,7 +16943,7 @@ msgid ""
 "gimp>>>\n"
 msgstr ""
 "<<<gimp\n"
-"<res>\n"
+"<wynik>\n"
 "gimp>>>\n"
 
 #. type: Plain text
@@ -16767,7 +16990,10 @@ msgid ""
 ": - The width and height of the original file as space-separated integers on the second line. These dimensions are informational and may not be accurate. For Raw files these represent the sensor size.\n"
 msgstr ""
 ": - W pierwszym wierszu pełna ścieżka do wyeksportowanego pliku.\n"
-": - W drugim wierszu szerokość i wysokość oryginalnego obrazu w postaci liczb całkowitych rozdzielonych spacją. Wymiary te mają charakter informacyjny i mogą być niedokładne. W przypadku plików RAW odpowiadają rozmiarom matrycy.\n"
+": - W drugim wierszu szerokość i wysokość oryginalnego obrazu w postaci "
+"liczb całkowitych rozdzielonych spacją. Wymiary te mają charakter "
+"informacyjny i mogą być niedokładne. W przypadku plików raw odpowiadają "
+"rozmiarom matrycy.\n"
 
 #. type: Yaml Front Matter Hash Value: title
 #: content/special-topics/program-invocation/invocation-per-OS.md
@@ -17511,7 +17737,7 @@ msgstr "Program darktable-mcp możesz uruchomić z następującymi opcjonalnymi 
 #: content/special-topics/program-invocation/darktable-mcp.md
 #, no-wrap
 msgid "darktable-mcp [--core <darktable options>]\n"
-msgstr "darktable-mcp [--core <darktable options>]\n"
+msgstr "darktable-mcp [--core <opcje darktable>]\n"
 
 #. type: Plain text
 #: content/special-topics/program-invocation/darktable-mcp.md
@@ -17715,7 +17941,10 @@ msgstr "**Uwaga:**\n"
 #: content/special-topics/program-invocation/purge_non_existing_images_sh.md
 #, no-wrap
 msgid "The script must be run in a unix shell, and the `sqlite3` client must be available in the command search path. For Linux systems, this will normally not be an issue. \n"
-msgstr "Skrypt musi być wykonany w powłoce uniksowej, a na ścieżce wyszukiwania musi być dostępny klient `sqlite3'. W systemach linuksowych jest to na ogół tylko formalność. \n"
+msgstr ""
+"Skrypt musi być wykonany w powłoce uniksowej, a na ścieżce wyszukiwania musi "
+"być dostępny klient `sqlite3`. W systemach linuksowych jest to na ogół tylko "
+"formalność. \n"
 
 #. type: Bullet: '2. '
 #: content/special-topics/program-invocation/purge_non_existing_images_sh.md
@@ -18586,7 +18815,21 @@ msgstr "Enkodery nieograniczone bez świateł pierścieniowych mogą wysyłać r
 #: content/special-topics/midi-device-support.md
 #, no-wrap
 msgid "If your device has been successfully configured and connected, you should see messages like \"G#--1 (8) not assigned\" when you press a button (the first is a musical notation code for the \"tone\", the second a numerical representation) or \"CC1,up not assigned\" when adjusting an encoder. You are now ready to assign buttons and encoders to actions. The easiest way to do this for a bunch of them in one go is to press the [visual shortcut mapping](../preferences-settings/shortcuts.md#visual-shortcut-mapping) button (to the left of the preferences button) to enter shortcut visual mapping mode. In this mode, when you hover the mouse over a button or slider, if you then press a key or turn an encoder on the MIDI device, it gets assigned as a shortcut to that widget. You can immediately test it (while staying in mapping mode) by moving the mouse to the middle of the screen (so you don’t accidentally assign it to a different widget) and then repeating the action. Right-click to switch off mapping mode.\n"
-msgstr "Jeśli twoje urządzenie zostało pomyślnie skonfigurowane i podłączone, po naciśnięciu przycisku powinien pojawić się komunikat „G#--1 (8) nie przypisany” (pierwszy to kod zapisu muzycznego „tonu”, drugi to reprezentacja numeryczna ) lub „CC1, up nie przypisane” podczas regulacji enkodera. Możesz teraz przypisać przyciski i kodery do akcji. Najłatwiej zrobić to dla wielu z nich za jednym razem, naciskając przycisk [wizualne mapowanie skrótów](../preferences-settings/shortcuts.md#wizualne-mapowanie-skr%c3%b3t%c3%b3w-klawiszowych) (po lewej stronie przycisku ustawień), aby przejść do trybu mapowania wizualnego skrótów. W tym trybie, gdy najedziesz myszką na przycisk lub suwak, a następnie naciśniesz klawisz lub przekręcisz koder na urządzeniu MIDI, zostanie on przypisany jako skrót do tego widżetu. Możesz od razu to przetestować (pozostając w trybie mapowania) przesuwając myszką na środek ekranu (aby przypadkowo nie przypisać go do innego widżetu), a następnie powtarzając akcję. Kliknij PPM, aby wyłączyć tryb mapowania.\n"
+msgstr ""
+"Jeśli twoje urządzenie zostało pomyślnie skonfigurowane i podłączone, po "
+"naciśnięciu przycisku powinien pojawić się komunikat „G#--1 (8) nie "
+"przypisany” (pierwszy to kod zapisu muzycznego „tonu”, drugi to "
+"reprezentacja numeryczna ) lub „CC1, up nie przypisane” podczas regulacji "
+"enkodera. Możesz teraz przypisać przyciski i kodery do akcji. Najłatwiej "
+"zrobić to dla wielu z nich za jednym razem, naciskając przycisk [wizualne "
+"mapowanie skrótów](../preferences-settings/shortcuts.md#visual-shortcut-"
+"mapping) (po lewej stronie przycisku ustawień), aby przejść do trybu "
+"mapowania wizualnego skrótów. W tym trybie, gdy najedziesz myszką na "
+"przycisk lub suwak, a następnie naciśniesz klawisz lub przekręcisz koder na "
+"urządzeniu MIDI, zostanie on przypisany jako skrót do tego widżetu. Możesz "
+"od razu to przetestować (pozostając w trybie mapowania) przesuwając myszką "
+"na środek ekranu (aby przypadkowo nie przypisać go do innego widżetu), a "
+"następnie powtarzając akcję. Kliknij PPM, aby wyłączyć tryb mapowania.\n"
 
 #. type: Plain text
 #: content/special-topics/midi-device-support.md
@@ -18728,7 +18971,13 @@ msgstr "Akai LPD8 mk2"
 #: content/special-topics/midi-device-support.md
 #, no-wrap
 msgid "The device is [reported as](https://github.com/darktable-org/dtdocs/issues/996) plug and play on Windows (not yet tested on Mac and Linux). Shortcuts were easily assigned following the process described above. Editor software exists for Windows and Mac to customize the device controls (not yet tested).\n"
-msgstr "Według [relacji użytkownika](https://github.com/darktable-org/dtdocs/issues/996) urządzenie działa w systemie Windows od razu po podłączeniu (nie sprawdzono jeszcze w systemach macOS i Linux). Przypisanie skrótów w opisany wyżej sposób nie sprawiło trudności. Dla systemów Windows i macOS dostępny jest edytor do konfiguracji elementów sterujących urządzenia (jeszcze go nie przetestowano).\n"
+msgstr ""
+"Według [relacji użytkownika](https://github.com/darktable-org/dtdocs/issues/"
+"996) urządzenie działa w systemie Windows od razu po podłączeniu (nie "
+"sprawdzono jeszcze na Mac i Linux). Przypisanie skrótów w opisany wyżej "
+"sposób nie sprawiło trudności. Dla Windows i Mac dostępny jest edytor do "
+"konfiguracji elementów sterujących urządzenia (jeszcze go nie przetestowano)"
+".\n"
 
 #. type: Plain text
 #: content/special-topics/midi-device-support.md
@@ -18834,7 +19083,9 @@ msgstr "Tę koncepcję ilustruje poniższe zdjęcie.\n"
 #: content/special-topics/color-pipeline/color-spaces.md
 #, no-wrap
 msgid "![Spectral decomposition of a light emission into 3 RGB intensities](./color-spaces/spectral-decomposition.png#w100)\n"
-msgstr "![Spectral decomposition of a light emission into 3 RGB intensities](./color-spaces/spectral-decomposition.png#w100)\n"
+msgstr ""
+"![Rozkład widmowy emitowanego światła na trzy składowe RGB](./color-spaces/"
+"spectral-decomposition.png#w100)\n"
 
 #. type: Plain text
 #: content/special-topics/color-pipeline/color-spaces.md
@@ -19309,7 +19560,7 @@ msgstr "Chociaż poprzednie definicje są przydatne do nadania znaczenia słowom
 #: content/special-topics/color-pipeline/color-dimensions.md
 #, no-wrap
 msgid "![swatches](./color-dimensions/swatches.png)\n"
-msgstr "![swatches](./color-dimensions/swatches.png)\n"
+msgstr "![próbka koloru](./color-dimensions/swatches.png)\n"
 
 #. type: Plain text
 #: content/special-topics/color-pipeline/color-dimensions.md
@@ -19321,7 +19572,9 @@ msgstr "(Jaskrawość + Chroma) lub (Blask/Jasność + Nasycenie) to dwa różne
 #: content/special-topics/color-pipeline/color-dimensions.md
 #, no-wrap
 msgid "![lightness and chroma to brilliance and saturation](./color-dimensions/lightness-chroma-to-brilliance-saturation.png)\n"
-msgstr "![lightness and chroma to brilliance and saturation](./color-dimensions/lightness-chroma-to-brilliance-saturation.png)\n"
+msgstr ""
+"![Przejście od jasności i chromy do blasku i nasycenia](./color-dimensions/"
+"lightness-chroma-to-brilliance-saturation.png)\n"
 
 #. type: Plain text
 #: content/special-topics/color-pipeline/color-dimensions.md
@@ -19905,7 +20158,13 @@ msgstr "Kolejność sekwencji w grupie ma znaczenie – darktable odczyta listę
 #: content/special-topics/opencl/multiple-devices.md
 #, no-wrap
 msgid "If a pixelpipe process is about to be started and all GPUs in the corresponding group are busy, darktable automatically processes the image on the CPU by default. You can enforce GPU processing by prefixing the list of allowed GPUs with a plus sign `+`. In this case darktable will not use the CPU but rather suspend processing until the next permitted OpenCL device is available.\n"
-msgstr "Jeśli proces kolejki ma zostać uruchomiony, a wszystkie procesory graficzne w odpowiedniej grupie są zajęte, darktable domyślnie automatycznie przetwarza obraz na procesorze. Możesz wymusić przetwarzanie GPU, poprzedzając listę dozwolonych GPU znakiem plus „+”. W tym przypadku darktable nie będzie używał procesora, ale raczej zawiesi przetwarzanie, dopóki następne dozwolone urządzenie OpenCL nie będzie dostępne.\n"
+msgstr ""
+"Jeśli proces kolejki ma zostać uruchomiony, a wszystkie procesory graficzne "
+"w odpowiedniej grupie są zajęte, darktable domyślnie automatycznie "
+"przetwarza obraz na procesorze. Możesz wymusić przetwarzanie GPU, "
+"poprzedzając listę dozwolonych GPU znakiem plus `+`. W tym przypadku "
+"darktable nie będzie używał procesora, ale raczej zawiesi przetwarzanie, "
+"dopóki następne dozwolone urządzenie OpenCL nie będzie dostępne.\n"
 
 #. type: Plain text
 #: content/special-topics/opencl/multiple-devices.md
@@ -20157,7 +20416,12 @@ msgstr "Wiele potencjalnych problemów pojawi się tylko w przypadku bardzo konk
 #: content/special-topics/opencl/still-doesnt-work.md
 #, no-wrap
 msgid "If you are having issues with a specific device (and you have other OpenCL devices available) the first thing to do would be to try disabling just that device -- see [memory & performance tuning](../mem-performance.md#device-specific-opencl-configuration) for more information.\n"
-msgstr "Jeśli masz problemy z konkretnym urządzeniem (a masz dostępne inne urządzenia OpenCL), pierwszą rzeczą, którą należy zrobić, jest wyłączenie właśnie tego urządzenia — zobacz [dostrajanie pamięci i wydajności](../mem-Performance.md#konfiguracja-opencl-dla-urz%c4%85dzenia), aby uzyskać więcej informacji.\n"
+msgstr ""
+"Jeśli masz problemy z konkretnym urządzeniem (a masz dostępne inne "
+"urządzenia OpenCL), pierwszą rzeczą, którą należy zrobić, jest wyłączenie "
+"właśnie tego urządzenia — zobacz [dostrajanie pamięci i wydajności](../mem-"
+"performance.md#device-specific-opencl-configuration), aby uzyskać więcej "
+"informacji.\n"
 
 #. type: Plain text
 #: content/special-topics/opencl/still-doesnt-work.md
@@ -20942,7 +21206,7 @@ msgstr "Umożliwia przeglądanie zdjęć według daty/godziny ich wykonania.\n"
 #: content/module-reference/utility-modules/lighttable/timeline.md
 #, no-wrap
 msgid "![timeline](./timeline/timeline.png)\n"
-msgstr "![timeline](./timeline/timeline.png)\n"
+msgstr "![linia czasu](./timeline/timeline.png)\n"
 
 #. type: Plain text
 #: content/module-reference/utility-modules/lighttable/timeline.md
@@ -21737,11 +22001,13 @@ msgid ""
 msgstr ""
 ": - [_orientacja_](../../processing-modules/orientation.md)\n"
 ": - [_korekcja obiektywu_](../../processing-modules/lens-correction.md)\n"
-": - [_punkt czerni/bieli RAW_](../../processing-modules/raw-black-white-point.md)\n"
+": - [_punkt czerni/bieli raw_](../../processing-modules/raw-black-white-"
+"point.md)\n"
 ": - [_obracanie pikseli_](../../processing-modules/rotate-pixels.md)\n"
 ": - [_skalowanie pikseli_](../../processing-modules/scale-pixels.md)\n"
 ": - [_balans bieli_](../../processing-modules/white-balance.md)\n"
-": - [moduły przestarzałe](../../../darkroom/processing-modules/deprecated.md)\n"
+": - [moduły przestarzałe](../../../darkroom/processing-modules/deprecated.md)"
+"\n"
 
 #. type: Plain text
 #: content/module-reference/utility-modules/shared/copy-paste.md
@@ -21894,14 +22160,19 @@ msgstr "Moduł ten przedstawia na różnych wykresach poziomy światła lub [chr
 #: content/module-reference/utility-modules/shared/scopes.md
 #, no-wrap
 msgid "![scopes module](./scopes/scopes.png#w50)\n"
-msgstr "![scopes module](./scopes/scopes.png#w50)\n"
+msgstr "![moduł zakresów](./scopes/scopes.png#w50)\n"
 
 #. type: Plain text
 #: content/module-reference/utility-modules/shared/scopes.md
 #, no-wrap
-#| msgid "Hover the mouse over the module to reveal buttons that can be used to adjust the display. The buttons on the left-hand-side are used to choose the display mode, from left-to-right: vectorscope, waveform, rgb parade and histogram. The buttons on the right-hand-side control how the plot for the current scope is drawn.\n"
 msgid "Hover the mouse over the module to reveal buttons that can be used to adjust the display. The buttons on the left-hand-side are used to choose the display mode, from left-to-right: vectorscope, waveform, split (waveform/vectorscope), rgb parade and histogram. The buttons on the right-hand-side control how the plot for the current scope is drawn.\n"
-msgstr "Najedź kursorem na moduł, aby wyświetlić przyciski służące do dostosowania widoku. Przyciski po lewej stronie pozwalają wybrać tryb wyświetlania. W kolejności od lewej do prawej są to: wektoroskop, rozkład jasności (waveform), podział (rozkład jasności/wektoroskop), wykres falowy RGB i histogram. Przyciski po prawej stronie określają sposób rysowania wykresu w danym trybie.\n"
+msgstr ""
+"Najedź kursorem na moduł, aby wyświetlić przyciski służące do dostosowania "
+"widoku. Przyciski po lewej stronie pozwalają wybrać tryb wyświetlania. W "
+"kolejności od lewej do prawej są to: wektoroskop, rozkład jasności (waveform)"
+", podział (rozkład jasności/wektoroskop), wykres falowy rgb i histogram. "
+"Przyciski po prawej stronie określają sposób rysowania wykresu w danym "
+"trybie.\n"
 
 #. type: Plain text
 #: content/module-reference/utility-modules/shared/scopes.md
@@ -21968,7 +22239,7 @@ msgstr "przebieg (waveform)"
 #: content/module-reference/utility-modules/shared/scopes.md
 #, no-wrap
 msgid "![waveform scope (horizontal)](./scopes/waveform.png#w50)\n"
-msgstr "![waveform scope (horizontal)](./scopes/waveform.png#w50)\n"
+msgstr "![wykres rozkładu jasności (poziomy)](./scopes/waveform.png#w50)\n"
 
 #. type: Plain text
 #: content/module-reference/utility-modules/shared/scopes.md
@@ -22011,7 +22282,8 @@ msgstr "Pierwszy przycisk po prawej stronie przełącza widok między trybem poz
 #: content/module-reference/utility-modules/shared/scopes.md
 #, no-wrap
 msgid "![waveform scope (vertical)](./scopes/waveform-vertical.png#w50)\n"
-msgstr "![waveform scope (vertical)](./scopes/waveform-vertical.png#w50)\n"
+msgstr ""
+"![wykres rozkładu jasności (pionowy)](./scopes/waveform-vertical.png#w50)\n"
 
 #. type: Plain text
 #: content/module-reference/utility-modules/shared/scopes.md
@@ -22035,7 +22307,7 @@ msgstr "parada rgb"
 #: content/module-reference/utility-modules/shared/scopes.md
 #, no-wrap
 msgid "![rgb parade (horizontal)](./scopes/parade.png#w50)\n"
-msgstr "![rgb parade (horizontal)](./scopes/parade.png#w50)\n"
+msgstr "![parada rgb (pozioma)](./scopes/parade.png#w50)\n"
 
 #. type: Plain text
 #: content/module-reference/utility-modules/shared/scopes.md
@@ -22053,7 +22325,7 @@ msgstr "Podobnie jak w przypadku przebiegu, kliknięcie przycisku po prawej stro
 #: content/module-reference/utility-modules/shared/scopes.md
 #, no-wrap
 msgid "![rgb parade (vertical)](./scopes/parade-vertical.png#w50)\n"
-msgstr "![rgb parade (vertical)](./scopes/parade-vertical.png#w50)\n"
+msgstr "![parada rgb (pionowa)](./scopes/parade-vertical.png#w50)\n"
 
 #. type: Plain text
 #: content/module-reference/utility-modules/shared/scopes.md
@@ -22071,7 +22343,7 @@ msgstr "wektoroskop"
 #: content/module-reference/utility-modules/shared/scopes.md
 #, no-wrap
 msgid "![vectorscope](./scopes/vectorscope.png#w50)\n"
-msgstr "![vectorscope](./scopes/vectorscope.png#w50)\n"
+msgstr "![wektoroskop](./scopes/vectorscope.png#w50)\n"
 
 #. type: Plain text
 #: content/module-reference/utility-modules/shared/scopes.md
@@ -22219,7 +22491,11 @@ msgstr "Pierścień barwy nie jest [sprawdzeniem gamutu](../darkroom/gamut/), po
 #: content/module-reference/utility-modules/shared/scopes.md
 #, no-wrap
 msgid "When adjusting an image based upon a color checker, faster and more accurate results will come from using [calibrate with a color checker](../../processing-modules/color-calibration/#extracting-settings-using-a-color-checker) in the _color calibration_ module.\n"
-msgstr "Podczas dostosowywania obrazu w oparciu o wzornik kolorów szybsze i dokładniejsze wyniki uzyskasz dzięki użyciu funkcji [kalibracji za pomocą wzornika](../../processing-modules/color-calibration/#wydobywanie-ustawie%c5%84-z-pomoc%c4%85-pr%c3%b3bnika-koloru) w module _kalibracji kolorów_.\n"
+msgstr ""
+"Podczas dostosowywania obrazu w oparciu o wzornik kolorów szybsze i "
+"dokładniejsze wyniki uzyskasz dzięki użyciu funkcji [kalibracji za pomocą "
+"wzornika](../../processing-modules/color-calibration/#extracting-settings-"
+"using-a-color-checker) w module _kalibracji kolorów_.\n"
 
 #. type: Bullet: '- '
 #: content/module-reference/utility-modules/shared/scopes.md
@@ -22390,7 +22666,9 @@ msgstr "filtrowanie atrybutów"
 #: content/module-reference/utility-modules/shared/collection-filters.md
 #, no-wrap
 msgid "For information about the image attributes you can select, please see the documentation for the [collections](./collections.md/#filtering-attributes) module.\n"
-msgstr "Informacje o tym, jakie atrybuty obrazu możesz wybrać, znajdziesz w dokumentacji modułu [kolekcji](./collections.md/#filtrowanie-atrybut%c3%b3w).\n"
+msgstr ""
+"Informacje o tym, jakie atrybuty obrazu możesz wybrać, znajdziesz w "
+"dokumentacji modułu [kolekcji](./collections.md/#filtering-attributes).\n"
 
 #. type: Plain text
 #: content/module-reference/utility-modules/shared/collection-filters.md
@@ -22542,7 +22820,7 @@ msgstr "Obrazek poniżej przedstawia widget kolorowych etykiet ustawiony tak, ż
 #: content/module-reference/utility-modules/shared/collection-filters.md
 #, no-wrap
 msgid "![color filter](./collection-filters/color-filter.png#w33)\n"
-msgstr "![color filter](./collection-filters/color-filter.png#w33)\n"
+msgstr "![filtr koloru](./collection-filters/color-filter.png#w33)\n"
 
 #. type: Plain text
 #: content/module-reference/utility-modules/shared/collection-filters.md
@@ -22590,7 +22868,7 @@ msgstr "Jest to klasyczny widżet wyboru oceny, który był domyślnie wyświetl
 #: content/module-reference/utility-modules/shared/collection-filters.md
 #, no-wrap
 msgid "![rating filter](./collection-filters/rating-filter.png#w33)\n"
-msgstr "![rating filter](./collection-filters/rating-filter.png#w33)\n"
+msgstr "![filtr ocen](./collection-filters/rating-filter.png#w33)\n"
 
 #. type: Plain text
 #: content/module-reference/utility-modules/shared/collection-filters.md
@@ -22614,7 +22892,8 @@ msgstr "Ten nowy widżet umożliwia także wybieranie zdjęć według oceny w gw
 #: content/module-reference/utility-modules/shared/collection-filters.md
 #, no-wrap
 msgid "![range rating filter](./collection-filters/range-rating-filter.png#w33)\n"
-msgstr "![range rating filter](./collection-filters/range-rating-filter.png#w33)\n"
+msgstr ""
+"![zakres filtra ocen](./collection-filters/range-rating-filter.png#w33)\n"
 
 #. type: Plain text
 #: content/module-reference/utility-modules/shared/collection-filters.md
@@ -22644,7 +22923,9 @@ msgstr "Na przykład poniższy obrazek przedstawia widżet, użyty do wybierania
 #: content/module-reference/utility-modules/shared/collection-filters.md
 #, no-wrap
 msgid "![aperture range filter](./collection-filters/aperture-range-filter.png#w33)\n"
-msgstr "![aperture range filter](./collection-filters/aperture-range-filter.png#w33)\n"
+msgstr ""
+"![zakres filtra przesłon](./collection-filters/aperture-range-filter.png#w33)"
+"\n"
 
 #. type: Plain text
 #: content/module-reference/utility-modules/shared/collection-filters.md
@@ -22668,19 +22949,27 @@ msgstr "atrybuty daty"
 #: content/module-reference/utility-modules/shared/collection-filters.md
 #, no-wrap
 msgid "As with numeric and rating range filters, date/time filters are represented using a \"range\" widget. You can select a range of values by clicking and dragging on the widget, and use the right-click menu for more options.\n"
-msgstr "Podobnie jak w przypadku filtrów zakresów liczbowych i zakresów ocen, filtry daty/godziny są reprezentowane za pomocą widżetu „zakres”. Możesz wybrać zakres wartości, klikając i przeciągając widżet, a następnie używając menu wyświetlanego PPM, aby uzyskać więcej opcji.\n"
+msgstr ""
+"Podobnie jak w przypadku filtrów zakresów liczbowych i zakresów ocen, filtry "
+"daty/godziny są reprezentowane za pomocą widżetu „zakres”. Możesz wybrać "
+"zakres wartości, klikając i przeciągając widżet, a następnie używając menu "
+"wyświetlanego ppm, aby uzyskać więcej opcji.\n"
 
 #. type: Plain text
 #: content/module-reference/utility-modules/shared/collection-filters.md
 #, no-wrap
 msgid "![date range filter](./collection-filters/capture-date-filter.png#w33)\n"
-msgstr "![date range filter](./collection-filters/capture-date-filter.png#w33)\n"
+msgstr ""
+"![zakres filtra dat](./collection-filters/capture-date-filter.png#w33)\n"
 
 #. type: Plain text
 #: content/module-reference/utility-modules/shared/collection-filters.md
 #, no-wrap
 msgid "You can also use the \"min\" and \"max\" text entry fields in the main module interface to manually define the bounds of the selection (right-click for more options).\n"
-msgstr "Możesz także użyć pól tekstowych „min” i „maks” w głównym interfejsie modułu, aby ręcznie zdefiniować granice zaznaczenia (PPM, aby uzyskać więcej opcji).\n"
+msgstr ""
+"Możesz także użyć pól tekstowych „min” i „maks” w głównym interfejsie "
+"modułu, aby ręcznie zdefiniować granice zaznaczenia (ppm, aby uzyskać więcej "
+"opcji).\n"
 
 #. type: Plain text
 #: content/module-reference/utility-modules/shared/collection-filters.md
@@ -22692,13 +22981,21 @@ msgstr "Format daty/godziny używany przez ten moduł to `RRRR:MM:DD GG:MM:SS` (
 #: content/module-reference/utility-modules/shared/collection-filters.md
 #, no-wrap
 msgid "The keyword `now` is allowed in the max field (to define the current date/time).\n"
-msgstr "Słowo kluczowe „teraz” jest dozwolone w polu max (w celu zdefiniowania bieżącej daty/godziny).\n"
+msgstr ""
+"Słowo kluczowe `now` (teraz) jest dozwolone w polu max (w celu zdefiniowania "
+"bieżącej daty/godziny).\n"
 
 #. type: Plain text
 #: content/module-reference/utility-modules/shared/collection-filters.md
 #, no-wrap
 msgid "You can also use \"relative\" date/time values by preceding text entries with `+` or `-`. This allows you to set the maximum or minimum bound of the range relative to the other bound. As an example if you set the min value to `-0000:01` and the max value to `2022:04:15`, this will select images taken during the month before April 15th 2022.\n"
-msgstr "Można także użyć \"względnych” wartości daty/godziny, poprzedzając wpisy tekstowe znakami „+” lub „-”. Umożliwia to ustawienie maksymalnej lub minimalnej granicy zakresu względem drugiej granicy. Na przykład, jeśli ustawisz wartość minimalną na „-0000:01”, a wartość maksymalną na „2022:04:15”, wybrane zostaną zdjęcia wykonane najwcześniej miesiąc przed 15 kwietnia 2022 r.\n"
+msgstr ""
+"Można także użyć \"względnych” wartości daty/godziny, poprzedzając wpisy "
+"tekstowe znakami `+` lub `-`. Umożliwia to ustawienie maksymalnej lub "
+"minimalnej granicy zakresu względem drugiej granicy. Na przykład, jeśli "
+"ustawisz wartość minimalną na `-0000:01`, a wartość maksymalną na "
+"`2022:04:15`, wybrane zostaną zdjęcia wykonane najwcześniej miesiąc przed 15 "
+"kwietnia 2022 r.\n"
 
 #. type: Title ##
 #: content/module-reference/utility-modules/shared/collection-filters.md
@@ -22710,13 +23007,21 @@ msgstr "nazwa pliku"
 #: content/module-reference/utility-modules/shared/collection-filters.md
 #, no-wrap
 msgid "The filename filter allows you to search images by their filename and/or extension. You can either enter the name or extension (with the leading `.`) manually or use the right-click menu to select.\n"
-msgstr "Filtr nazw plików umożliwia wyszukiwanie obrazów według nazwy pliku i/lub rozszerzenia. Możesz wprowadzić nazwę lub rozszerzenie (z początkowym `.`) ręcznie lub skorzystać z menu wyświetlanego PPM, aby dokonać wyboru.\n"
+msgstr ""
+"Filtr nazw plików umożliwia wyszukiwanie obrazów według nazwy pliku i/lub "
+"rozszerzenia. Możesz wprowadzić nazwę lub rozszerzenie (z początkowym `.`) "
+"ręcznie lub skorzystać z menu wyświetlanego ppm, aby dokonać wyboru.\n"
 
 #. type: Plain text
 #: content/module-reference/utility-modules/shared/collection-filters.md
 #, no-wrap
 msgid "Within the extension field, you can also use the keywords `RAW` (to select all handled RAW file extensions), `NOT RAW` (to select all non-RAW file extensions), `LDR` (to select low-dynamic-range extensions) or `HDR` (to select high-dynamic-range extensions).\n"
-msgstr "W polu rozszerzenia można także użyć słów kluczowych „RAW” (aby wybrać wszystkie obsługiwane rozszerzenia plików RAW), „NOT RAW” (aby wybrać wszystkie rozszerzenia plików inne niż RAW), „LDR” (aby wybrać niski zakres dynamiki rozszerzenia) lub „HDR” (aby wybrać rozszerzenia o wysokim zakresie dynamiki).\n"
+msgstr ""
+"W polu rozszerzenia można także użyć słów kluczowych `RAW` (aby wybrać "
+"wszystkie obsługiwane rozszerzenia plików RAW), `NOT RAW` (aby wybrać "
+"wszystkie rozszerzenia plików inne niż RAW), `LDR` (aby wybrać niski zakres "
+"dynamiki rozszerzenia) lub `HDR` (aby wybrać rozszerzenia o wysokim zakresie "
+"dynamiki).\n"
 
 #. type: Title ##
 #: content/module-reference/utility-modules/shared/collection-filters.md
@@ -22728,7 +23033,10 @@ msgstr "aparat, obiektyw"
 #: content/module-reference/utility-modules/shared/collection-filters.md
 #, no-wrap
 msgid "The camera and lens filters are presented text entry fields into which you can enter text to filter by. Alternatively, you can right-click on the text box to see a list of cameras or lenses to select from.\n"
-msgstr "Filtry aparatu i obiektywu przedstawiają pola wprowadzania tekstu, w których można wprowadzić tekst do filtrowania. Alternatywnie możesz kliknąć pole tekstowe PPM, aby wyświetlić listę aparatów lub obiektywów do wyboru.\n"
+msgstr ""
+"Filtry aparatu i obiektywu przedstawiają pola wprowadzania tekstu, w których "
+"można wprowadzić tekst do filtrowania. Alternatywnie możesz kliknąć pole "
+"tekstowe ppm, aby wyświetlić listę aparatów lub obiektywów do wyboru.\n"
 
 #. type: Title ##
 #: content/module-reference/utility-modules/shared/collection-filters.md
@@ -22772,7 +23080,11 @@ msgstr "Możesz wyszukiwać obrazy przy użyciu dowolnych właściwości tekstow
 #: content/module-reference/utility-modules/shared/collection-filters.md
 #, no-wrap
 msgid "By default darktable performs a \"fuzzy\" search (wildcards are automatically added to the start and the end of the text). If you want to search for an exact match, you can enclose it with double-quotes (`\"match this exactly\"`).\n"
-msgstr "Domyślnie darktable przeprowadza wyszukiwanie „rozmyte” (znaki wieloznaczne są automatycznie dodawane na początku i na końcu tekstu). Jeśli chcesz wyszukać dokładne dopasowanie, możesz ująć je w cudzysłów (\"dokładnie pasuje do tego”).\n"
+msgstr ""
+"Domyślnie darktable przeprowadza wyszukiwanie „rozmyte” (znaki wieloznaczne "
+"są automatycznie dodawane na początku i na końcu tekstu). Jeśli chcesz "
+"wyszukać dokładne dopasowanie, możesz ująć je w cudzysłów (`dokładnie pasuje "
+"do tego`).\n"
 
 #. type: Title #
 #: content/module-reference/utility-modules/shared/collection-filters.md
@@ -23147,7 +23459,11 @@ msgid ""
 ": The name of the film roll to which the image belongs (which is the same as the name of the folder in which the image resides). Ctrl+Shift+click on a film roll to switch to the corresponding folder. Right-click to remove the contents of the film roll from the darktable library or tell darktable that its location has changed in the file system.\n"
 msgstr ""
 "rolka filmu\n"
-": Nazwa rolki filmu, do której należy obraz (jest taka sama, jak nazwa folderu, w którym znajduje się obraz). Ctrl+Shift+lpm na rolkę filmu, aby przejść do odpowiedniego folderu. Kliknij PPM, aby usunąć zawartość rolki filmu z biblioteki darktable lub poinformować darktable, że zmieniła się jej lokalizacja w systemie plików.\n"
+": Nazwa rolki filmu, do której należy obraz (jest taka sama, jak nazwa "
+"folderu, w którym znajduje się obraz). Ctrl+Shift+lpm na rolkę filmu, aby "
+"przejść do odpowiedniego folderu. Kliknij ppm, aby usunąć zawartość rolki "
+"filmu z biblioteki darktable lub poinformować darktable, że zmieniła się jej "
+"lokalizacja w systemie plików.\n"
 
 #. type: Plain text
 #: content/module-reference/utility-modules/shared/collections.md
@@ -23562,7 +23878,8 @@ msgid ""
 ": The combobox on the left allows you to choose which [attribute](#filtering-attributes) to use to filter your collection.\n"
 msgstr ""
 "szczegóły zdjęcia\n"
-": Pole wyboru po lewej stronie pozwala wybrać, którego [atrybutu](#filtrowanie-atrybut%c3%b3w) użyć do filtrowania kolekcji.\n"
+": Pole wyboru po lewej stronie pozwala wybrać, którego [atrybutu](#filtering-"
+"attributes) użyć do filtrowania kolekcji.\n"
 
 #. type: Plain text
 #: content/module-reference/utility-modules/shared/collections.md
@@ -23702,7 +24019,11 @@ msgstr "powrót do poprzedniej kolekcji"
 #: content/module-reference/utility-modules/shared/collections.md
 #, no-wrap
 msgid "You can return to a previously-defined collection by clicking on the history button at the bottom of the module or using the [recently used collections](./recent-collections.md) module -- see the [preferences](#preferences) section for more details.\n"
-msgstr "Do wcześniej zdefiniowanej kolekcji możesz wrócić, klikając na przycisk historii na dole modułu lub korzystając z modułu [ostatnio używanych kolekcji](./recent-collections.md) -- zobacz sekcję [ustawień](#ustawienia), aby uzyskać więcej szczegółów.\n"
+msgstr ""
+"Do wcześniej zdefiniowanej kolekcji możesz wrócić, klikając na przycisk "
+"historii na dole modułu lub korzystając z modułu [ostatnio używanych "
+"kolekcji](./recent-collections.md) -- zobacz sekcję [ustawień](#preferences)"
+", aby uzyskać więcej szczegółów.\n"
 
 #. type: Plain text
 #: content/module-reference/utility-modules/shared/collections.md
@@ -23914,7 +24235,15 @@ msgstr "Kliknij wyświetlaną nazwę pola metadanych, aby ją zmienić. Aby zmie
 #: content/module-reference/utility-modules/shared/metadata-editor.md
 #, no-wrap
 msgid "To add new metadata fields to the module, press the \"+\" button at the bottom of the dialog. This will allow you to search for the tags you want to add in a new dialog. Tags can be added by either double-clicking on a tag name or pressing the \"add\" button. Press \"done\" to update the metadata editor with the new tags. Exif tags which are added in the editor are read from the image file on [import](../lighttable/import.md). For already imported images they can be read using [refresh exif](../lighttable/selected-image.md#metadata-tab) on selected images.\n"
-msgstr "Aby dodać do modułu nowe pola metadanych, naciśnij przycisk „+” u dołu okna dialogowego. Otworzy się kolejne okno, w którym możesz wyszukać interesujące cię tagi. Aby dodać tag, kliknij dwukrotnie jego nazwę lub naciśnij przycisk „dodaj”. Naciśnij „gotowe”, aby nowe tagi pojawiły się w edytorze metadanych. Tagi EXIF dodane w edytorze są odczytywane z pliku obrazu podczas [importu](../lighttable/import.md). W przypadku już zaimportowanych obrazów możesz je odczytać, zaznaczając obrazy i wybierając polecenie [odśwież EXIF](../lighttable/selected-image.md#metadata-tab).\n"
+msgstr ""
+"Aby dodać do modułu nowe pola metadanych, naciśnij przycisk „+” u dołu okna "
+"dialogowego. Otworzy się kolejne okno, w którym możesz wyszukać interesujące "
+"cię tagi. Aby dodać tag, kliknij dwukrotnie jego nazwę lub naciśnij przycisk "
+"„dodaj”. Naciśnij „gotowe”, aby nowe tagi pojawiły się w edytorze "
+"metadanych. Tagi EXIF dodane w edytorze są odczytywane z pliku obrazu "
+"podczas [importu](../lighttable/import.md). W przypadku już zaimportowanych "
+"obrazów możesz je odczytać, zaznaczając obrazy i wybierając polecenie "
+"[odśwież EXIF](../lighttable/selected-image.md#metadata-tab).\n"
 
 #. type: Plain text
 #: content/module-reference/utility-modules/shared/metadata-editor.md
@@ -24796,7 +25125,10 @@ msgstr "Etykiety umożliwiają dodawanie informacji do obrazów za pomocą słow
 #: content/module-reference/utility-modules/shared/tagging.md
 #, no-wrap
 msgid "Tags are physically stored in [XMP sidecar files](../../../overview/sidecar-files/_index.md) as well as in darktable's library database and can be included in [exported](./export.md) images.\n"
-msgstr "Etykiety są fizycznie przechowywane w [plikach pobocznych XMP](../../../overview/sidecar-files/_index.md) oraz w bazie danych bibliotek darktable i mogą być dołączane do [eksportowanych](./export. md) zdjęć.\n"
+msgstr ""
+"Etykiety są fizycznie przechowywane w [plikach pobocznych XMP](../../../"
+"overview/sidecar-files/_index.md) oraz w bazie danych bibliotek darktable i "
+"mogą być dołączane do [eksportowanych](./export.md) zdjęć.\n"
 
 #. type: Plain text
 #: content/module-reference/utility-modules/shared/tagging.md
@@ -25158,7 +25490,9 @@ msgstr ""
 #: content/module-reference/utility-modules/shared/tagging.md
 #, no-wrap
 msgid "You can adjust the height of the _tag dictionary_ window by holding Ctrl while scrolling with your mouse wheel.\n"
-msgstr "Możesz dostosować wysokość okna słownika etykiet, przytrzymując klawisz Ctrl podczas przewijania kółkiem myszy.\n"
+msgstr ""
+"Możesz dostosować wysokość okna _słownika etykiet_, przytrzymując klawisz "
+"Ctrl podczas przewijania kółkiem myszy.\n"
 
 #. type: Plain text
 #: content/module-reference/utility-modules/shared/tagging.md
@@ -25224,7 +25558,9 @@ msgstr "_Importując zdjęcia z etykietami_. Ta metoda nie zapewnia żadnej elas
 #: content/module-reference/utility-modules/shared/tagging.md
 #, no-wrap
 msgid "_Use the “create tag” sub-menu_. A tag can be created manually, under an existing one (hierarchical) or at the root level.\n"
-msgstr "Używając podmenu „Utwórz etykietę”. Etykietę można utworzyć ręcznie, pod już istniejącą (hierarchiczną) lub na poziomie głównym.\n"
+msgstr ""
+"_Używając podmenu „Utwórz etykietę”_. Etykietę można utworzyć ręcznie, pod "
+"już istniejącą (hierarchiczną) lub na poziomie głównym.\n"
 
 #. type: Bullet: '-   '
 #: content/module-reference/utility-modules/shared/tagging.md
@@ -25489,7 +25825,9 @@ msgstr "Wciśnięcie Shift-Enter z widoku _słownika etykiet_ zwraca fokus do po
 #: content/module-reference/utility-modules/shared/tagging.md
 #, no-wrap
 msgid "The Delete / BackSpace keys can be used within the _attached tags_ view to detach the selected tag.\n"
-msgstr "Klawisze Delete / Backspace, użyte w widoku _dołączonych etykiet, mogą zostać użyte do odłączenia wybranej etykiety.\n"
+msgstr ""
+"Klawisze Delete / Backspace, użyte w widoku _dołączonych etykiet_, mogą "
+"zostać użyte do odłączenia wybranej etykiety.\n"
 
 #. type: Yaml Front Matter Hash Value: title
 #: content/module-reference/utility-modules/shared/tagging.md
@@ -25555,7 +25893,7 @@ msgstr "Rolka filmu może być użyta do szybkiego przełączania się pomiędzy
 #: content/module-reference/utility-modules/shared/filmstrip.md
 #, no-wrap
 msgid "![filmstrip](./filmstrip/filmstrip.png)\n"
-msgstr "![filmstrip](./filmstrip/filmstrip.png)\n"
+msgstr "![rolka filmu](./filmstrip/filmstrip.png)\n"
 
 #. type: Plain text
 #: content/module-reference/utility-modules/shared/filmstrip.md
@@ -26552,7 +26890,11 @@ msgid ""
 ": This module order is used for the legacy [display-referred](../../../darkroom/pixelpipe/the-pixelpipe-and-module-order.md/#display-referred-workflow) workflow. You will also see this order displayed for any images you previously edited in darktable prior to version 3.0.\n"
 msgstr ""
 "przestarzały\n"
-": Kolejność modułów, używana w starszym, [ekranocentrycznym](../../../darkroom/pixelpipe/the-pixelpipe-and-module-order.md/#ekranocentryczna-organizacja-pracy) przepływie pracy. Zobaczysz również tę kolejność wyświetlaną dla wszystkich obrazów, które wcześniej edytowałeś w darktable przed wersją 3.0.\n"
+": Kolejność modułów, używana w starszym, [ekranocentrycznym](../../../"
+"darkroom/pixelpipe/the-pixelpipe-and-module-order.md/#display-referred-"
+"workflow) przepływie pracy. Zobaczysz również tę kolejność wyświetlaną dla "
+"wszystkich obrazów, które wcześniej edytowałeś w darktable przed wersją "
+"3.0.\n"
 
 #. type: Plain text
 #: content/module-reference/utility-modules/darkroom/module-order.md
@@ -26958,7 +27300,9 @@ msgid ""
 ": When this checkbox is ticked, live sample locations are visually indicated on the image and the vectorscope view of the [scopes](../shared/scopes.md#vectorscope) module.\n"
 msgstr ""
 "pokaż próbki na obrazie/wektoroskopie\n"
-": Gdy to pole wyboru jest zaznaczone, lokalizacje próbek na żywo są wizualnie wskazywane na obrazie i wektoroskopie modułu [analizy obrazu](../shared/scopes.md#wektoroskop).\n"
+": Gdy to pole wyboru jest zaznaczone, lokalizacje próbek na żywo są "
+"wizualnie wskazywane na obrazie i wektoroskopie modułu [analizy obrazu](../"
+"shared/scopes.md#vectorscope).\n"
 
 #. type: Plain text
 #: content/module-reference/utility-modules/darkroom/global-color-picker.md
@@ -27400,7 +27744,9 @@ msgstr ": - _oznacz jednolitym kolorem_: Oznacza obcięte obszary jednolitym kol
 #: content/module-reference/utility-modules/darkroom/raw-overexposed.md
 #, no-wrap
 msgid ": - _false color_: Set clipped color channels to zero in the affected areas.\n"
-msgstr ": - false color: Ustawia przycięte kanały kolorów na zero w dotkniętych obszarach.\n"
+msgstr ""
+": -_false color_: Ustawia przycięte kanały kolorów na zero w dotkniętych "
+"obszarach.\n"
 
 #. type: Plain text
 #: content/module-reference/utility-modules/darkroom/raw-overexposed.md
@@ -28608,10 +28954,16 @@ msgid ""
 ": - a concavity greater than or equal to `number of blades` degenerates the shape into a \"burst pattern\".\n"
 msgstr ""
 "wklęsłość\n"
-": - wklęsłość 1 zapewnia, że membrana jest [wypukłym wielokątem foremnym](https://pl.wikipedia.org/wiki/Wielok%C4%85t_foremny) (trójkąt, pięciokąt, siedmiokąt itp.),\n"
-": - wklęsłość większa niż 1, ale mniejsza niż \"liczba listków - 1\" zamienia kształt w gwiazdę,\n"
-": - wklęsłość większa niż „liczba listków – 1”, ale mniejsza niż „liczba listków” zmienia kształt w gwiazdkę, gdy zmniejsza się _liniowość_ poniżej 1,\n"
-": - wklęsłość większa lub równa „liczbie listków” powoduje degenerację kształtu w „wzór rozerwania”.\n"
+": - wklęsłość 1 zapewnia, że membrana jest [wypukłym wielokątem foremnym]"
+"(https://pl.wikipedia.org/wiki/Wielok%C4%85t_foremny) (trójkąt, pięciokąt, "
+"siedmiokąt itp.),\n"
+": - wklęsłość większa niż 1, ale mniejsza niż `liczba listków - 1` zamienia "
+"kształt w gwiazdę,\n"
+": - wklęsłość większa niż `liczba listków – 1`, ale mniejsza niż `liczba "
+"listków` zmienia kształt w gwiazdkę, gdy zmniejsza się _liniowość_ poniżej "
+"1,\n"
+": - wklęsłość większa lub równa `liczbie listków` powoduje degenerację "
+"kształtu w `wzór rozerwania`.\n"
 
 #. type: Plain text
 #: content/module-reference/processing-modules/blurs.md
@@ -28794,7 +29146,14 @@ msgstr "Korekcja barwna jest ważną częścią edycji obrazu. Może pomóc w us
 #: content/module-reference/processing-modules/color-balance-rgb.md
 #, no-wrap
 msgid "In the digital age, where raw images look flat and even, color-grading assumes the same role that film emulsions did, by re-introducing color shifts for aesthetic purposes. It can also serve to harmonize the color palette of a series of images (which may have been shot under different conditions) to achieve a consistent global look. For this task, the [vectorscope](../utility-modules/shared/scopes.md#vectorscope) is also extremely useful.\n"
-msgstr "W erze cyfrowej, w której surowe obrazy wyglądają płasko i równomiernie, korekcja kolorów odgrywa tę samą rolę, co emulsje filmowe, poprzez ponowne wprowadzenie zmian kolorów ze względów estetycznych. Może również służyć do harmonizacji palety kolorów serii zdjęć (które mogły zostać wykonane w różnych warunkach), aby uzyskać spójny globalny wygląd. Do tego zadania niezwykle przydatny jest również [wektoroskop](../utility-modules/shared/scopes.md#wektoroskop).\n"
+msgstr ""
+"W erze cyfrowej, w której surowe obrazy wyglądają płasko i równomiernie, "
+"korekcja kolorów odgrywa tę samą rolę, co emulsje filmowe, poprzez ponowne "
+"wprowadzenie zmian kolorów ze względów estetycznych. Może również służyć do "
+"harmonizacji palety kolorów serii zdjęć (które mogły zostać wykonane w "
+"różnych warunkach), aby uzyskać spójny globalny wygląd. Do tego zadania "
+"niezwykle przydatny jest również [wektoroskop](../utility-modules/shared/"
+"scopes.md#vectorscope).\n"
 
 #. type: Plain text
 #: content/module-reference/processing-modules/color-balance-rgb.md
@@ -28908,10 +29267,16 @@ msgid ""
 ": - above the fulcrum, the contrast curve increases the luminance for positive contrast values, or decreases it for negative values.\n"
 msgstr ""
 "kontrast\n"
-": To ustawienie jest stosowane w kanale luminancji przy stałym odcieniu i nasyceniu barwy. Ustawienie punktu (na karcie [_masek_](#zak%c5%82adka-masek), pod _kontrastem punktu środkowej szarości_) pozwala ustawić punkt neutralny krzywej kontrastu:\n"
-": - w punkcie podparcia krzywa kontrastu pozostawia niezmienioną luminancję,\n"
-": - poniżej punktu podparcia krzywa kontrastu zmniejsza luminancję dla dodatnich wartości kontrastu lub zwiększa ją dla wartości ujemnych,\n"
-": - powyżej punktu podparcia krzywa kontrastu zwiększa luminancję dla dodatnich wartości kontrastu lub zmniejsza ją dla wartości ujemnych.\n"
+": To ustawienie jest stosowane w kanale luminancji przy stałym odcieniu i "
+"nasyceniu barwy. Ustawienie punktu (na karcie [_masek_](#masks-tab), pod "
+"_kontrastem punktu środkowej szarości_) pozwala ustawić punkt neutralny "
+"krzywej kontrastu:\n"
+": - w punkcie podparcia krzywa kontrastu pozostawia niezmienioną "
+"luminancję,\n"
+": - poniżej punktu podparcia krzywa kontrastu zmniejsza luminancję dla "
+"dodatnich wartości kontrastu lub zwiększa ją dla wartości ujemnych,\n"
+": - powyżej punktu podparcia krzywa kontrastu zwiększa luminancję dla "
+"dodatnich wartości kontrastu lub zmniejsza ją dla wartości ujemnych.\n"
 
 #. type: Plain text
 #: content/module-reference/processing-modules/color-balance-rgb.md
@@ -28935,7 +29300,13 @@ msgstr "liniowa korekcja koloru"
 #: content/module-reference/processing-modules/color-balance-rgb.md
 #, no-wrap
 msgid "Linear chroma grading affects the chroma dimension proportionally to its input value, at constant hue and luminance. It does this globally, with a flat coefficient (using the _global chroma_), as well as on each of the _shadows_, _mid-tones_ and _highlights_ masks (defined in the [_masks_](#masks-tab) tab under _luminance ranges_).\n"
-msgstr "Liniowa korekcja chrominancji wpływa na wymiar chrominancji proporcjonalnie do jej wartości wejściowej, przy stałym odcieniu i luminancji. Robi to globalnie, z płaskim współczynnikiem (przy użyciu _globalnej chrominancji_), a także dla każdej z masek _cieni_, _tonów średnich_ i _światła_ (zdefiniowanych na karcie [_masek_](#zak%c5%82adka-masek) w obszarze _zakresów luminancji_).\n"
+msgstr ""
+"Liniowa korekcja chrominancji wpływa na wymiar chrominancji proporcjonalnie "
+"do jej wartości wejściowej, przy stałym odcieniu i luminancji. Robi to "
+"globalnie, z płaskim współczynnikiem (przy użyciu _globalnej chrominancji_), "
+"a także dla każdej z masek _cieni_, _tonów średnich_ i _światła_ "
+"(zdefiniowanych na karcie [_masek_](#masks-tab) w obszarze _zakresów "
+"luminancji_).\n"
 
 #. type: Title ###
 #: content/module-reference/processing-modules/color-balance-rgb.md
@@ -28947,7 +29318,13 @@ msgstr "percepcyjna korekcja nasycenia"
 #: content/module-reference/processing-modules/color-balance-rgb.md
 #, no-wrap
 msgid "Perceptual saturation grading affects both the luminance and the chroma dimensions, in a perceptual space, proportionally to its input value, at constant hue. It does this globally, with a flat coefficient (using the _global saturation_), as well as on each of the _shadows_, _mid-tones_ and _highlights_ masks (defined in the [_masks_](#masks-tab) tab under _luminance ranges_).\n"
-msgstr "Percepcyjna korekcja nasycenia wpływa zarówno na luminancję, jak i na wymiary barwy w przestrzeni percepcyjnej, proporcjonalnie do wartości wejściowej, przy stałym odcieniu. Robi to globalnie, z płaskim współczynnikiem (przy użyciu _globalnego nasycenia_), a także dla każdej z masek _cieni_, _półtonów_ i _świateł_ (zdefiniowane na karcie [_masek_](#zak%c5%82adka-masek) w obszarze _zakresów luminancji_).\n"
+msgstr ""
+"Percepcyjna korekcja nasycenia wpływa zarówno na luminancję, jak i na "
+"wymiary barwy w przestrzeni percepcyjnej, proporcjonalnie do wartości "
+"wejściowej, przy stałym odcieniu. Robi to globalnie, z płaskim "
+"współczynnikiem (przy użyciu _globalnego nasycenia_), a także dla każdej z "
+"masek _cieni_, _półtonów_ i _świateł_ (zdefiniowane na karcie [_masek_]"
+"(#masks-tab) w obszarze _zakresów luminancji_).\n"
 
 #. type: Title ###
 #: content/module-reference/processing-modules/color-balance-rgb.md
@@ -29323,25 +29700,39 @@ msgstr "Istnieje kilka sposobów zmiany kontrastu w _balansie kolorów RGB_, lok
 #: content/module-reference/processing-modules/color-balance-rgb.md
 #, no-wrap
 msgid "in the [_master_](#master-tab) tab, use the _contrast_ setting (possibly alongside the _contrast gray fulcrum_ in the [_masks_](#masks-tab) tab). Be aware that this will raise the white point and therefore increase the dynamic range of the image, which may void filmic settings later in the pipeline.\n"
-msgstr "w zakładce [_głównej_](#zak%c5%82adka-g%c5%82%c3%b3wna) użyj ustawienia _kontrastu_ (prawdopodobnie obok opcji _punktu szarości_ na karcie [_masek_](#zak%c5%82adka-masek)). Należy pamiętać, że spowoduje to podniesienie punktu bieli, a tym samym zwiększenie zakresu dynamicznego obrazu, co może unieważnić ustawienia modułu krzywej filmowej w dalszej części procesu.\n"
+msgstr ""
+"w zakładce [_głównej_](#master-tab) użyj ustawienia _kontrastu_ "
+"(prawdopodobnie obok opcji _punktu szarości_ na karcie [_masek_](#masks-tab))"
+". Należy pamiętać, że spowoduje to podniesienie punktu bieli, a tym samym "
+"zwiększenie zakresu dynamicznego obrazu, co może unieważnić ustawienia "
+"modułu krzywej filmowej w dalszej części procesu.\n"
 
 #. type: Bullet: '- '
 #: content/module-reference/processing-modules/color-balance-rgb.md
 #, no-wrap
 msgid "in [_perceptual saturation grading_](#perceptual-saturation-grading), desaturate highlights and resaturate shadows to produce a luminance contrast boost,\n"
-msgstr "w [_percepcyjnej korekcie nasycenia_](#percepcyjna-korekta-nasycenia) zmniejsz nasycenie świateł i ponownie nasyć cienie, aby uzyskać zwiększenie kontrastu luminancji,\n"
+msgstr ""
+"w [_percepcyjnej korekcie nasycenia_](#perceptual-saturation-grading) "
+"zmniejsz nasycenie świateł i ponownie nasyć cienie, aby uzyskać zwiększenie "
+"kontrastu luminancji,\n"
 
 #. type: Bullet: '- '
 #: content/module-reference/processing-modules/color-balance-rgb.md
 #, no-wrap
 msgid "in [_perceptual brilliance grading_](#perceptual-brilliance-grading), add brilliance in the highlights and remove brilliance in the shadows to produce to a luminance contrast boost,\n"
-msgstr "w [_percepcyjnym renderowaniu blasku_](#percepcyjne-renderowanie-blasku) dodaj blask w światłach i usuń blask w cieniach, aby uzyskać zwiększenie kontrastu luminancji,\n"
+msgstr ""
+"w [_percepcyjnym renderowaniu blasku_](#perceptual-brilliance-grading) dodaj "
+"blask w światłach i usuń blask w cieniach, aby uzyskać zwiększenie kontrastu "
+"luminancji,\n"
 
 #. type: Bullet: '- '
 #: content/module-reference/processing-modules/color-balance-rgb.md
 #, no-wrap
 msgid "in the [_4 ways_](#4-ways-tab) tab, set the _shadows lift_ luminance to negative values and the _highlights gain_ luminance to positive values, which also produces a luminance contrast boost.\n"
-msgstr "w zakładce [_4 sposoby_](#karta-4-sposoby) ustaw _wznios cieni_ dla luminancji na wartości ujemne, a _wzmocnienie w światłach_ na wartości dodatnie, co powoduje również zwiększenie kontrastu luminancji.\n"
+msgstr ""
+"w zakładce [_4 sposoby_](#4-ways-tab) ustaw _wznios cieni_ dla luminancji na "
+"wartości ujemne, a _wzmocnienie w światłach_ na wartości dodatnie, co "
+"powoduje również zwiększenie kontrastu luminancji.\n"
 
 #. type: Plain text
 #: content/module-reference/processing-modules/color-balance-rgb.md
@@ -29408,7 +29799,7 @@ msgstr "Przekształcenie do przestrzeni Kirka/Filmlight Yrg,\n"
 #: content/module-reference/processing-modules/color-balance-rgb.md
 #, no-wrap
 msgid "Apply _luminance power_ and _contrast_ on Y,\n"
-msgstr "Zastosowanie potęgi luminancji i kontrastu na Y,\n"
+msgstr "Zastosowanie _potęgi luminancji_ i _kontrastu_ na Y,\n"
 
 #. type: Bullet: '9. '
 #: content/module-reference/processing-modules/color-balance-rgb.md
@@ -29627,13 +30018,23 @@ msgstr "![etapy działania korektora tonów: 1 obraz wejściowy, 2 maska po zast
 #: content/module-reference/processing-modules/tone-equalizer.md
 #, no-wrap
 msgid "Create a monochrome [_guided mask_](#masking-tab) that divides the input image into regions of similar luminosity. The resulting mask should blur the fine details within the image so that pixels within each region are all treated similarly, preserving local contrast.\n"
-msgstr "Stwórz monochromatyczną [_maskę ekspozycji_](#karta-maska) która dzieli obraz wejściowy na regiony o podobnej jasności. Powstała maska powinna rozmywać drobne szczegóły obrazu, tak aby wszystkie piksele w każdym regionie były traktowane podobnie, zachowując lokalny kontrast.\n"
+msgstr ""
+"Stwórz monochromatyczną [_maskę ekspozycji_](#masking-tab) która dzieli "
+"obraz wejściowy na regiony o podobnej jasności. Powstała maska powinna "
+"rozmywać drobne szczegóły obrazu, tak aby wszystkie piksele w każdym "
+"regionie były traktowane podobnie, zachowując lokalny kontrast.\n"
 
 #. type: Bullet: '2. '
 #: content/module-reference/processing-modules/tone-equalizer.md
 #, no-wrap
 msgid "Adjust the sliders in the [_simple_](#simple-tab) tab or the equalizer graph in the [_advanced_](#advanced-tab) tab to alter the brightness of the underlying image, based on the brightness of the mask. Exposure can also be adjusted by scrolling with the mouse while hovering the cursor over the preview image (see [_cursor indicator/control_](#cursor-indicatorcontrol) for details).\n"
-msgstr "Dostosuj suwaki w zakładce [_podstawowe_](#zak%c5%82adka-podstawowe) lub wykres korektora w zakładce [_zaawansowane_](#zak%c5%82adka-zaawansowane), aby zmienić jasność podstawowego obrazu na podstawie jasności maski. Ekspozycja może być również dostosowana poprzez przewijanie myszą podczas najeżdżania kursorem na obraz podglądu (zob. [_wskaźnik/kontrola kursora_](#wska%c5%banikkontrola-kursora) aby uzyskać szczegółowe informacje).\n"
+msgstr ""
+"Dostosuj suwaki w zakładce [_podstawowe_](#simple-tab) lub wykres korektora "
+"w zakładce [_zaawansowane_](#advanced-tab), aby zmienić jasność podstawowego "
+"obrazu na podstawie jasności maski. Ekspozycja może być również dostosowana "
+"poprzez przewijanie myszą podczas najeżdżania kursorem na obraz podglądu "
+"(zob. [_wskaźnik/kontrola kursora_](#cursor-indicatorcontrol) aby uzyskać "
+"szczegółowe informacje).\n"
 
 #. type: Plain text
 #: content/module-reference/processing-modules/tone-equalizer.md
@@ -29651,7 +30052,15 @@ msgstr "Ekspozycja każdego piksela obrazu wejściowego jest regulowana za pomoc
 #: content/module-reference/processing-modules/tone-equalizer.md
 #, no-wrap
 msgid "It is important that the mask separates the image into regions of similar brightness, and that a suitable amount of blur is applied within those regions. This means that all of the pixels in each region will have their exposure adjusted similarly, without adversely affecting local contrast. Examine your image beforehand to identify which regions you wish to dodge and burn, and use the controls on the [_masking_](#masking-tab) tab to ensure that those areas are reasonably separated in tone within the final mask. This will allow those regions to be adjusted independently.\n"
-msgstr "Ważne jest, aby maska rozdzielała obraz na obszary o podobnej jasności i aby w tych obszarach zastosowano odpowiednią ilość rozmycia. Oznacza to, że wszystkie piksele w każdym regionie będą miały podobnie dostosowaną ekspozycję, bez negatywnego wpływu na kontrast miejscowy. Sprawdź wcześniej zdjęcie, aby określić, które regiony chcesz poddać technice „dodge and burn\", i użyj kontrolek zakładki [_masek_](#karta-maska), aby upewnić się, że te obszary są odpowiednio oddzielone tonem w końcowej masce. Umożliwi to niezależną regulację tych regionów.\n"
+msgstr ""
+"Ważne jest, aby maska rozdzielała obraz na obszary o podobnej jasności i aby "
+"w tych obszarach zastosowano odpowiednią ilość rozmycia. Oznacza to, że "
+"wszystkie piksele w każdym regionie będą miały podobnie dostosowaną "
+"ekspozycję, bez negatywnego wpływu na kontrast miejscowy. Sprawdź wcześniej "
+"zdjęcie, aby określić, które regiony chcesz poddać technice „dodge and "
+"burn\", i użyj kontrolek zakładki [_masek_](#masking-tab), aby upewnić się, "
+"że te obszary są odpowiednio oddzielone tonem w końcowej masce. Umożliwi to "
+"niezależną regulację tych regionów.\n"
 
 #. type: Plain text
 #: content/module-reference/processing-modules/tone-equalizer.md
@@ -29679,7 +30088,11 @@ msgstr "zakładka „podstawowe\""
 #: content/module-reference/processing-modules/tone-equalizer.md
 #, no-wrap
 msgid "This tab splits the brightness of the guided mask into nine zones (from --8 to 0 EV) and allows you to alter each zone independently. This is a simplified interface and is used to generate the same tone adjustment curve as shown in the [_advanced_](#advanced-tab) tab.\n"
-msgstr "Ta zakładka dzieli jasność maski rastrowej na dziewięć stref (od -8 do 0 EV) i pozwala na niezależną zmianę każdej strefy. Jest to uproszczony interfejs, służący do generowania tej samej krzywej regulacji tonów, jak pokazano na karcie [_zaawansowane_](#zak%c5%82adka-zaawansowane).\n"
+msgstr ""
+"Ta zakładka dzieli jasność maski rastrowej na dziewięć stref (od -8 do 0 EV) "
+"i pozwala na niezależną zmianę każdej strefy. Jest to uproszczony interfejs, "
+"służący do generowania tej samej krzywej regulacji tonów, jak pokazano na "
+"karcie [_zaawansowane_](#advanced-tab).\n"
 
 #. type: Plain text
 #: content/module-reference/processing-modules/tone-equalizer.md
@@ -29689,7 +30102,11 @@ msgid ""
 ": Each slider adjusts the exposure of all pixels where the _guided mask_ has the given brightness. If the mask's histogram is evenly spread over the entire tonal range, sliders towards the top generally affect the shadows, whereas sliders towards the bottom generally affect the highlights. You can check the spread of the histogram within the [_advanced_](#advanced-tab) tab.\n"
 msgstr ""
 "-8 EV ... 0 EV\n"
-": Każdy suwak dostosowuje ekspozycję wszystkich pikseli, w których _maska rastrowa_ ma określoną jasność. Jeśli histogram maski jest równomiernie rozłożony w całym zakresie tonalnym, przesuwanie suwaków w górę wpływa na światła, a w dół – na cienie. Możesz sprawdzić rozkład histogramu na karcie [_zaawansowane_](#zak%c5%82adka-zaawansowane).\n"
+": Każdy suwak dostosowuje ekspozycję wszystkich pikseli, w których _maska "
+"rastrowa_ ma określoną jasność. Jeśli histogram maski jest równomiernie "
+"rozłożony w całym zakresie tonalnym, przesuwanie suwaków w górę wpływa na "
+"światła, a w dół – na cienie. Możesz sprawdzić rozkład histogramu na karcie "
+"[_zaawansowane_](#advanced-tab).\n"
 
 #. type: Title ##
 #: content/module-reference/processing-modules/tone-equalizer.md
@@ -29701,7 +30118,17 @@ msgstr "zakładka \"zaawansowane\""
 #: content/module-reference/processing-modules/tone-equalizer.md
 #, no-wrap
 msgid "This tab allows you to control the same intensity levels as in the simple tab, though here they are represented as control points on a curve. Behind the curve is a histogram representing the intensity levels of the _guided mask_ (not the underlying image). If the histogram is too bunched up, this means your mask doesn't have a good spread of intensity levels, which makes it harder to independently control the brightness of the different parts of your image. It is therefore recommended that the histogram be adjusted so that it extends the entire range, covering as many control points as possible for maximum flexibility. You can adjust the mask using the controls in the [_masking_](#masking-tab) tab.\n"
-msgstr "Ta zakładka pozwala kontrolować te same poziomy intensywności, co w prostej karcie, chociaż tutaj są one reprezentowane jako punkty kontrolne na krzywej. Za krzywą znajduje się histogram, przedstawiający poziomy intensywności _maski rastrowej_ (nie obrazu pod spodem). Jeśli histogram jest za bardzo zbity, oznacza to, że maska nie ma dobrego rozłożenia poziomów intensywności, co utrudnia niezależne kontrolowanie jasności różnych części obrazu. Dlatego zaleca się dostosowanie histogramu w taki sposób, aby obejmował cały zakres, obejmując jak najwięcej punktów kontrolnych w celu uzyskania maksymalnej elastyczności. Możesz dostosować maskę za pomocą elementów sterujących na karcie [_maski_](#karta-maska).\n"
+msgstr ""
+"Ta zakładka pozwala kontrolować te same poziomy intensywności, co w prostej "
+"karcie, chociaż tutaj są one reprezentowane jako punkty kontrolne na "
+"krzywej. Za krzywą znajduje się histogram, przedstawiający poziomy "
+"intensywności _maski rastrowej_ (nie obrazu pod spodem). Jeśli histogram "
+"jest za bardzo zbity, oznacza to, że maska nie ma dobrego rozłożenia "
+"poziomów intensywności, co utrudnia niezależne kontrolowanie jasności "
+"różnych części obrazu. Dlatego zaleca się dostosowanie histogramu w taki "
+"sposób, aby obejmował cały zakres, obejmując jak najwięcej punktów "
+"kontrolnych w celu uzyskania maksymalnej elastyczności. Możesz dostosować "
+"maskę za pomocą elementów sterujących na karcie [_maski_](#masking-tab).\n"
 
 #. type: Plain text
 #: content/module-reference/processing-modules/tone-equalizer.md
@@ -30064,7 +30491,9 @@ msgstr "Z powodu ograniczeń algorytmu, odzyskiwane kolory mogą czasem być nie
 #: content/module-reference/processing-modules/color-reconstruction.md
 #, no-wrap
 msgid "Note that similar functionality is also available in the _reconstruct_ tab of the [_filmic rgb_](./filmic-rgb.md#reconstruct) module.\n"
-msgstr "Zauważ, że podobna funkcja dostępna jest w zakładce _rekonstrukcji_ modułu [_krzywej filmowej rgb_](./filmic-rgb.md#rekonstrukcja).\n"
+msgstr ""
+"Zauważ, że podobna funkcja dostępna jest w zakładce _rekonstrukcji_ modułu "
+"[_krzywej filmowej rgb_](./filmic-rgb.md#reconstruct).\n"
 
 #. type: Plain text
 #: content/module-reference/processing-modules/color-reconstruction.md
@@ -30278,7 +30707,9 @@ msgstr ""
 #: content/module-reference/processing-modules/color-zones.md
 #, no-wrap
 msgid ": ![color zones choose hue](./color-zones/color-zones-choose-hue.png#w33)\n"
-msgstr ": ![color zones choose hue](./color-zones/color-zones-choose-hue.png#w33)\n"
+msgstr ""
+": ![strefy kolorów – wybór barwy](./color-zones/color-zones-choose-"
+"hue.png#w33)\n"
 
 #. type: Plain text
 #: content/module-reference/processing-modules/color-zones.md
@@ -30294,7 +30725,9 @@ msgstr ""
 #: content/module-reference/processing-modules/color-zones.md
 #, no-wrap
 msgid ": ![color zones choose lightness](./color-zones/color-zones-choose-lightness.png#w33)\n"
-msgstr ": ![color zones choose lightness](./color-zones/color-zones-choose-lightness.png#w33)\n"
+msgstr ""
+": ![strefy kolorów – wybór jasności](./color-zones/color-zones-choose-"
+"lightness.png#w33)\n"
 
 #. type: Plain text
 #: content/module-reference/processing-modules/color-zones.md
@@ -30310,7 +30743,9 @@ msgstr ""
 #: content/module-reference/processing-modules/color-zones.md
 #, no-wrap
 msgid ": ![color zones choose chroma](./color-zones/color-zones-choose-chroma.png#w33)\n"
-msgstr ": ![color zones choose chroma](./color-zones/color-zones-choose-chroma.png#w33)\n"
+msgstr ""
+": ![strefy kolorów – wybór chromy](./color-zones/color-zones-choose-"
+"chroma.png#w33)\n"
 
 #. type: Title #
 #: content/module-reference/processing-modules/color-zones.md
@@ -30344,7 +30779,9 @@ msgstr ""
 #: content/module-reference/processing-modules/color-zones.md
 #, no-wrap
 msgid ": ![color zones adjust lightness](./color-zones/color-zones-adjust-lightness.png#w33)\n"
-msgstr ": ![color zones adjust lightness](./color-zones/color-zones-adjust-lightness.png#w33)\n"
+msgstr ""
+": ![strefy kolorów – dostosowanie jasności](./color-zones/color-zones-adjust-"
+"lightness.png#w33)\n"
 
 #. type: Plain text
 #: content/module-reference/processing-modules/color-zones.md
@@ -30360,7 +30797,9 @@ msgstr ""
 #: content/module-reference/processing-modules/color-zones.md
 #, no-wrap
 msgid ": ![color zones adjust chroma](./color-zones/color-zones-adjust-chroma.png#w33)\n"
-msgstr ": ![color zones adjust chroma](./color-zones/color-zones-adjust-chroma.png#w33)\n"
+msgstr ""
+": ![strefy kolorów – dostosowanie chromy](./color-zones/color-zones-adjust-"
+"chroma.png#w33)\n"
 
 #. type: Plain text
 #: content/module-reference/processing-modules/color-zones.md
@@ -30376,7 +30815,9 @@ msgstr ""
 #: content/module-reference/processing-modules/color-zones.md
 #, no-wrap
 msgid ": ![color zones adjust hue](./color-zones/color-zones-adjust-hue.png#w33)\n"
-msgstr ": ![color zones adjust hue](./color-zones/color-zones-adjust-hue.png#w33)\n"
+msgstr ""
+": ![strefy kolorów – dostosowanie odcienia](./color-zones/color-zones-adjust-"
+"hue.png#w33)\n"
 
 #. type: Plain text
 #: content/module-reference/processing-modules/color-zones.md
@@ -30418,7 +30859,8 @@ msgstr "Jeśli klikniesz próbnik po prawej, możesz – podobnie jak wcześniej
 #: content/module-reference/processing-modules/color-zones.md
 #, no-wrap
 msgid "![color zones overview](./color-zones/color-zones-overview.png#w33)\n"
-msgstr "![color zones overview](./color-zones/color-zones-overview.png#w33)\n"
+msgstr ""
+"![strefy kolorów – przegląd](./color-zones/color-zones-overview.png#w33)\n"
 
 #. type: Plain text
 #: content/module-reference/processing-modules/color-zones.md
@@ -30550,7 +30992,7 @@ msgstr "Gdy tylko wybrany jest interfejs użytkownika tego modułu, wyświetlany
 #: content/module-reference/processing-modules/crop-rotate.md
 #, no-wrap
 msgid "![screen controls](./crop-rotate/screen-controls.png#w75)\n"
-msgstr "![screen controls](./crop-rotate/screen-controls.png#w75)\n"
+msgstr "![kontrolki ekranowe](./crop-rotate/screen-controls.png#w75)\n"
 
 #. type: Plain text
 #: content/module-reference/processing-modules/crop-rotate.md
@@ -30641,7 +31083,9 @@ msgstr ": Aby skorygować zniekształcenia perspektywy, musisz znaleźć na obra
 #: content/module-reference/processing-modules/crop-rotate.md
 #, no-wrap
 msgid "![keystone set](./crop-rotate/keystone-set.png#w25#inline) ![keystone applied](./crop-rotate/keystone-applied.png#w25#inline)\n"
-msgstr "![keystone set](./crop-rotate/keystone-set.png#w25#inline) ![keystone applied](./crop-rotate/keystone-applied.png#w25#inline)\n"
+msgstr ""
+"![ustawianie korekcji trapezowej](./crop-rotate/keystone-set.png#w25#inline) "
+"![keystone applied](./crop-rotate/keystone-applied.png#w25#inline)\n"
 
 #. type: Plain text
 #: content/module-reference/processing-modules/crop-rotate.md
@@ -30894,7 +31338,12 @@ msgstr "Kiedy obraz zostanie zapisany w surowym pliku, moduł wejściowego profi
 #: content/module-reference/processing-modules/input-color-profile.md
 #, no-wrap
 msgid "As part of the mapping from the input color space to the working profile space, the colors can be confined to a certain gamut using the _gamut clipping_ options, which can help to mitigate some (infrequent) color artifacts. This is also influenced by the chosen [rendering intent](../../special-topics/color-management/rendering-intent.md).\n"
-msgstr "Jako część mapowania z wejściowej do roboczej przestrzeni barwnej, kolory mogą zostać ograniczone do określonego gamutu przy użyciu opcji _przycinania do gamutu, pomagającej ograniczyć niektóre rzadkie artefakty barwne. Ma na to wpływ również docelowy [sposób odwzorowania barw](../../special-topics/color-management/rendering-intent.md).\n"
+msgstr ""
+"Jako część mapowania z wejściowej do roboczej przestrzeni barwnej, kolory "
+"mogą zostać ograniczone do określonego gamutu przy użyciu opcji _przycinania "
+"do gamutu_, pomagającej ograniczyć niektóre rzadkie artefakty barwne. Ma na "
+"to wpływ również docelowy [sposób odwzorowania barw](../../special-topics/"
+"color-management/rendering-intent.md).\n"
 
 #. type: Plain text
 #: content/module-reference/processing-modules/input-color-profile.md
@@ -31390,7 +31839,15 @@ msgstr "Dyfuzja naturalna odbywa się zwykle od punktów o wysokim potencjale (w
 #: content/module-reference/processing-modules/diffuse.md
 #, no-wrap
 msgid "This particular implementation can simulate natural diffusion, using what is called an isotropic diffusion (all directions have the same weight, like heat diffusion), but can also force a weighted direction parallel to the gradients (forcing diffusion across object edges and creating ghost edges), or a weighted direction perpendicular to the gradients, called isophote (forcing diffusion to be contained inside edges, like in a droplet of watercolor). The relative weight of each direction (gradient and isophote) is user-defined and can be found in the [_direction_](#direction-1) section of the module.\n"
-msgstr "Ta konkretna implementacja może symulować naturalną dyfuzję, używając tak zwanej dyfuzji izotropowej (wszystkie kierunki mają taką samą wagę, jak np. dyfuzja ciepła), ale może również wymusić ważony kierunek równoległy do gradientów (wymuszając dyfuzję wzdłuż krawędzi obiektów i tworząc krawędzie duchy) lub kierunek ważony prostopadły do gradientów, zwany izofotą (wymuszający dyfuzję wewnątrz krawędzi, jak w kropli akwareli). Względna waga każdego kierunku (gradientu i izofoty) jest zdefiniowana przez użytkownika i można ją znaleźć w sekcji [_kierunek_](#kierunek) modułu.\n"
+msgstr ""
+"Ta konkretna implementacja może symulować naturalną dyfuzję, używając tak "
+"zwanej dyfuzji izotropowej (wszystkie kierunki mają taką samą wagę, jak np. "
+"dyfuzja ciepła), ale może również wymusić ważony kierunek równoległy do "
+"gradientów (wymuszając dyfuzję wzdłuż krawędzi obiektów i tworząc krawędzie "
+"duchy) lub kierunek ważony prostopadły do gradientów, zwany izofotą "
+"(wymuszający dyfuzję wewnątrz krawędzi, jak w kropli akwareli). Względna "
+"waga każdego kierunku (gradientu i izofoty) jest zdefiniowana przez "
+"użytkownika i można ją znaleźć w sekcji [_kierunek_](#direction-1) modułu.\n"
 
 #. type: Title ##
 #: content/module-reference/processing-modules/diffuse.md
@@ -31414,7 +31871,11 @@ msgstr "Podczas wykonywania rekonstrukcji (odszumianie, usuwanie rozmycia, odmg�
 #: content/module-reference/processing-modules/diffuse.md
 #, no-wrap
 msgid "All speeds are added (first to fourth orders), and the sums \"`first order + second order`\" and \"`third order + fourth order`\" should never exceed ±100%, unless you want to produce [glitch art](https://en.wikipedia.org/wiki/Glitch_art).\n"
-msgstr "Wszystkie prędkości są dodawane (od pierwszego do czwartego stopnia), a sumy prędkości pierwszej i drugiej ani trzeciej i czwartej nigdy nie powinny przekraczać ±100%, chyba że chcesz utworzyć [glitch art]( https://en.wikipedia.org/wiki/Glitch_art).\n"
+msgstr ""
+"Wszystkie prędkości są dodawane (od pierwszego do czwartego stopnia), a sumy "
+"prędkości \"`pierwszej i drugiej`\" ani \"`trzeciej i czwartej`\" nigdy nie "
+"powinny przekraczać ±100%, chyba że chcesz utworzyć [glitch art]( https://"
+"en.wikipedia.org/wiki/Glitch_art).\n"
 
 #. type: Title ##
 #: content/module-reference/processing-modules/diffuse.md
@@ -31474,7 +31935,16 @@ msgid ""
 ": This allows you to select the band of details radii to act on, around the central radius. The span of diffusion defines a range of detail scales (between `center - span` and `center + span`) within which the diffusion is confined. High values diffuse on a large band of radii, at the expense of computation time. Low values diffuse closer around the central radius. If you plan to deblur, the radius span should be approximately the width of your lens blur and the central radius should be zero. If you plan to increase the local contrast, but don't want to affect sharpness or noise, the radius span should be 3/4 of your central radius maximum.\n"
 msgstr ""
 "promień\n"
-": Kontrolka, pozwalająca wybrać pasmo promieni szczegółów, na których będzie działać, wokół promienia centralnego. Rozpiętość dyfuzji definiuje zakres skal szczegółów (pomiędzy „środek – rozpiętość” a „środek + rozpiętość”), w którym dyfuzja jest ograniczona. Wysokie wartości rozpraszają się na dużym paśmie promieni, kosztem czasu obliczeń. Niskie wartości rozchodzą się bliżej promienia centralnego. Jeśli planujesz usunąć rozmycie, rozpiętość promienia powinna wynosić w przybliżeniu szerokość rozmycia obiektywu, a promień centrum powinien wynosić zero. Jeśli planujesz zwiększyć lokalny kontrast, ale nie chcesz wpływać na ostrość lub szum, rozpiętość promienia powinna wynosić 3/4 maksymalnego promienia centrum.\n"
+": Kontrolka, pozwalająca wybrać pasmo promieni szczegółów, na których będzie "
+"działać, wokół promienia centralnego. Rozpiętość dyfuzji definiuje zakres "
+"skal szczegółów (pomiędzy `środek – rozpiętość` a `środek + rozpiętość`), w "
+"którym dyfuzja jest ograniczona. Wysokie wartości rozpraszają się na dużym "
+"paśmie promieni, kosztem czasu obliczeń. Niskie wartości rozchodzą się "
+"bliżej promienia centralnego. Jeśli planujesz usunąć rozmycie, rozpiętość "
+"promienia powinna wynosić w przybliżeniu szerokość rozmycia obiektywu, a "
+"promień centrum powinien wynosić zero. Jeśli planujesz zwiększyć lokalny "
+"kontrast, ale nie chcesz wpływać na ostrość lub szum, rozpiętość promienia "
+"powinna wynosić 3/4 maksymalnego promienia centrum.\n"
 
 #. type: Plain text
 #: content/module-reference/processing-modules/diffuse.md
@@ -31486,7 +31956,12 @@ msgstr "Promienie wyrażone są w pikselach obrazu o pełnej rozdzielczości, wi
 #: content/module-reference/processing-modules/diffuse.md
 #, no-wrap
 msgid "For electrical engineers, what is set here is a band-pass filter in wavelets space, using a gaussian frequential window centered on `central radius` with a fall-off (standard deviation) of `radius span`. Wavelet scales are analogous to harmonic frequencies and each wavelet scale defines the radius of the details to act on.\n"
-msgstr "Dla inżynierów elektryków ustawiony jest tutaj filtr pasmowoprzepustowy w przestrzeni falkowej, wykorzystujący okno częstości Gaussa wyśrodkowane na „promieniu centrum” z odchyleniem (odchylenie standardowe) „promienia”. Skale falkowe są analogiczne do częstotliwości harmonicznych, a każda skala falkowa określa promień szczegółów, na których ma działać.\n"
+msgstr ""
+"Dla inżynierów elektryków ustawiony jest tutaj filtr pasmowoprzepustowy w "
+"przestrzeni falkowej, wykorzystujący okno częstości Gaussa wyśrodkowane na "
+"`promieniu centrum` z odchyleniem (odchylenie standardowe) `promienia`. "
+"Skale falkowe są analogiczne do częstotliwości harmonicznych, a każda skala "
+"falkowa określa promień szczegółów, na których ma działać.\n"
 
 #. type: Title ##
 #: content/module-reference/processing-modules/diffuse.md
@@ -31742,7 +32217,14 @@ msgstr "Zacznij od dostrojenia parametrów pierwszego stopnia (szybkości i aniz
 #: content/module-reference/processing-modules/diffuse.md
 #, no-wrap
 msgid "Next, start to tune the second order parameters (speed and anisotropy). The second order also acts on the low frequencies of the wavelet scale but this time follows a direction parallel or perpendicular to the gradient of the _high_ frequencies, which can either be the direction of maximal sharpness or of noise. This can be used to reduce noise (using the second order in diffusion mode, with positive values) when you used the first order in sharpening mode (with negative values).\n"
-msgstr "Następnie zacznij dostrajać parametry drugiego stopnia (prędkość i anizotropię). Drugi stopień również działa na niskie częstotliwości skali falkowej, ale tym razem podąża w kierunku równoległym lub prostopadłym do gradientu wysokich częstotliwości, który może być kierunkiem maksymalnej ostrości lub szumu. Można to wykorzystać do zmniejszenia szumu (używając drugiego stopnia w trybie dyfuzji, z wartościami dodatnimi), gdy używałeś pierwszego stopnia w trybie wyostrzania (z wartościami ujemnymi).\n"
+msgstr ""
+"Następnie zacznij dostrajać parametry drugiego stopnia (prędkość i "
+"anizotropię). Drugi stopień również działa na niskie częstotliwości skali "
+"falkowej, ale tym razem podąża w kierunku równoległym lub prostopadłym do "
+"gradientu _wysokich_ częstotliwości, który może być kierunkiem maksymalnej "
+"ostrości lub szumu. Można to wykorzystać do zmniejszenia szumu (używając "
+"drugiego stopnia w trybie dyfuzji, z wartościami dodatnimi), gdy używałeś "
+"pierwszego stopnia w trybie wyostrzania (z wartościami ujemnymi).\n"
 
 #. type: Plain text
 #: content/module-reference/processing-modules/diffuse.md
@@ -31923,7 +32405,11 @@ msgstr ""
 #: content/module-reference/processing-modules/levels.md
 #, no-wrap
 msgid "**Please note that this module is [deprecated](../../darkroom/processing-modules/deprecated.md) from darktable 4.4 and should no longer be used for new edits. Please use the [_rgb levels_](./rgb-levels.md) module instead.**\n"
-msgstr "**Pamiętaj, że ten moduł jest [przestarzały](../../darkroom/processing-modules/deprecated.md) z darktable 3.4 i nie powinien być już używany do nowych edycji. Zamiast tego użyj modułu [_poziomów rgb_](./filmic-rgb.md).**\n"
+msgstr ""
+"**Pamiętaj, że ten moduł jest [przestarzały](../../darkroom/processing-"
+"modules/deprecated.md) z darktable 3.4 i nie powinien być już używany do "
+"nowych edycji. Zamiast tego użyj modułu [_poziomów rgb_](./rgb-levels.md)"
+".**\n"
 
 #. type: Plain text
 #: content/module-reference/processing-modules/levels.md
@@ -33991,7 +34477,7 @@ msgstr "Aby automatycznie włączać _AgX_ dla nowych zdjęć, w [ustawienia > p
 #: content/module-reference/processing-modules/sigmoid.md
 #, no-wrap
 msgid "primaries"
-msgstr "barwy podstawowe rgb"
+msgstr "barwy podstawowe"
 
 #. type: Plain text
 #: content/module-reference/processing-modules/agx.md
@@ -35724,7 +36210,9 @@ msgstr "Dla zrozumienia parametru filtrowania lokalnym laplasjanem można wyobra
 #: content/module-reference/processing-modules/local-contrast.md
 #, no-wrap
 msgid "![local laplacian curve](local-contrast/local-laplacian-curve.png#w33)\n"
-msgstr "![local laplacian curve](local-contrast/local-laplacian-curve.png#w33)\n"
+msgstr ""
+"![krzywa lokalnego laplasjana](local-contrast/local-laplacian-curve.png#w33)"
+"\n"
 
 #. type: Plain text
 #: content/module-reference/processing-modules/local-contrast.md
@@ -36190,7 +36678,11 @@ msgstr "zaawansowane suwaki falek"
 #: content/module-reference/processing-modules/denoise-profiled.md
 #, no-wrap
 msgid "When you take _wavelets_ out of _auto_ mode, the _adjust autoset parameters_ slider is replaced with the _preserve shadows_ and _bias correction_ controls listed above in the [common controls](#common-controls) section.\n"
-msgstr "Kiedy w trybie _falkowym_ wyłączysz opcję _automatyczną_, suwak _dostosuj parametry automatycznie_ zostanie zastąpiony kontrolkami _ochrony cieni_ i _korekcji przesunięcia kolorów_ wymienionymi powyżej w sekcji [wspólne elementy sterujące](#kontrolki-wsp%c3%b3lne).\n"
+msgstr ""
+"Kiedy w trybie _falkowym_ wyłączysz opcję _automatyczną_, suwak _dostosuj "
+"parametry automatycznie_ zostanie zastąpiony kontrolkami _ochrony cieni_ i "
+"_korekcji przesunięcia kolorów_ wymienionymi powyżej w sekcji [kontrolki "
+"wspólne](#common-controls).\n"
 
 #. type: Yaml Front Matter Hash Value: title
 #: content/module-reference/processing-modules/framing.md
@@ -36984,31 +37476,48 @@ msgstr "Ten prosty, ale potężny moduł może być użyty na kilka poniższych 
 #: content/module-reference/processing-modules/color-calibration.md
 #, no-wrap
 msgid "To adjust the white balance ([chromatic adaptation](#white-balance-in-the-chromatic-adaptation-transformation-cat-tab)), working in tandem with the [_white balance_](./white-balance.md) module. Here, the _white balance_ module makes some initial adjustments (required for the [_demosaic_](./demosaic.md) module to work effectively), and the _color calibration_ module then calculates a more perceptually-accurate white balance after the input color profile has been applied.\n"
-msgstr "Do dostosowania ([adaptacji chromatycznej](#balans-bieli-w-zak%c5%82adce-cat-transformacji-adaptacji-chromatycznej-ang-chromatic-adaptation-transformation)) balansu bieli, we współpracy z modułem [_balansu bieli_](./white-balance.md). W takim przypadku w module _balansu bieli_ wykonujemy pewne wstępne korekcje (wymagane do efektywnego działania przez moduł [_demozaikowania_](./demosaic.md)), a moduł _kalibracji koloru_ oblicza wtedy dokładniejszy perceptualnie balans bieli po zastosowaniu modułu wejściowego profilu koloru.\n"
+msgstr ""
+"Do dostosowania ([adaptacji chromatycznej](#white-balance-in-the-chromatic-"
+"adaptation-transformation-cat-tab)) balansu bieli, we współpracy z modułem "
+"[_balansu bieli_](./white-balance.md). W takim przypadku w module _balansu "
+"bieli_ wykonujemy pewne wstępne korekcje (wymagane do efektywnego działania "
+"przez moduł [_demozaikowania_](./demosaic.md)), a moduł _kalibracji koloru_ "
+"oblicza wtedy dokładniejszy perceptualnie balans bieli po zastosowaniu "
+"modułu wejściowego profilu koloru.\n"
 
 #. type: Bullet: '-   '
 #: content/module-reference/processing-modules/color-calibration.md
 #, no-wrap
 msgid "As a simple RGB [channel mixer](#channel-mixing), adjusting the R, G and B output channels based on the R, G and B input channels, to perform cross-talk color-grading.\n"
-msgstr "Jako prosty [mikser kanałów](#mieszanie-kana%c5%82%c3%b3w) RGB, dostosowujący wyjściowe kanały R, G i B w oparciu o ich odpowiedniki wejściowe do wykonywania krzyżowej korekty barwnej.\n"
+msgstr ""
+"Jako prosty [mikser kanałów](#channel-mixing) RGB, dostosowujący wyjściowe "
+"kanały R, G i B w oparciu o ich odpowiedniki wejściowe do wykonywania "
+"krzyżowej korekty barwnej.\n"
 
 #. type: Bullet: '-   '
 #: content/module-reference/processing-modules/color-calibration.md
 #, no-wrap
 msgid "To adjust the [color saturation and brightness](#brightness-and-colorfulness-tabs) of the image, based on the relative strength of the R, G and B channels of each pixel.\n"
-msgstr "Dla dostosowania [nasycenia i jasności](#zak%c5%82adki-nasycenia-i-jasno%c5%9bci) zdjęcia w oparciu o względną siłę kanałów R, G oraz B każdego piksela.\n"
+msgstr ""
+"Dla dostosowania [nasycenia i jasności](#brightness-and-colorfulness-tabs) "
+"zdjęcia w oparciu o względną siłę kanałów R, G oraz B każdego piksela.\n"
 
 #. type: Bullet: '-   '
 #: content/module-reference/processing-modules/color-calibration.md
 #, no-wrap
 msgid "To produce a [grayscale output](#gray-tab) based on the relative strengths of the R, G and B channels, in a way similar to the response of black and white film to a light spectrum.\n"
-msgstr "Do stworzenia [wyjścia w skali szarości](#zak%c5%82adka-szaro%c5%9bci) w oparciu o względną siłę kanałów R, G i B, w sposób podobny do odpowiedzi czarno-białej kliszy.\n"
+msgstr ""
+"Do stworzenia [wyjścia w skali szarości](#gray-tab) w oparciu o względną "
+"siłę kanałów R, G i B, w sposób podobny do odpowiedzi czarno-białej kliszy.\n"
 
 #. type: Bullet: '-   '
 #: content/module-reference/processing-modules/color-calibration.md
 #, no-wrap
 msgid "To improve the color accuracy of the input color profile using a [color checker](#extracting-settings-using-a-color-checker) chart.\n"
-msgstr "Dla zwiększenia dokładności profilu koloru wejściowego, tworzonego przy użyciu [wzorca kolorystycznego](#wydobywanie-ustawie%c5%84-z-pomoc%c4%85-pr%c3%b3bnika-koloru).\n"
+msgstr ""
+"Dla zwiększenia dokładności profilu koloru wejściowego, tworzonego przy "
+"użyciu [wzorca kolorystycznego](#extracting-settings-using-a-color-checker)"
+".\n"
 
 #. type: Title #
 #: content/module-reference/processing-modules/color-calibration.md
@@ -37170,7 +37679,13 @@ msgstr "Przy zmianie rodzaju oświetlenia moduł stara się jak najdokładniej p
 #: content/module-reference/processing-modules/color-calibration.md
 #, no-wrap
 msgid "Other hard-coded _illuminants_ are available (see below). Their values come from standard CIE illuminants and are absolute. You can use them directly if you know exactly what kind of light bulb was used to illuminate the scene and if you trust your camera's input profile and reference (D65) coefficients to be accurate. Otherwise, see [_caveats_](#caveats) below.\n"
-msgstr "Dostępne są inne zakodowane na stałe _oświetlenia_ (patrz poniżej). Ich wartości pochodzą ze standardowych źródeł światła CIE i są bezwzględne. Możesz ich użyć bezpośrednio, jeśli wiesz dokładnie, jakiego rodzaju żarówka została użyta do oświetlenia sceny i jeśli ufasz, że profil wejściowy aparatu i współczynniki referencyjne (D65) są dokładne. W przeciwnym razie zobacz [_uwagi_](#uwagi) poniżej.\n"
+msgstr ""
+"Dostępne są inne zakodowane na stałe _oświetlenia_ (patrz poniżej). Ich "
+"wartości pochodzą ze standardowych źródeł światła CIE i są bezwzględne. "
+"Możesz ich użyć bezpośrednio, jeśli wiesz dokładnie, jakiego rodzaju żarówka "
+"została użyta do oświetlenia sceny i jeśli ufasz, że profil wejściowy "
+"aparatu i współczynniki referencyjne (D65) są dokładne. W przeciwnym razie "
+"zobacz [_uwagi_](#caveats) poniżej.\n"
 
 #. type: Title ##
 #: content/module-reference/processing-modules/color-calibration.md
@@ -37223,10 +37738,25 @@ msgid ""
 ": - _custom_: If a neutral gray patch is available in the image, the color of the illuminant can be selected using the [picker](../../darkroom/processing-modules/module-controls.md#pickers), or can be manually specified using hue and saturation sliders (in LCh perceptual color space). The color swatch next to the picker shows the color of the calculated illuminant used in the CAT compensation.\n"
 ": - _as shot in camera_: Calculate the illuminant based on the white balance settings provided by the camera.\n"
 msgstr ""
-": - _jak potok przetwarzania (D50)_: Nie przeprowadza adaptacji chromatycznej w tej instancji modułu, ale po prostu wykonuje mieszanie kanałów, używając wybranej opcją _adaptacji_ przestrzeni kolorów.\n"
-": - _Standardowe źródło światła CIE_: Wybierz jedno ze standardowych źródeł światła CIE (światło dzienne, żarowe, jarzeniowe, o równomiernej energii lub ciało doskonale czarne) lub niestandardowe źródło światła \"oświetlenie LED”. Wszystkie te wartości są wstępnie obliczone – o ile czujnik aparatu jest odpowiednio wyprofilowany, można ich używać bez zmian. Dla oświetleń, które leżą w pobliżu miejsca Plancka, widoczna jest również dodatkowa kontrolka \"temperatury” (p. niżej).\n"
-": - _niestandardowy_: Jeśli na obrazie dostępna jest neutralna szara próbka, kolor źródła światła można wybrać za pomocą próbnika kolorów lub ręcznie określić za pomocą suwaków odcienia i nasycenia (w percepcyjnej przestrzeni kolorów LCh). Próbka koloru obok próbnika kolorów pokazuje kolor obliczonego oświetlenia, użytego w kompensacji CAT. Próbnika kolorów można również użyć do ograniczenia obszaru używanego do wykrywania AI (poniżej).\n"
-": - _jak z aparatu_: Oblicza natężenie oświetlenia w oparciu o ustawienia balansu bieli, dostarczone przez aparat.\n"
+": - _jak potok przetwarzania (D50)_: Nie przeprowadza adaptacji "
+"chromatycznej w tej instancji modułu, ale po prostu wykonuje mieszanie "
+"kanałów, używając wybranej opcją _adaptacji_ przestrzeni kolorów.\n"
+": - _Standardowe źródło światła CIE_: Wybierz jedno ze standardowych źródeł "
+"światła CIE (światło dzienne, żarowe, jarzeniowe, o równomiernej energii lub "
+"ciało doskonale czarne) lub niestandardowe źródło światła \"oświetlenie LED"
+"”. Wszystkie te wartości są wstępnie obliczone – o ile czujnik aparatu jest "
+"odpowiednio wyprofilowany, można ich używać bez zmian. Dla oświetleń, które "
+"leżą w pobliżu miejsca Plancka, widoczna jest również dodatkowa kontrolka "
+"\"temperatury” (p. niżej).\n"
+": - _niestandardowy_: Jeśli na obrazie dostępna jest neutralna szara próbka, "
+"kolor źródła światła można wybrać za pomocą [próbnika kolorów](../../"
+"darkroom/processing-modules/module-controls.md#pickers) lub ręcznie określić "
+"za pomocą suwaków odcienia i nasycenia (w percepcyjnej przestrzeni kolorów "
+"LCh). Próbka koloru obok próbnika kolorów pokazuje kolor obliczonego "
+"oświetlenia, użytego w kompensacji CAT. Próbnika kolorów można również użyć "
+"do ograniczenia obszaru używanego do wykrywania AI (poniżej).\n"
+": - _jak z aparatu_: Oblicza natężenie oświetlenia w oparciu o ustawienia "
+"balansu bieli, dostarczone przez aparat.\n"
 
 #. type: Plain text
 #: content/module-reference/processing-modules/color-calibration.md
@@ -37372,7 +37902,19 @@ msgstr "Pozostała część tego modułu to standardowy mikser kanałów, który
 #: content/module-reference/processing-modules/color-calibration.md
 #, no-wrap
 msgid "Channel mixing is performed in the color space defined by the _adaptation_ control on the [CAT tab](#cat-tab-controls). For all practical purposes, these CAT spaces are particular RGB spaces tied to human physiology and proportional to the light emissions in the scene, but they still behave in the same way as any other RGB space. The use of any of the CAT spaces can make the channel mixer tuning process easier, due to their connection with human physiology, but it is also possible to mix channels in the RGB working space of the pipeline by setting the _adaptation_ to \"none (bypass)\". To perform channel mixing in one of the _adaptation_ color spaces without chromatic adaptation, set the _illuminant_ to \"same as pipeline (D50)\".\n"
-msgstr "Miksowanie kanałów odbywa się w przestrzeni kolorów zdefiniowanej przez kontrolkę _adaptacji_ na [karcie CAT](#kontrolki-karty-cat). Ze względów praktycznych te przestrzenie CAT są szczególnymi przestrzeniami RGB związanymi z fizjologią człowieka i proporcjonalnymi do emisji światła w scenie, ale nadal zachowują się w taki sam sposób, jak każda inna przestrzeń RGB. Użycie dowolnej z przestrzeni CAT może ułatwić proces strojenia miksera kanałów ze względu na ich powiązanie z fizjologią człowieka, ale możliwe jest również miksowanie kanałów w przestrzeni roboczej RGB kolejki przetwarzania poprzez ustawienie _adaptacji_ na \"brak (pomiń)\". Aby przeprowadzić miksowanie kanałów w jednej z _adaptacji_ przestrzeni kolorów bez adaptacji chromatycznej, ustaw _oświetlenie_ na \"jak potok przetwarzania (D50)”.\n"
+msgstr ""
+"Miksowanie kanałów odbywa się w przestrzeni kolorów zdefiniowanej przez "
+"kontrolkę _adaptacji_ na [karcie CAT](#cat-tab-controls). Ze względów "
+"praktycznych te przestrzenie CAT są szczególnymi przestrzeniami RGB "
+"związanymi z fizjologią człowieka i proporcjonalnymi do emisji światła w "
+"scenie, ale nadal zachowują się w taki sam sposób, jak każda inna przestrzeń "
+"RGB. Użycie dowolnej z przestrzeni CAT może ułatwić proces strojenia miksera "
+"kanałów ze względu na ich powiązanie z fizjologią człowieka, ale możliwe "
+"jest również miksowanie kanałów w przestrzeni roboczej RGB kolejki "
+"przetwarzania poprzez ustawienie _adaptacji_ na \"brak (pomiń)\". Aby "
+"przeprowadzić miksowanie kanałów w jednej z _adaptacji_ przestrzeni kolorów "
+"bez adaptacji chromatycznej, ustaw _oświetlenie_ na \"jak potok "
+"przetwarzania (D50)”.\n"
 
 #. type: Plain text
 #: content/module-reference/processing-modules/color-calibration.md
@@ -38011,7 +38553,7 @@ msgstr "nakładka"
 #: content/module-reference/processing-modules/color-calibration.md
 #, no-wrap
 msgid "![color checker](./color-calibration/color-checker.png#w75)\n"
-msgstr "![color checker](./color-calibration/color-checker.png#w75)\n"
+msgstr "![próbnik koloru](./color-calibration/color-checker.png#w75)\n"
 
 #. type: Plain text
 #: content/module-reference/processing-modules/color-calibration.md
@@ -38417,7 +38959,10 @@ msgstr "pasek przycisków"
 #: content/module-reference/processing-modules/white-balance.md
 #, no-wrap
 msgid "The button bar is simple addition that allows one-click access to the internal white balance settings. You can disable this by editing your `darktablerc` file. Find the line that says\n"
-msgstr "Pasek przycisków jest prostym dodatkiem, pozwalającym na szybki dostęp do wewnętrznych ustawień balansu bieli. Możesz go deaktywować, edytując plik `darktable.rc'. Znajdź linię zawierającą\n"
+msgstr ""
+"Pasek przycisków jest prostym dodatkiem, pozwalającym na szybki dostęp do "
+"wewnętrznych ustawień balansu bieli. Możesz go deaktywować, edytując plik "
+"`darktable.rc`. Znajdź linię zawierającą\n"
 
 #. type: Fenced code block
 #: content/module-reference/processing-modules/white-balance.md
@@ -38590,8 +39135,8 @@ msgid ""
 "![rotate clockwise](./orientation/rotate-clockwise.png#icon) rotate clockwise\n"
 ": Rotate the image 90 degrees clockwise\n"
 msgstr ""
-"obrót zgodnie ze wskazówkami zegara\n"
-": Obraca zdjęcie o 90 stopni zgodnie z ruchem wskazówek zegara\n"
+"![obrót w prawo](./orientation/rotate-clockwise.png#icon) rotate clockwise\n"
+": Obraca zdjęcie 90 stopni w kierunku wskazówek zegara\n"
 
 #. type: Plain text
 #: content/module-reference/processing-modules/orientation.md
@@ -39973,7 +40518,11 @@ msgstr "Sprawdź _względną ekspozycję bieli_ na karcie [_scena_](#scene). Je�
 #: content/module-reference/processing-modules/filmic-rgb.md
 #, no-wrap
 msgid "Check whether the highlights are clipped in the raw file itself, using the [raw overexposed warning](../utility-modules/darkroom/raw-overexposed.md). Clipped channels carry no color information; see [_reconstruct_](#reconstruct).\n"
-msgstr "Za pomocą [ostrzeżenia o prześwietleniu raw](../utility-modules/darkroom/raw-overexposed.md) sprawdź, czy światła są przepalone już w samym pliku RAW. Przepalone kanały nie zawierają informacji o kolorze. Zobacz kartę [_rekonstrukcja_](#reconstruct).\n"
+msgstr ""
+"Za pomocą [ostrzeżenia o prześwietleniu raw](../utility-modules/darkroom/raw-"
+"overexposed.md) sprawdź, czy światła są przepalone już w samym pliku raw. "
+"Przepalone kanały nie zawierają informacji o kolorze. Zobacz kartę "
+"[_rekonstrukcja_](#reconstruct).\n"
 
 #. type: Bullet: '-   '
 #: content/module-reference/processing-modules/filmic-rgb.md
@@ -40888,7 +41437,10 @@ msgstr "Użyj opcji *niestandardowej*, jeśli żadna z reguł geometrycznych nie
 msgid ""
 "Set the harmony rule to *custom*. The previous rule's node positions are copied as a starting\n"
 "point.\n"
-msgstr "Ustaw regułę harmonii na *niestandardową*. Na początek kopiowane są pozycje węzłów z poprzedniej reguły\n"
+msgstr ""
+"Ustaw regułę harmonii na *niestandardową*. Na początek kopiowane są pozycje "
+"węzłów\n"
+"z poprzedniej reguły\n"
 
 #. type: Bullet: '2. '
 #: content/module-reference/processing-modules/color-harmonizer.md
@@ -41053,7 +41605,12 @@ msgstr "**Uwaga:** jeśli chcesz użyć [_korektora tonów_](tone-equalizer.md) 
 #: content/module-reference/processing-modules/negadoctor.md
 #, no-wrap
 msgid "It is strongly recommended that you set the parameters following the order in which they are presented in the GUI. Start by setting the _film stock_, then work through each of the tabs ([_film properties_](#film-properties), [_corrections_](#corrections), [_print properties_](#print-properties)) in order, working from top to bottom in each tab.\n"
-msgstr "Zdecydowanie zalecamy ustawienie parametrów w kolejności, w jakiej są one prezentowane w GUI. Zacznij od ustawienia _błony filmowej_, a następnie przejrzyj kolejno każdą z kart ([_film_](#film), [_korekcje_](#korekcje), [_odbitka_](#odbitka)) od góry do dołu w każdej zakładce.\n"
+msgstr ""
+"Zdecydowanie zalecamy ustawienie parametrów w kolejności, w jakiej są one "
+"prezentowane w GUI. Zacznij od ustawienia _błony filmowej_, a następnie "
+"przejrzyj kolejno każdą z kart ([_właściwości filmu_](#film-properties), "
+"[_korekcje_](#corrections), [_właściwości odbitki_](#print-properties)) od "
+"góry do dołu w każdej zakładce.\n"
 
 #. type: Plain text
 #: content/module-reference/processing-modules/negadoctor.md
@@ -41082,7 +41639,13 @@ msgstr "film"
 #: content/module-reference/processing-modules/negadoctor.md
 #, no-wrap
 msgid "This tab contains a number of basic settings. If, after adjusting these settings, your image is still not quite as you would like it, you can make further adjustments on the [_corrections_](#corrections) tab. These are technical settings, and serve a similar purpose to the _scene_ tab in the [_filmic rgb_](filmic-rgb.md) module, in that they adjust the black and white points and hence define the dynamic range of the negative.\n"
-msgstr "Ta zakładka zawiera szereg podstawowych ustawień. Jeśli po dostosowaniu tych ustawień obraz nadal nie jest taki, jak byś chciał, możesz wprowadzić dalsze poprawki na karcie [_korekcje_](#korekcje). Są to ustawienia techniczne i służą podobnemu celowi, co zakładka _scena_ w module [_krzywej filmowej rgb_](filmic-rgb.md), ponieważ dostosowują punkty czerni i bieli, a tym samym definiują zakres dynamiczny negatywu.\n"
+msgstr ""
+"Ta zakładka zawiera szereg podstawowych ustawień. Jeśli po dostosowaniu tych "
+"ustawień obraz nadal nie jest taki, jak byś chciał, możesz wprowadzić dalsze "
+"poprawki na karcie [_korekcje_](#corrections). Są to ustawienia techniczne i "
+"służą podobnemu celowi, co zakładka _scena_ w module [_krzywej filmowej rgb_]"
+"(filmic-rgb.md), ponieważ dostosowują punkty czerni i bieli, a tym samym "
+"definiują zakres dynamiczny negatywu.\n"
 
 #. type: Plain text
 #: content/module-reference/processing-modules/negadoctor.md
@@ -42170,7 +42733,13 @@ msgid ""
 ": Attenuate (decrease) the [purity](../../special-topics/color-pipeline/color-dimensions/#purity) of the red, green or blue primaries before the signal is processed through _sigmoid_'s per-channel curves. An important consequence is that now even the brightest and most pure inputs get smoothly degraded to achromatic at the high end. This avoids posterization and flat-looking patches, which are often seen with, for example, blue LED lights.\n"
 msgstr ""
 "czystość czerwieni/zieleni/niebieskiego\n"
-": Tłumi (zmniejsza) [czystość](../../special-topics/color-management/color-dimensions.md#definicje) czerwonych/zielonych lub niebieskich kolorów podstawowych przed przetworzeniem sygnału przez krzywe kanałów modułu _sigmoidy_. Ważną konsekwencją jest to, że teraz nawet najjaśniejsze i najczystsze sygnały wejściowe są płynnie degradowane do achromatycznego w górnym zakresie. Pozwala to uniknąć posteryzacji i płaskich plam, które często można zobaczyć na przykład w przypadku niebieskich świateł LED.\n"
+": Tłumi (zmniejsza) [czystość](../../special-topics/color-pipeline/color-"
+"dimensions/#purity) czerwonych, zielonych lub niebieskich kolorów "
+"podstawowych przed przetworzeniem sygnału przez krzywe kanałów modułu "
+"_sigmoidy_. Ważną konsekwencją jest to, że teraz nawet najjaśniejsze i "
+"najczystsze sygnały wejściowe są płynnie degradowane do achromatycznego w "
+"górnym zakresie. Pozwala to uniknąć posteryzacji i płaskich plam, które "
+"często można zobaczyć na przykład w przypadku niebieskich świateł LED.\n"
 
 #. type: Plain text
 #: content/module-reference/processing-modules/sigmoid.md
@@ -42578,7 +43147,8 @@ msgid ""
 ": If the _lens model_ is set to \"specific\", set the camera crop factor. You will normally need to set this value manually.\n"
 msgstr ""
 "mnożnik ogniskowej\n"
-": Jeśli model obiektywu jest ustawiony na „specyficzny”, możesz ustawić mnożnik ogniskowej. Zwykle będziesz musiał ustawić tę wartość ręcznie.\n"
+": Jeśli _model obiektywu_ jest ustawiony na „specyficzny”, możesz ustawić "
+"mnożnik ogniskowej. Zwykle będziesz musiał ustawić tę wartość ręcznie.\n"
 
 #. type: Plain text
 #: content/module-reference/processing-modules/rotate-perspective.md
@@ -43565,15 +44135,15 @@ msgstr ""
 #. type: Plain text
 #: content/module-reference/processing-modules/retouch.md
 #, no-wrap
-#| msgid ""
-#| "fill color\n"
-#| ": If a _fill mode_ of \"color\" has been chosen, select the color to fill the shape with. You can click to select or enter a custom rgb value or use the color picker to take a sample from the image.\n"
 msgid ""
 "fill color\n"
 ": If a _fill mode_ of \"color\" has been chosen, select the color to fill the shape with. You can click to select or enter a custom rgb value or use the [picker](../../darkroom/processing-modules/module-controls.md#pickers) to take a sample from the image.\n"
 msgstr ""
 "kolor wypełniania\n"
-": Jeśli jako _tryb wypełniania_ wybrano „kolor”, wybierz kolor wypełnienia kształtu. Kliknij, aby wybrać kolor lub wpisać własną wartość RGB, albo użyj [próbnika](../../darkroom/processing-modules/module-controls.md#pickers), aby pobrać próbkę z obrazu.\n"
+": Jeśli jako _tryb wypełniania_ wybrano „kolor”, wybierz kolor wypełnienia "
+"kształtu. Kliknij, aby wybrać kolor lub wpisać własną wartość rgb, albo użyj "
+"[próbnika](../../darkroom/processing-modules/module-controls.md#pickers), "
+"aby pobrać próbkę z obrazu.\n"
 
 #. type: Plain text
 #: content/module-reference/processing-modules/retouch.md
@@ -45323,7 +45893,7 @@ msgstr ""
 #: content/module-reference/processing-modules/liquify.md
 #, no-wrap
 msgid ": ![linear](./liquify/liquify_ex1.png#w33)\n"
-msgstr ": ![linear](./liquify/liquify_ex1.png#w33)\n"
+msgstr ": ![liniowy](./liquify/liquify_ex1.png#w33)\n"
 
 #. type: Plain text
 #: content/module-reference/processing-modules/liquify.md
@@ -45339,7 +45909,7 @@ msgstr ""
 #: content/module-reference/processing-modules/liquify.md
 #, no-wrap
 msgid ": ![radial growing](./liquify/liquify_ex4.png#w33)\n"
-msgstr ": ![radial growing](./liquify/liquify_ex4.png#w33)\n"
+msgstr ": ![rozszerzanie promieniowe](./liquify/liquify_ex4.png#w33)\n"
 
 #. type: Plain text
 #: content/module-reference/processing-modules/liquify.md
@@ -45355,7 +45925,7 @@ msgstr ""
 #: content/module-reference/processing-modules/liquify.md
 #, no-wrap
 msgid ": ![radial shrinking](./liquify/liquify_ex3.png#w33)\n"
-msgstr ": ![radial shrinking](./liquify/liquify_ex3.png#w33)\n"
+msgstr ": ![zmniejszanie promieniowe](./liquify/liquify_ex3.png#w33)\n"
 
 #. type: Title ##
 #: content/module-reference/processing-modules/liquify.md
@@ -45377,7 +45947,7 @@ msgstr ""
 #: content/module-reference/processing-modules/liquify.md
 #, no-wrap
 msgid ": ![default](./liquify/liquify_ex1.png#w33)\n"
-msgstr ": ![default](./liquify/liquify_ex1.png#w33)\n"
+msgstr ": ![domyślnie](./liquify/liquify_ex1.png#w33)\n"
 
 #. type: Plain text
 #: content/module-reference/processing-modules/liquify.md
@@ -45393,7 +45963,7 @@ msgstr ""
 #: content/module-reference/processing-modules/liquify.md
 #, no-wrap
 msgid ": ![feathered](./liquify/liquify_ex2.png#w33)\n"
-msgstr ": ![feathered](./liquify/liquify_ex2.png#w33)\n"
+msgstr ": ![rozmyte](./liquify/liquify_ex2.png#w33)\n"
 
 #. type: Title ##
 #: content/module-reference/processing-modules/liquify.md
@@ -45806,7 +46376,7 @@ msgstr "Ilekroć ten moduł posiada fokus, zostanie wyświetlony cały nieprzyci
 #: content/module-reference/processing-modules/crop.md
 #, no-wrap
 msgid "![screen controls](./crop/screen-controls.png#w75)\n"
-msgstr "![screen controls](./crop/screen-controls.png#w75)\n"
+msgstr "![kontrolki ekranowe](./crop/screen-controls.png#w75)\n"
 
 #. type: Plain text
 #: content/module-reference/processing-modules/crop.md
@@ -46514,7 +47084,15 @@ msgstr "Podejście _laplasjana z prowadzeniem_ zostało zaprojektowane specjalni
 #: content/module-reference/processing-modules/highlight-reconstruction.md
 #, no-wrap
 msgid "[_Filmic's highlight reconstruction_](./filmic-rgb.md#reconstruct) uses a simpler color propagation algorithm coupled with a desaturation option that can favor an _achromatic_ reconstruction. Not only does it _know_ about color (because it comes after the full color profiling and chromatic adaptation) but it also uses a simplified and faster version of the algorithm used by the _guided laplacians_ approach. Namely, this variant will not try as hard to restore details and will favor a smooth blur instead.\n"
-msgstr "[_Ratowanie prześwietleń modułu filmowego_](./filmic-rgb.md#rekonstrukcja) wykorzystuje prostszy algorytm propagacji kolorów w połączeniu z opcją desaturacji, która może sprzyjać rekonstrukcji _achromatycznej_. Nie tylko _wie_ o kolorze (ponieważ następuje po pełnym profilowaniu kolorów i adaptacji chromatycznej), ale także wykorzystuje uproszczoną i szybszą wersję algorytmu stosowanego w podejściu _laplasjana z prowadzeniem_. Ten wariant nie będzie tak bardzo starał się przywrócić szczegółów, a zamiast tego będzie preferował płynne rozmycie.\n"
+msgstr ""
+"[_Ratowanie prześwietleń modułu filmowego_](./filmic-rgb.md#reconstruct) "
+"wykorzystuje prostszy algorytm propagacji kolorów w połączeniu z opcją "
+"desaturacji, która może sprzyjać rekonstrukcji _achromatycznej_. Nie tylko "
+"_wie_ o kolorze (ponieważ następuje po pełnym profilowaniu kolorów i "
+"adaptacji chromatycznej), ale także wykorzystuje uproszczoną i szybszą "
+"wersję algorytmu stosowanego w podejściu _laplasjana z prowadzeniem_. Ten "
+"wariant nie będzie tak bardzo starał się przywrócić szczegółów, a zamiast "
+"tego będzie preferował płynne rozmycie.\n"
 
 #. type: Plain text
 #: content/module-reference/processing-modules/highlight-reconstruction.md
@@ -46526,7 +47104,9 @@ msgstr "Rekonstrukcja filmowa jest wystarczająco dobra w przypadku bardzo duży
 #: content/module-reference/processing-modules/highlight-reconstruction.md
 #, no-wrap
 msgid "All in all, you are advised to use the _guided laplacians_ highlight reconstruction mode to:\n"
-msgstr "Podsumowując, z trybu laplasjana z prowadzeniem zalecamy korzystać, jeśli potrzebujesz:\n"
+msgstr ""
+"Podsumowując, z trybu _laplasjana z prowadzeniem_ odzyskiwania prześwietleń "
+"zalecamy korzystać, jeśli potrzebujesz:\n"
 
 #. type: Bullet: '1. '
 #: content/module-reference/processing-modules/highlight-reconstruction.md
@@ -47119,13 +47699,28 @@ msgstr "profilowanie serii"
 #: content/guides-tutorials/batch-editing.md
 #, no-wrap
 msgid "You will first need to extract a [color calibration profile](../module-reference/processing-modules/color-calibration.md#extracting-settings-using-a-color-checker) from the image(s) of your color checker. This profile can then be applied to all images shot under the same lighting conditions with the same camera by copying and pasting the [development history stack](../module-reference/utility-modules/lighttable/history-stack.md) in the lighttable view. This step needs to be repeated for each camera and lighting setup.\n"
-msgstr "Najpierw musisz wyodrębnić [profil kalibracji kolorów](../module-reference/processing-modules/color-calibration.md#wydobywanie-ustawie%c5%84-z-pomoc%c4%85-pr%c3%b3bnika-koloru) z obrazów próbnika kolorów. Profil ten można następnie zastosować do wszystkich zdjęć zrobionych tym samym aparatem w tych samych warunkach oświetleniowych, kopiując i wklejając [stos historii wywołania](../module-reference/utility-modules/lighttable/history-stack.md) w widoku stołu podświetlanego. Ten krok należy powtórzyć dla każdego aparatu i konfiguracji oświetlenia.\n"
+msgstr ""
+"Najpierw musisz wyodrębnić [profil kalibracji kolorów](../module-reference/"
+"processing-modules/color-calibration.md#extracting-settings-using-a-color-"
+"checker) z obrazów próbnika kolorów. Profil ten można następnie zastosować "
+"do wszystkich zdjęć zrobionych tym samym aparatem w tych samych warunkach "
+"oświetleniowych, kopiując i wklejając [stos historii wywołania](../module-"
+"reference/utility-modules/lighttable/history-stack.md) w widoku stołu "
+"podświetlanego. Ten krok należy powtórzyć dla każdego aparatu i konfiguracji "
+"oświetlenia.\n"
 
 #. type: Plain text
 #: content/guides-tutorials/batch-editing.md
 #, no-wrap
 msgid "**Note**: this process only works with the [_modern chromatic adaptation_](../preferences-settings/processing.md#image-processing) workflow, which assumes hard-setting the [_white balance_](../module-reference/processing-modules/white-balance.md) to a D65 (_camera reference_) illuminant. See the documentation in the [_color calibration_](../module-reference/processing-modules/color-calibration.md#white-balance-in-the-chromatic-adaptation-transformation-cat-tab) module for more information.\n"
-msgstr "**Uwaga**: ten proces działa tylko w przypadku przepływu [_nowoczesnej adaptacji chromatycznej_](../preferences-settings/processing.md#przetwarzanie-obazu), który zakłada trwałe ustawienie [_balansu bieli_](../module-reference/processing-modules/white-balance.md) na źródło światła D65 (_jak z aparatu_). Więcej informacji znajdziesz w dokumentacji modułu [_kalibracji koloru_](../module-reference/processing-modules/color-calibration.md#white-balance-in-the-chromatic-adaptation-transformation-cat-tab).\n"
+msgstr ""
+"**Uwaga**: ten proces działa tylko w przypadku przepływu [_nowoczesnej "
+"adaptacji chromatycznej_](../preferences-settings/processing.md#image-"
+"processing), który zakłada trwałe ustawienie [_balansu bieli_](../module-"
+"reference/processing-modules/white-balance.md) na źródło światła D65 (_jak z "
+"aparatu_). Więcej informacji znajdziesz w dokumentacji modułu [_kalibracji "
+"koloru_](../module-reference/processing-modules/color-calibration.md#white-"
+"balance-in-the-chromatic-adaptation-transformation-cat-tab).\n"
 
 #. type: Title ###
 #: content/guides-tutorials/batch-editing.md
@@ -47143,7 +47738,10 @@ msgstr "Wybierz zdjęcie referencyjne, wykonane w warunkach oświetleniowych naj
 #: content/guides-tutorials/batch-editing.md
 #, no-wrap
 msgid "Next, proceed with the [_filmic rgb_](../module-reference/processing-modules/filmic-rgb.md#scene) white and black relative exposures, as well as the contrast setting. Finish with the secondary color-grading.\n"
-msgstr "Następnie przejdź do ustawień [_krzywej filmowej rgb_](../module-reference/processing-modules/filmic-rgb.md#scena): względnej ekspozycji bieli i czerni oraz kontrastu. Zakończ wtórną koloryzacją.\n"
+msgstr ""
+"Następnie przejdź do ustawień [_krzywej filmowej rgb_](../module-reference/"
+"processing-modules/filmic-rgb.md#scene): względnej ekspozycji bieli i czerni "
+"oraz kontrastu. Zakończ wtórną koloryzacją.\n"
 
 #. type: Plain text
 #: content/guides-tutorials/batch-editing.md
@@ -47185,7 +47783,10 @@ msgstr "Jeśli warunki oświetleniowe uległy pewnym zmianom, każdy obraz będz
 #: content/guides-tutorials/batch-editing.md
 #, no-wrap
 msgid "First, homogenize the exposure using your control sample and the [_area exposure mapping_](../module-reference/processing-modules/exposure.md#area-exposure-mapping) tool.\n"
-msgstr "Najpierw zunifkuj ekspozycję, korzystając z próbki kontrolnej i narzędzia [_miejscowego mapowania ekspozycji_](../module-reference/processing-modules/exposure.md#miejscowe-mapowanie-ekspozycji).\n"
+msgstr ""
+"Najpierw zunifkuj ekspozycję, korzystając z próbki kontrolnej i narzędzia "
+"[_miejscowego mapowania ekspozycji_](../module-reference/processing-modules/"
+"exposure.md#area-exposure-mapping).\n"
 
 #. type: Plain text
 #: content/guides-tutorials/batch-editing.md
@@ -47198,7 +47799,11 @@ msgstr "Następnie w razie potrzeby dostosuj względną ekspozycję bieli w modu
 #: content/guides-tutorials/batch-editing.md
 #, no-wrap
 msgid "Finally, homogenize the chromatic adaptation, using your control sample and the [_color calibration area mapping_](../module-reference/processing-modules/color-calibration.md#area-color-mapping) tool.\n"
-msgstr "Na koniec zunifikuj adaptację chromatyczną, używając próbki kontrolnej i narzędzia miejscowego mapowania kolorów w module [_kalibracji koloru_](../module-reference/processing-modules/color-calibration.md#miejscowe-mapowanie-kolor%c3%b3w).\n"
+msgstr ""
+"Na koniec zunifikuj adaptację chromatyczną, używając próbki kontrolnej i "
+"narzędzia miejscowego mapowania kolorów w module [_kalibracji koloru_](../"
+"module-reference/processing-modules/color-calibration.md#area-color-mapping)"
+".\n"
 
 #. type: Plain text
 #: content/guides-tutorials/batch-editing.md
@@ -47511,9 +48116,8 @@ msgstr "Stale aktualizowana lista najnowszych zasobów darktable:\n"
 #. type: Bullet: '- '
 #: content/guides-tutorials/other-resources.md
 #, no-wrap
-#| msgid "[darktable.org](https://darktable.org/)\n"
 msgid "[planet darktable](https://planet.darktable.org/)\n"
-msgstr "[planet darktable](https://planet.darktable.org/)\n"
+msgstr "[planeta darktable](https://planet.darktable.org/)\n"
 
 #. type: Yaml Front Matter Hash Value: title
 #: content/slideshow/_index.md
@@ -47820,10 +48424,16 @@ msgid ""
 "4. Upon deployment of the docs, language-specific .md-files are generated using `generate-translations.sh` which hugo then renders to .html files and the EPUB and PDF variants. \n"
 msgstr ""
 "W skrócie: \n"
-"1. Dokumentacja jest utrzymywana głównie w języku angielskim w plikach `.md`, znajdujących się w katalogu `content/*.md`. \n"
-"2. Na ich podstawie tworzony jest plik POT (`po/content.pot`), zawierający wszystkie ciągi znaków możliwe do przetłumaczenia. \n"
-"3. Platforma Weblate zarządza poszczególnymi plikami PO dla każdego języka (`po/content.{lang}.po`), które zawierają już przetłumaczone treści. \n"
-"4. Podczas publikacji dokumentacji, za pomocą skryptu `generate-translations.sh` generowane są pliki `.md` dla poszczególnych języków; następnie narzędzie Hugo przekształca je w pliki `.html` oraz wersje w formatach EPUB i PDF. \n"
+"1. Dokumentacja jest utrzymywana głównie w języku angielskim w plikach "
+"`.md`, znajdujących się w katalogu `content/*.md`. \n"
+"2. Na ich podstawie tworzony jest plik POT (`po/content.pot`), zawierający "
+"wszystkie ciągi znaków *możliwe do przetłumaczenia*. \n"
+"3. Platforma Weblate zarządza poszczególnymi plikami PO dla każdego języka "
+"(`po/content.{lang}.po`), które zawierają już przetłumaczone treści. \n"
+"4. Podczas publikacji dokumentacji, za pomocą skryptu `generate-"
+"translations.sh` generowane są pliki `.md` dla poszczególnych języków; "
+"następnie narzędzie Hugo przekształca je w pliki `.html` oraz wersje w "
+"formatach EPUB i PDF. \n"
 
 #. type: Title ##
 #: content/contributing/translations-setup.md
@@ -47985,7 +48595,12 @@ msgstr "Tłumaczenie napisów motywów dla witryny, EPUB oraz łańcuchów PDF"
 #: content/contributing/translations-setup.md
 #, no-wrap
 msgid "There are three themes for the darktable documentation: one for the HTML website, one for EPUB, and one for the PDF. Each has a small set of UI strings (e.g. \"Table of Contents\", \"Copyright\", \"Search\") that must be translated manually — these strings are **not** managed by Weblate.\n"
-msgstr "Istnieją trzy motywy dokumentacji darktable: jeden dla strony HTML, jeden dla EPUB i jeden dla pliku PDF. Każdy z nich posiada zestaw kilku łańcuchów znakowych interfejsu (np. \"Spis treści\", \"Copyright\", \"Wyszukiwanie\"), które muszą być przetłumaczone ręcznie — te ciągi znaków nie są objęte systemem Weblate.\n"
+msgstr ""
+"Istnieją trzy motywy dokumentacji darktable: jeden dla strony HTML, jeden "
+"dla EPUB i jeden dla pliku PDF. Każdy z nich posiada zestaw kilku łańcuchów "
+"znakowych interfejsu (np. \"Spis treści\", \"Copyright\", \"Wyszukiwanie\"), "
+"które muszą być przetłumaczone ręcznie — te ciągi znaków **nie są** objęte "
+"systemem Weblate.\n"
 
 #. type: Bullet: '1. '
 #: content/contributing/translations-setup.md
