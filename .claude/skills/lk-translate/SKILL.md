@@ -23,16 +23,24 @@ Katalog roboczy przebiegu: `W=.claude/skills/lk-translate/.work/$(date +%Y%m%d-%
    fragmenty kodu w backtickach (bez tłumaczenia ich zawartości), adresy URL, tabulatory, twarde spacje
    i inne znaki niedrukowane. **Bez żadnych wyjątków, także dla cudzysłowów:** “…” zostaje “…”, `"` zostaje `"`.
    Nie zamieniaj ich na polskie „…”, nawet jeśli tak jest w części istniejących tłumaczeń.
-4. **NAKAZ: opcje programu dokładnie w brzmieniu z polskiego tłumaczenia darktable.** Każdy fragment tekstu
+4. **NAKAZ: opcje programu w brzmieniu z polskiego tłumaczenia darktable.** Każdy fragment tekstu
    (podstring), który jest nazwą elementu interfejsu (pozycja menu, opcja konfiguracyjna, ustawienie w preferencjach,
-   moduł, suwak, przycisk, lista rozwijana, wartość do wyboru, zakładka, widok), musi być skopiowany **dosłownie**
-   z darktable `po/pl.po`: ta sama forma, szyk, wielkość liter i interpunkcja. Nie wolno go odmieniać, skracać,
-   „poprawiać” stylistycznie, zastępować synonimem ani brać z poziomów 2 i 3, jeśli istnieje na poziomie 1.
-   Jeśli składnia polskiego zdania nie pozwala wstawić etykiety bez odmiany, przebuduj zdanie
-   (np. „w opcji X…”, „w module X…”, „ustaw X na Y”; bez dodawania cudzysłowów, których nie ma w oryginale) zamiast zmieniać etykietę. Jeśli tłumaczenie GUI wydaje się błędne,
-   i tak je zastosuj, a uwagę zapisz w `new_terms[].note`. Jeśli elementu nie ma w darktable `pl.po`, zgłoś go w `new_terms`.
-   `potool check` i `apply` egzekwują to automatycznie dla nazw w listach definicji (`nazwa\n: opis`) i dla tytułów.
-   Etykiety w zwykłym tekście sprawdzasz sam poleceniem `lookup`.
+   moduł, suwak, przycisk, lista rozwijana, wartość do wyboru, zakładka, widok), musi pochodzić z darktable `po/pl.po`:
+   te same słowa, w tym samym szyku. Nie wolno go skracać, „poprawiać” stylistycznie, zastępować synonimem
+   ani brać z poziomów 2 i 3, jeśli istnieje na poziomie 1.
+   - **Brzmienie dosłowne** (ta sama forma, wielkość liter i interpunkcja), gdy etykieta stoi samodzielnie:
+     nazwa w liście definicji (`nazwa\n: opis`), tytuł lub nagłówek, tekst w cudzysłowie lub backtickach,
+     ścieżka menu, wartość do wyboru wymieniona jako taka.
+   - **Odmiana dozwolona** w zwykłym zdaniu, jeśli wymaga jej polska składnia, ale tylko taka, jaką stosuje samo GUI:
+     odmieniasz wyrazy etykiety (przypadek, liczba), bez zmiany słów i szyku. Wzorem są odmienione użycia
+     w krótkich trafieniach `lookup` na poziomie 1, np. GUI ma „ciemnia” i „włącz gesty touchpada w ciemni”, więc piszesz
+     „w ciemni”, a nie „w widoku ciemnia”. Jeśli GUI nie zawiera odmienionej formy danej etykiety, odmień ją
+     zgodnie z gramatyką albo przebuduj zdanie (np. „w module X…”, „ustaw X na Y”; bez dodawania cudzysłowów,
+     których nie ma w oryginale), jeśli odmiana byłaby niejednoznaczna lub zniekształcałaby nazwę.
+   - Jeśli tłumaczenie GUI wydaje się błędne, i tak je zastosuj, a uwagę zapisz w `new_terms[].note`.
+     Jeśli elementu nie ma w darktable `pl.po`, zgłoś go w `new_terms`.
+   - `potool check` i `apply` egzekwują brzmienie dosłowne automatycznie dla nazw w listach definicji i dla tytułów.
+     Etykiety w zwykłym tekście sprawdzasz sam poleceniem `lookup`.
 5. **Nie twórz PR-ów i nie wypychaj do `origin` ani `lkarcz`.** Jedyny push to `local` (lokalny Weblate) w kroku 5.
    Do hosted Weblate plik wgrywa człowiek.
 
@@ -42,7 +50,7 @@ Dla każdego terminu technicznego lub fotograficznego (nazwy modułów, suwaków
 „ekspozycja”, „zakres dynamiczny”, „profil monitora”) obowiązuje pierwsze trafienie w tej kolejności:
 
 1. **darktable `po/pl.po`** (tłumaczenie interfejsu, https://github.com/darktable-org/darktable/blob/master/po/pl.po).
-   Dla opcji programu obowiązuje NAKAZ z zasady 4: brzmienie dosłowne.
+   Dla opcji programu obowiązuje NAKAZ z zasady 4: słowa z GUI, odmiana tylko taka jak w GUI.
 2. **bieżący `po/content.pl.po`**: jak termin przetłumaczono już w dokumentacji (tylko wpisy przetłumaczone, bez fuzzy).
 3. **dtdocs `po/`** (https://github.com/darktable-org/dtdocs/tree/master/po): upstreamowy `content.pl.po` z `origin/master`.
    Pliki innych języków (`--langs de,fr`) są tylko podpowiedzią, np. czy termin zostaje po angielsku. Nie rozstrzygają.

@@ -36,12 +36,17 @@ hierarchię, a rozbieżność opisz w `new_terms[].note`.
 ## NAKAZ: opcje programu w brzmieniu z polskiego tłumaczenia darktable
 
 Każdy podstring będący nazwą elementu interfejsu darktable (pozycja menu, opcja konfiguracyjna, ustawienie
-w preferencjach, moduł, suwak, przycisk, lista rozwijana, wartość do wyboru, zakładka, widok) **musisz** wstawić
-dosłownie tak, jak brzmi msgstr w darktable `po/pl.po` (poziom 1 w `lookup`): ta sama forma, szyk, wielkość liter
-i interpunkcja (pomija się tylko mnemoniki `_` i końcowe `:` lub `…`).
-- Nie odmieniaj, nie skracaj, nie wygładzaj stylistycznie, nie używaj synonimów ani wersji z poziomów 2 i 3.
-- Jeśli etykieta nie pasuje gramatycznie do zdania, przebuduj zdanie wokół niej („w opcji X”, „w module X”, „ustaw X na Y”; nie dodawaj cudzysłowów, których nie ma w oryginale)
-  zamiast zmieniać etykietę.
+w preferencjach, moduł, suwak, przycisk, lista rozwijana, wartość do wyboru, zakładka, widok) **musisz** wziąć
+z msgstr w darktable `po/pl.po` (poziom 1 w `lookup`): te same słowa, w tym samym szyku.
+- **Dosłownie** (ta sama forma, wielkość liter i interpunkcja; pomija się tylko mnemoniki `_` i końcowe `:` lub `…`),
+  gdy etykieta stoi samodzielnie: nazwa w liście definicji, tytuł lub nagłówek, tekst w cudzysłowie lub backtickach,
+  ścieżka menu, wartość do wyboru wymieniona jako taka.
+- **W zwykłym zdaniu wolno odmienić etykietę**, jeśli wymaga tego polska składnia, ale tylko tak, jak robi to samo GUI:
+  zmieniasz końcówki (przypadek, liczbę), nie słowa ani szyk. Wzorem są odmienione formy w krótkich trafieniach
+  poziomu 1, np. GUI: „ciemnia”, „włącz gesty touchpada w ciemni”, więc piszesz „w ciemni”, a nie „w widoku ciemnia”.
+  Gdy GUI nie zawiera odmienionej formy, odmień zgodnie z gramatyką albo przebuduj zdanie („w module X”, „ustaw X na Y”;
+  nie dodawaj cudzysłowów, których nie ma w oryginale), jeśli odmiana byłaby niejednoznaczna lub zniekształcałaby nazwę.
+- Nie skracaj, nie wygładzaj stylistycznie, nie używaj synonimów ani wersji z poziomów 2 i 3.
 - Jeśli tłumaczenie GUI wydaje się błędne, i tak go użyj, a uwagę wpisz do `new_terms[].note`.
 - Jeśli elementu nie ma w darktable `pl.po`, przetłumacz go i zgłoś w `new_terms`.
 
