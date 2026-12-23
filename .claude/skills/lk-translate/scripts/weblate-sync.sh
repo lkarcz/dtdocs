@@ -67,7 +67,7 @@ post)
     echo "== push do local/$BRANCH"
     g push local "$BRANCH"
     echo "== Weblate: pobieranie zmian (updategit)"
-    docker exec "$CONTAINER" weblate updategit "$COMP"
+    docker exec "$CONTAINER" weblate updategit --foreground "$COMP"   # domyślnie działa w tle
     L="$(g rev-parse HEAD)"
     docker exec "$CONTAINER" git -C "$VCS" merge-base --is-ancestor "$L" HEAD \
         || die "repozytorium Weblate nie zawiera commita $L; w Weblate: Repozytorium → Pobierz"
