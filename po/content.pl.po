@@ -2825,9 +2825,6 @@ msgstr ""
 #. type: Plain text
 #: content/preferences-settings/miscellaneous.md
 #, fuzzy, no-wrap
-#| msgid ""
-#| "method to use for getting the display profile\n"
-#| ": This option allows the user to force darktable to use a specific method to obtain the current display profile for [color management](../special-topics/color-management/_index.md). In the default setting “all”, darktable will choose to query the X display server's xatom or the colord system service. You can set this option to “xatom” or “colord” to enforce a specific method if the two methods give different results. You can run the [darktable-cmstest](../special-topics/program-invocation/darktable-cmstest.md) binary to examine your color management subsystem.\n"
 msgid ""
 "method to use for getting the display profile\n"
 ": Choose how darktable obtains the display profile on Linux. This option only matters where darktable converts images to the display profile itself: on Linux with X11, and on Linux with a Wayland compositor that does not support color management (see [display profile](../special-topics/color-management/display-profile.md)).\n"
@@ -2835,26 +2832,35 @@ msgid ""
 ": This option has no effect on Windows, where darktable takes the profile that Windows assigns to the monitor, and on macOS, where the system converts the colors itself.\n"
 msgstr ""
 "sposób pobierania profilu monitora\n"
-": Ta opcja pozwala użytkownikowi zmusić darktable do użycia określonej metody w celu uzyskania bieżącego profilu wyświetlania dla [zarządzania kolorami](../special-topics/color-management/_index.md). Przy domyślnym ustawieniu „wszystkie”, darktable wybierze zapytanie o xatom serwera wyświetlania X lub usługę systemu kolorów. Możesz ustawić tę opcję na „xatom” lub „colord”, aby wymusić określoną metodę, jeśli obie metody dają różne wyniki. Możesz uruchomić plik binarny [darktable-cmstest](../special-topics/program-invocation/darktable-cmstest.md), aby sprawdzić podsystem zarządzania kolorami.\n"
+": Wybierz, w jaki sposób darktable pobiera profil monitora w systemie Linux. Ta opcja ma znaczenie tylko tam, gdzie darktable samodzielnie konwertuje obrazy do profilu monitora: w systemie Linux z X11 oraz w systemie Linux z kompozytorem Wayland, który nie obsługuje zarządzania kolorem (zobacz [profil monitora](../special-topics/color-management/display-profile.md)).\n"
+": Przy domyślnym ustawieniu “wszystkie” darktable odpytuje zarówno xatom serwera wyświetlania X, jak i usługę systemową colord. Ustaw tę opcję na “xatom” lub “colord”, aby wymusić jedną metodę, jeśli obie dają różne wyniki. W przypadku Wayland profil dostarcza wyłącznie colord. Możesz uruchomić plik binarny [darktable-cmstest](../special-topics/program-invocation/darktable-cmstest.md) (tylko X11), aby sprawdzić podsystem zarządzania kolorem.\n"
+": Ta opcja nie działa w systemie Windows, gdzie darktable używa profilu, który Windows przypisuje do monitora, ani w systemie macOS, gdzie system sam konwertuje kolory.\n"
 
 #. type: Plain text
 #: content/preferences-settings/miscellaneous.md
-#, no-wrap
+#, fuzzy, no-wrap
 msgid ""
 "convert to the display profile in darktable\n"
 ": On Linux with a Wayland compositor that supports color management, and on macOS, darktable passes its images to the color management of the system, which allows it to show them in wide gamut and HDR. Enable this option to convert images to the display profile in darktable instead. Use it only as a workaround for compositor or driver bugs (default off).\n"
 ": On Linux with X11, and on Windows, darktable always converts images itself, and this option has no effect.\n"
 msgstr ""
+"konwertuj do profilu wyświetlacza w darktable\n"
+": W systemie Linux z kompozytorem Wayland, który obsługuje zarządzanie kolorem, oraz w systemie macOS darktable przekazuje obrazy do systemowego zarządzania kolorem, co pozwala wyświetlać je z szerokim gamutem i w HDR. Włącz tę opcję, aby zamiast tego konwertować obrazy do profilu monitora w darktable. Używaj jej tylko jako obejścia błędów kompozytora lub sterownika (domyślnie wyłączona).\n"
+": W systemie Linux z X11 oraz w systemie Windows darktable zawsze sam konwertuje obrazy i ta opcja nie działa.\n"
 
 #. type: Plain text
 #: content/preferences-settings/miscellaneous.md
-#, no-wrap
+#, fuzzy, no-wrap
 msgid ""
 "display profile file\n"
 ": Set the absolute path of an ICC profile that darktable uses as the display profile for the main window and the second darkroom window, instead of the profile it gets from the system. Use this option if the system does not provide the right profile for your monitor. If the field is empty, or the file is not a readable RGB profile, darktable uses the profile from the system and shows a message.\n"
 ": This option only has an effect where darktable converts images to the display profile itself: on Linux with X11, on Linux with a Wayland compositor that does not support color management, and on Windows (see [display profile](../special-topics/color-management/display-profile.md)).\n"
 ": Do not use this option on Windows with automatic color management or HDR turned on, or on macOS together with _convert to the display profile in darktable_. There, the system converts darktable's output again, so the colors are converted twice and shown incorrectly.\n"
 msgstr ""
+"wyświetl plik profilu\n"
+": Ustaw bezwzględną ścieżkę do profilu ICC, którego darktable używa jako profilu monitora dla okna głównego i drugiego okna ciemni zamiast profilu pobranego z systemu. Użyj tej opcji, jeśli system nie dostarcza właściwego profilu dla twojego monitora. Jeśli pole jest puste albo plik nie jest czytelnym profilem RGB, darktable używa profilu z systemu i wyświetla komunikat.\n"
+": Ta opcja działa tylko tam, gdzie darktable samodzielnie konwertuje obrazy do profilu monitora: w systemie Linux z X11, w systemie Linux z kompozytorem Wayland, który nie obsługuje zarządzania kolorem, oraz w systemie Windows (zobacz [profil monitora](../special-topics/color-management/display-profile.md)).\n"
+": Nie używaj tej opcji w systemie Windows z włączonym automatycznym zarządzaniem kolorem lub HDR ani w systemie macOS razem z opcją _konwertuj do profilu wyświetlacza w darktable_. W takich przypadkach system ponownie konwertuje obraz wyjściowy darktable, więc kolory są konwertowane dwukrotnie i wyświetlane nieprawidłowo.\n"
 
 #. type: Plain text
 #: content/preferences-settings/miscellaneous.md
@@ -7087,33 +7093,33 @@ msgstr ""
 
 #. type: Title #
 #: content/module-reference/processing-modules/demosaic.md
-#, no-wrap
+#, fuzzy, no-wrap
 msgid "DNG GainMap"
-msgstr ""
+msgstr "DNG GainMap"
 
 #. type: Plain text
 #: content/module-reference/processing-modules/demosaic.md
-#, no-wrap
+#, fuzzy, no-wrap
 msgid "Some DNG files contain a GainMap in their `OpcodeList3` tag. This is a correction for lens shading and color shading that the camera recorded but did not apply to the raw data -- DJI drones, for example, write such a map. Without the correction, these images show darkened corners and a color cast that the camera's own JPEG does not have.\n"
-msgstr ""
+msgstr "Niektóre pliki DNG zawierają GainMap w znaczniku `OpcodeList3`. Jest to korekta zacienienia obiektywu i zacienienia barwnego, którą aparat zapisał, ale nie zastosował do danych raw -- taką mapę zapisują na przykład drony DJI. Bez tej korekty obrazy mają ciemniejsze rogi i zafarb, których nie ma w pliku JPEG z aparatu.\n"
 
 #. type: Plain text
 #: content/module-reference/processing-modules/demosaic.md
-#, no-wrap
+#, fuzzy, no-wrap
 msgid "If a file contains a supported GainMap, the demosaic module applies it automatically, directly after demosaicing. There is no control for this correction. Capture sharpening and dual demosaicing are performed before the correction. The detail mask is calculated afterwards, so the _details threshold_ refinement of drawn and parametric masks in later modules works on the corrected data. GainMaps with an unsupported layout are ignored; start darktable with `-d imageio` to see why a map was rejected.\n"
-msgstr ""
+msgstr "Jeśli plik zawiera obsługiwaną GainMap, moduł demozaikowanie stosuje ją automatycznie, bezpośrednio po demozaikowaniu. Ta korekta nie ma żadnej kontrolki. Wyostrzanie wstępne i podwójne demozaikowanie są wykonywane przed korektą. Maska detalu jest obliczana później, więc doprecyzowanie _próg szczegółów_ masek wektorowych i parametrycznych w kolejnych modułach działa na skorygowanych danych. Mapy GainMap o nieobsługiwanym układzie są pomijane; uruchom darktable z opcją `-d imageio`, aby zobaczyć, dlaczego mapa została odrzucona.\n"
 
 #. type: Plain text
 #: content/module-reference/processing-modules/demosaic.md
-#, no-wrap
+#, fuzzy, no-wrap
 msgid "Images processed with a darktable version earlier than 5.8 are left without the correction, so that they render as before. Since there is no control for the correction, the only way to apply it to such an image is to reset the demosaic module or discard the history stack. Note that resetting the module also resets all other demosaic settings, such as the demosaicing method and capture sharpening.\n"
-msgstr ""
+msgstr "Obrazy przetworzone w wersji darktable wcześniejszej niż 5.8 pozostają bez korekty, aby wyglądały tak jak dotychczas. Ponieważ korekta nie ma żadnej kontrolki, jedynym sposobem zastosowania jej do takiego obrazu jest zresetowanie modułu demozaikowanie lub porzucenie historii. Pamiętaj, że zresetowanie modułu przywraca również wszystkie inne ustawienia demozaikowania, takie jak metoda demozaikowania i wyostrzanie wstępne.\n"
 
 #. type: Plain text
 #: content/module-reference/processing-modules/demosaic.md
-#, no-wrap
+#, fuzzy, no-wrap
 msgid "Linear DNG files are not demosaiced, so the demosaic module does not correct them. If such a file also contains a GainMap in its `OpcodeList2` tag, the _flat field correction_ setting of the [_raw black/white point_](./raw-black-white-point.md) module applies both maps.\n"
-msgstr ""
+msgstr "Liniowe pliki DNG nie są demozaikowane, więc moduł demozaikowanie ich nie koryguje. Jeśli taki plik zawiera również GainMap w znaczniku `OpcodeList2`, ustawienie _korekta płaskich obszarów_ modułu [_punkt czerni/bieli raw_](./raw-black-white-point.md) stosuje obie mapy.\n"
 
 #. type: Title #
 #: content/module-reference/processing-modules/demosaic.md
@@ -7165,9 +7171,9 @@ msgstr "dla matryc Bayera i X-Trans dostępne będzie również podwójne demoza
 
 #. type: Bullet: '1. '
 #: content/module-reference/processing-modules/demosaic.md
-#, no-wrap
+#, fuzzy, no-wrap
 msgid "Presets, styles and history stacks created with a darktable version earlier than 5.8 switch the [DNG GainMap](#dng-gainmap) correction off when applied, since that correction did not exist when they were created.\n"
-msgstr ""
+msgstr "Presety, style i historie utworzone w wersji darktable wcześniejszej niż 5.8 po zastosowaniu wyłączają korektę [DNG GainMap](#dng-gainmap), ponieważ w chwili ich tworzenia ta korekta nie istniała.\n"
 
 #. type: Bullet: '1. '
 #: content/module-reference/processing-modules/demosaic.md
@@ -9483,16 +9489,14 @@ msgstr ""
 #. type: Plain text
 #: content/module-reference/processing-modules/raw-black-white-point.md
 #, fuzzy, no-wrap
-#| msgid ""
-#| "flat field correction\n"
-#| ": Use flat field correction to compensate for lens shading. This field only appears for applicable Raw files and will automatically use any GainMap embedded in the Raw. You can choose to disable this correction if desired.\n"
 msgid ""
 "flat field correction\n"
 ": Use flat field correction to compensate for lens shading. This field only appears for applicable Raw files and will automatically use any GainMap embedded in the Raw. You can choose to disable this correction if desired.\n"
 ": For linear DNG files, this setting also applies a GainMap from the file's `OpcodeList3` tag. For all other raw files, such a GainMap is applied by the [_demosaic_](./demosaic.md#dng-gainmap) module.\n"
 msgstr ""
-"korekcja płaskiego pola\n"
+"korekta płaskich obszarów\n"
 ": Opcja, używana do korekty winietowania. Pole pojawia się tylko dla określonych plików raw i korzysta z osadzonych w nim danych GainMap. W razie potrzeby możesz wyłączyć tę korekcję.\n"
+": W przypadku liniowych plików DNG to ustawienie stosuje również GainMap ze znacznika `OpcodeList3` pliku. W przypadku wszystkich pozostałych plików raw taką GainMap stosuje moduł [_demozaikowanie_](./demosaic.md#dng-gainmap).\n"
 
 #. type: Yaml Front Matter Hash Value: title
 #: content/module-reference/processing-modules/negadoctor.md
@@ -12512,9 +12516,9 @@ msgstr "W przypadku wyjścia HDR moduł _AgX_ działa na tej samej zasadzie co A
 
 #. type: Plain text
 #: content/module-reference/processing-modules/agx.md
-#, no-wrap
+#, fuzzy, no-wrap
 msgid "The [curve plot](#show-curve) and the curve warnings show the curve that the darkroom uses for the image on your screen. They show the HDR curve only when an HDR profile (PQ or HLG, see [HDR output](./output-color-profile.md#hdr-output)) is selected in the [_output color profile_](./output-color-profile.md) module and the image is shown on an HDR screen, or while [soft proof](../utility-modules/darkroom/soft-proof.md) or [gamut check](../utility-modules/darkroom/gamut.md) with an HDR profile is active. Otherwise they show the SDR curve. The picker for _pivot target output_ always works on the SDR curve.\n"
-msgstr ""
+msgstr "[Wykres krzywej](#show-curve) i ostrzeżenia krzywej pokazują krzywą, której ciemnia używa dla obrazu na ekranie. Krzywa HDR jest pokazywana tylko wtedy, gdy w module [_wyjściowy profil koloru_](./output-color-profile.md) wybrano profil HDR (PQ lub HLG, zobacz [wyjście HDR](./output-color-profile.md#hdr-output)), a obraz jest wyświetlany na ekranie HDR, lub gdy aktywna jest [korekta ekranowa](../utility-modules/darkroom/soft-proof.md) albo [sprawdzanie gamutu](../utility-modules/darkroom/gamut.md) z profilem HDR. W pozostałych przypadkach pokazywana jest krzywa SDR. Próbnik dla opcji _poziom wyjściowy punktu obrotu_ zawsze działa na krzywej SDR.\n"
 
 #. type: Plain text
 #: content/module-reference/processing-modules/agx.md
@@ -22024,9 +22028,8 @@ msgstr "Przy konwersji do HLG przyjmuje się nominalną luminancję wyświetlacz
 #. type: Plain text
 #: content/module-reference/processing-modules/output-color-profile.md
 #, fuzzy, no-wrap
-#| msgid "The ratio between the peak of the output and reference white is the _headroom_ of the output. The [_AgX_](./agx.md#hdr-output) and [_sigmoid_](./sigmoid.md) tone mappers follow it, so that a single edit can be exported to SDR, HLG and PQ without changes.\n"
 msgid "The ratio between the peak of the output and reference white is the _headroom_ of the output. The [_AgX_](./agx.md#hdr-output) and [_sigmoid_](./sigmoid.md) tone mappers follow it, so that a single edit can be exported to SDR, HLG and PQ without changes. For an overview of HDR in darktable, see [HDR output](../../special-topics/color-management/hdr-output.md).\n"
-msgstr "Stosunek szczytowej luminancji na wyjściu do luminancji bieli odniesienia określa _zapas jasności_ na wyjściu. Moduły mapowania tonów [_AgX_](./agx.md#hdr-output) i [_sigmoida_](./sigmoid.md) uwzględniają ten zapas, więc po jednorazowej obróbce możesz wyeksportować obraz do SDR, HLG i PQ bez zmiany ustawień.\n"
+msgstr "Stosunek szczytowej luminancji na wyjściu do luminancji bieli odniesienia określa _zapas jasności_ na wyjściu. Moduły mapowania tonów [_AgX_](./agx.md#hdr-output) i [_sigmoida_](./sigmoid.md) uwzględniają ten zapas, więc po jednorazowej obróbce możesz wyeksportować obraz do SDR, HLG i PQ bez zmiany ustawień. Omówienie HDR w darktable znajdziesz w rozdziale [wyjście HDR](../../special-topics/color-management/hdr-output.md).\n"
 
 #. type: Yaml Front Matter Hash Value: title
 #: content/module-reference/processing-modules/color-correction.md
@@ -22432,14 +22435,11 @@ msgstr ": Jeśli wybrano kilka zdjęć, stos historii jest pobierany ze zdjęcia
 #. type: Plain text
 #: content/module-reference/utility-modules/shared/copy-paste.md
 #, fuzzy, no-wrap
-#| msgid ""
-#| "paste (`Ctrl+v)`\n"
-#| ": Paste all items of a copied history stack onto all selected images, preserving the existing history stack by appending the edits. If _selective copy_ was used to copy selected modules, only those modules are pasted. \n"
 msgid ""
 "paste (`Ctrl+v`)\n"
 ": Paste all items of a copied history stack onto all selected images, preserving the existing history stack by appending the edits. If _selective copy_ was used to copy selected modules, only those modules are pasted. \n"
 msgstr ""
-"wklej (`Ctrl+v)`\n"
+"wklej (`Ctrl+v`)\n"
 ": Wkleja wszystkie pozycje skopiowanej historii do wszystkich zaznaczonych obrazów. Zmiany są dopisywane na końcu historii każdego obrazu, dzięki czemu dotychczasowe wpisy zostają zachowane. Jeśli za pomocą polecenia _skopiuj selektywnie_ skopiowano tylko wybrane moduły, wklejone zostaną tylko te moduły. \n"
 
 #. type: Plain text
@@ -25204,10 +25204,6 @@ msgstr ""
 #. type: Plain text
 #: content/module-reference/utility-modules/shared/export.md
 #, fuzzy, no-wrap
-#| msgid ""
-#| "PQ peak\n"
-#| ": The brightest highlight of a PQ (HDR) export, in nits (203 to 10000, default 1000). Tone mappers that follow the output, such as [_AgX_](../../processing-modules/agx.md#hdr-output) and [_sigmoid_](../../processing-modules/sigmoid.md), map their white to this peak, while mid-tones keep their SDR brightness. Set it to the peak brightness of the display the image is meant for. This option is only shown when _profile_ is a PQ profile or \"image settings\". HLG exports always peak at 1000 nits, and SDR exports are not affected. The setting is stored in export presets, and an export keeps the peak it was started with, even if the setting is changed while it runs. The darkroom also uses this setting when your display profile is PQ.\n"
-#| ": PQ exports also record how bright the image actually is, so that HDR displays and viewers can tone map it: PNG, AVIF and HEIF files carry its content light level (MaxCLL and MaxFALL), and JPEG XL files carry its measured peak luminance as their intensity target. AVIF needs darktable built with libavif 1.0.0 or newer, and HEIF with libheif 1.15.0 or newer.\n"
 msgid ""
 "PQ peak\n"
 ": The brightest highlight of a PQ (HDR) export, in nits (203 to 10000, default 1000). This option is only shown when the _profile_ setting above is set to a PQ profile, or to “image settings”, which uses the profile selected in the [_output color profile_](../../processing-modules/output-color-profile.md) module of each image and may therefore be PQ. If you do not export HDR images, you can ignore it.\n"
@@ -25216,7 +25212,9 @@ msgid ""
 ": PQ exports also record how bright the image actually is, so that HDR displays and viewers can tone map it: PNG, AVIF and HEIF files carry its content light level (MaxCLL and MaxFALL), and JPEG XL files carry its measured peak luminance as their intensity target. AVIF needs darktable built with libavif 1.0.0 or newer, and HEIF with libheif 1.15.0 or newer.\n"
 msgstr ""
 "szczytowa jasność PQ\n"
-": Luminancja najjaśniejszych świateł przy eksporcie do PQ (HDR), w nitach (od 203 do 10 000, domyślnie 1000). Moduły mapowania tonów uwzględniające parametry wyjścia, takie jak [_AgX_](../../processing-modules/agx.md#hdr-output) i [_sigmoida_](../../processing-modules/sigmoid.md), odwzorowują biel na tę wartość szczytową, a tony średnie zachowują jasność taką jak w SDR. Ustaw tu szczytową jasność wyświetlacza, na którym obraz ma być oglądany. Ta opcja jest widoczna wyłącznie wtedy, gdy dla parametru _profil_ wybrano profil PQ lub „ustawienia obrazu”. Przy eksporcie do HLG wartość szczytowa zawsze wynosi 1000 nitów. Ustawienie nie wpływa na eksport do SDR. Jest zapisywane w presetach eksportu. Jeśli zmienisz je w trakcie eksportu, do jego zakończenia obowiązuje wartość z chwili rozpoczęcia. Gdy używasz profilu wyświetlacza PQ, z tego ustawienia korzysta również ciemnia.\n"
+": Luminancja najjaśniejszych świateł przy eksporcie do PQ (HDR), w nitach (od 203 do 10000, domyślnie 1000). Ta opcja jest widoczna wyłącznie wtedy, gdy w ustawieniu _profil_ powyżej wybrano profil PQ lub “ustawienia obrazu”, czyli profil wybrany w module [_wyjściowy profil koloru_](../../processing-modules/output-color-profile.md) każdego obrazu, który może być profilem PQ. Jeśli nie eksportujesz obrazów HDR, możesz ją pominąć.\n"
+": Ustaw tu szczytową jasność wyświetlacza, na którym obraz ma być oglądany. Moduły mapowania tonów uwzględniające parametry wyjścia, takie jak [_AgX_](../../processing-modules/agx.md#hdr-output) i [_sigmoida_](../../processing-modules/sigmoid.md), odwzorowują biel na tę wartość szczytową, a tony średnie zachowują jasność taką jak w SDR. Przy eksporcie do HLG wartość szczytowa zawsze wynosi 1000 nitów, a ustawienie nie wpływa na eksport do SDR.\n"
+": Ustawienie jest zapisywane w presetach eksportu. Jeśli zmienisz je w trakcie eksportu, do jego zakończenia obowiązuje wartość z chwili rozpoczęcia. Z tego ustawienia korzysta również ciemnia, gdy wyjściowy profil koloru obrazu lub profil [korekty ekranowej](../darkroom/soft-proof.md) jest profilem PQ.\n"
 ": Przy eksporcie do PQ zapisywana jest też informacja o rzeczywistej jasności obrazu, aby wyświetlacze i przeglądarki obsługujące HDR mogły odpowiednio odwzorować tony. Pliki PNG, AVIF i HEIF zawierają dane o poziomie jasności obrazu (MaxCLL i MaxFALL), a w plikach JPEG XL zmierzona szczytowa luminancja jest zapisywana jako docelowa intensywność. W przypadku AVIF wymagana jest kompilacja darktable z biblioteką libavif w wersji co najmniej 1.0.0, a w przypadku HEIF z biblioteką libheif w wersji co najmniej 1.15.0.\n"
 
 #. type: Plain text
@@ -26069,9 +26067,9 @@ msgstr "Dane obrazu są konwertowane na _profil histogramu_ przed obliczeniem da
 
 #. type: Plain text
 #: content/module-reference/utility-modules/shared/scopes.md
-#, no-wrap
+#, fuzzy, no-wrap
 msgid "The scopes module takes its data at the end of the preview pixelpipe, where the image has already been converted for the screen. On platforms where darktable converts the image to your display profile itself -- Linux with X11, Wayland without color management by the compositor, and Windows (see [display profile](../../../special-topics/color-management/display-profile.md)) -- colors outside the gamut of that profile are clipped in this step, and the scopes show the clipped values. On Wayland with color management by the compositor and on macOS, darktable converts the image to a wide gamut color space instead, and nothing is clipped in this step.\n"
-msgstr ""
+msgstr "Moduł analizy obrazu pobiera dane na końcu kolejki przetwarzania podglądu, gdzie obraz został już przekonwertowany na potrzeby ekranu. Na platformach, na których darktable samodzielnie konwertuje obraz do profilu monitora -- Linux z X11, Wayland bez zarządzania kolorem przez kompozytor oraz Windows (zobacz [profil monitora](../../../special-topics/color-management/display-profile.md)) -- kolory spoza gamutu tego profilu są na tym etapie przycinane, a analizy obrazu pokazują przycięte wartości. W systemie Wayland z zarządzaniem kolorem przez kompozytor oraz w systemie macOS darktable konwertuje obraz do przestrzeni kolorów o szerokim gamucie i na tym etapie nic nie jest przycinane.\n"
 
 #. type: Yaml Front Matter Hash Value: title
 #: content/module-reference/utility-modules/shared/focus-peaking.md
@@ -27756,21 +27754,20 @@ msgstr "_przycięcie gamutu_: Wyjściowa przestrzeń kolorów definiuje zestaw k
 #. type: Plain text
 #: content/module-reference/utility-modules/darkroom/clipping.md
 #, fuzzy, no-wrap
-#| msgid "The \"clipping warning\" module is used to highlight those pixels that cannot be accurately represented in the output color space, either due to luminance or gamut clipping. Prior to darktable 3.4, the clipping highlighted any pixels that exceeded the maximum allowed value on any of the [R,G,B] channels, or that had been completely crushed to black. From darktable 3.4 onwards, the clipping warning indicator has some additional modes to help you to differentiate between luminance and gamut clipping, so that you can make better decisions about how to address any issues.\n"
 msgid "The \"clipping warning\" module is used to highlight those pixels that cannot be accurately represented in the output color space, either due to luminance or gamut clipping. Several modes help you to differentiate between luminance and gamut clipping, so that you can make better decisions about how to address any issues.\n"
-msgstr "Moduł „sprawdzania gamutu” służy do wyróżniania tych pikseli, których nie można dokładnie przedstawić w wyjściowej przestrzeni kolorów ze względu na przycięcie luminancji lub gamutu. Przed darktable 3.4 przycinanie podkreślało wszystkie piksele, które przekroczyły maksymalną dozwoloną wartość na dowolnym z kanałów [R,G,B] lub które zostały całkowicie sprowadzone do czerni. Począwszy od darktable 3.4, wskaźnik ostrzeżenia o przycięciu ma kilka dodatkowych trybów, które pomagają odróżnić przycinanie luminancji i gamutu, dzięki czemu możesz podejmować lepsze decyzje dotyczące rozwiązywania wszelkich problemów.\n"
+msgstr "Moduł \"sprawdzanie gamutu\" służy do wyróżniania tych pikseli, których nie można dokładnie przedstawić w wyjściowej przestrzeni kolorów ze względu na przycięcie luminancji lub gamutu. Kilka trybów pomaga odróżnić przycinanie luminancji i gamutu, dzięki czemu możesz podejmować lepsze decyzje dotyczące rozwiązywania wszelkich problemów.\n"
 
 #. type: Plain text
 #: content/module-reference/utility-modules/darkroom/clipping.md
-#, no-wrap
+#, fuzzy, no-wrap
 msgid "The clipping warning checks the pixels against the _histogram profile_, which you can set in the [soft proof](./soft-proof.md) options (default sRGB). Set it to the profile you intend to export to, so that the warning shows what will clip in your export. While soft proof or gamut check is active, the softproof profile is used instead.\n"
-msgstr ""
+msgstr "Moduł sprawdzanie gamutu porównuje piksele z ustawieniem _profil histogramu_, które możesz ustawić w opcjach modułu [korekta ekranowa](./soft-proof.md) (domyślnie sRGB). Ustaw w nim profil, do którego zamierzasz eksportować, aby ostrzeżenie pokazywało, co zostanie przycięte w eksportowanym pliku. Gdy aktywna jest korekta ekranowa lub sprawdzanie gamutu, używany jest zamiast niego profil korekty ekranowej.\n"
 
 #. type: Plain text
 #: content/module-reference/utility-modules/darkroom/clipping.md
-#, no-wrap
+#, fuzzy, no-wrap
 msgid "The clipping warning runs after the [_output color profile_](../../processing-modules/output-color-profile.md) module, where the image has already been converted for the screen. On platforms where darktable converts the image to your display profile itself -- Linux with X11, Wayland without color management by the compositor, and Windows (see [display profile](../../../special-topics/color-management/display-profile.md)) -- colors outside the gamut of that profile are clipped in this step, and the warning only sees the clipped values. On Wayland with color management by the compositor and on macOS, darktable converts the image to a wide gamut color space instead, and nothing is clipped in this step.\n"
-msgstr ""
+msgstr "Moduł sprawdzanie gamutu działa po module [_wyjściowy profil koloru_](../../processing-modules/output-color-profile.md), gdzie obraz został już przekonwertowany na potrzeby ekranu. Na platformach, na których darktable samodzielnie konwertuje obraz do profilu monitora -- Linux z X11, Wayland bez zarządzania kolorem przez kompozytor oraz Windows (zobacz [profil monitora](../../../special-topics/color-management/display-profile.md)) -- kolory spoza gamutu tego profilu są na tym etapie przycinane, a ostrzeżenie widzi tylko przycięte wartości. W systemie Wayland z zarządzaniem kolorem przez kompozytor oraz w systemie macOS darktable konwertuje obraz do przestrzeni kolorów o szerokim gamucie i na tym etapie nic nie jest przycinane.\n"
 
 #. type: Plain text
 #: content/module-reference/utility-modules/darkroom/clipping.md
@@ -27924,29 +27921,31 @@ msgstr "Kliknij ikonę ![kontroli ekranowej](./soft-proof/soft-proof-icon.png#ic
 
 #. type: Plain text
 #: content/module-reference/utility-modules/darkroom/soft-proof.md
-#, no-wrap
+#, fuzzy, no-wrap
 msgid "Soft proof applies to the image in the main darkroom window only. The second darkroom window always shows the image without soft proof -- the _second preview window color assessment_ option below only switches it to color assessment mode.\n"
-msgstr ""
+msgstr "Korekta ekranowa dotyczy tylko obrazu w głównym oknie ciemni. Drugie okno ciemni zawsze pokazuje obraz bez korekty ekranowej -- opisana poniżej opcja _środowisko oceny kolorów w osobnym oknie_ przełącza je jedynie w tryb oceny kolorów.\n"
 
 #. type: Plain text
 #: content/module-reference/utility-modules/darkroom/soft-proof.md
-#, no-wrap
+#, fuzzy, no-wrap
 msgid "Soft proof shows the image as it would be exported with the softproof profile. With an HDR (PQ or HLG) softproof profile, tone mappers that follow the output peak map the highlights to the peak of that profile, so you can check an HDR export on screen (see [HDR output](../../../special-topics/color-management/hdr-output.md)).\n"
-msgstr ""
+msgstr "Korekta ekranowa pokazuje obraz tak, jak zostałby wyeksportowany z profilem korekty ekranowej. Przy profilu korekty ekranowej HDR (PQ lub HLG) moduły mapowania tonów uwzględniające szczytową jasność wyjściową odwzorowują światła na wartość szczytową tego profilu, dzięki czemu możesz sprawdzić eksport HDR na ekranie (zobacz [wyjście HDR](../../../special-topics/color-management/hdr-output.md)).\n"
 
 #. type: Plain text
 #: content/module-reference/utility-modules/darkroom/soft-proof.md
-#, no-wrap
+#, fuzzy, no-wrap
 msgid "Right-click on this icon, the [gamut check](./gamut.md) icon or the second darkroom window icon to open a dialog with the following options:\n"
-msgstr ""
+msgstr "Kliknij prawym przyciskiem myszy tę ikonę, ikonę [sprawdzanie gamutu](./gamut.md) albo ikonę drugiego okna ciemni, aby otworzyć okno dialogowe z następującymi opcjami:\n"
 
 #. type: Plain text
 #: content/module-reference/utility-modules/darkroom/soft-proof.md
-#, no-wrap
+#, fuzzy, no-wrap
 msgid ""
 "second preview window color assessment\n"
 ": Show the image in the second darkroom window in [color assessment](./color-assessment.md) mode.\n"
 msgstr ""
+"środowisko oceny kolorów w osobnym oknie\n"
+": Wyświetla obraz w drugim oknie ciemni w trybie [ocena kolorów](./color-assessment.md).\n"
 
 #. type: Plain text
 #: content/module-reference/utility-modules/darkroom/soft-proof.md
@@ -27961,44 +27960,44 @@ msgstr ""
 #. type: Plain text
 #: content/module-reference/utility-modules/darkroom/soft-proof.md
 #, fuzzy, no-wrap
-#| msgid ""
-#| "intent\n"
-#| ": The rendering intent to use when exporting the image. For more information see [rendering intent](../../../special-topics/color-management/rendering-intent.md).\n"
 msgid ""
 "softproof intent\n"
 ": Set the rendering intent used to convert the image to the softproof profile (default perceptual). See [rendering intent](../../../special-topics/color-management/rendering-intent.md) for a list of available options.\n"
 msgstr ""
-"odwzorowanie barw\n"
-": Sposób odwzorowania barw do użycia podczas eksportu obrazu. Aby uzyskać więcej informacji, zobacz [sposób odwzorowania barw](../../../special-topics/color-management/rendering-intent.md).\n"
-
-#. type: Plain text
-#: content/module-reference/utility-modules/darkroom/soft-proof.md
-#, no-wrap
-msgid ""
-"black point compensation\n"
-": Adapt the black point of the image to the black point of the softproof profile (default on). This keeps shadow detail that would otherwise be clipped when the profile cannot reproduce a deep black, as is common for printer profiles.\n"
-msgstr ""
-
-#. type: Plain text
-#: content/module-reference/utility-modules/darkroom/soft-proof.md
-#, no-wrap
-msgid ""
-"histogram profile\n"
-": Set the color profile used by the [scopes](../shared/scopes.md) and the [global color picker](./global-color-picker.md). While soft proof or gamut check is active, the scopes and the color picker always use the softproof profile, regardless of this setting.\n"
-msgstr ""
+"metoda renderowania próby ekranowej\n"
+": Ustawia sposób odwzorowania barw używany przy konwersji obrazu do profilu korekty ekranowej (domyślnie percepcyjny). Listę dostępnych opcji znajdziesz w sekcji [sposób odwzorowania barw](../../../special-topics/color-management/rendering-intent.md).\n"
 
 #. type: Plain text
 #: content/module-reference/utility-modules/darkroom/soft-proof.md
 #, fuzzy, no-wrap
-#| msgid "darktable comes with pre-defined profiles _sRGB_, _Adobe RGB_, _XYZ_ and _linear RGB_. You can provide additional profiles by placing them in `$DARKTABLE/share/darktable/color/out` (where `$DARKTABLE` is the darktable installation directory) or `color/out` in the darktable [configuration directory](../../preferences-settings/config-directory.md). Note that these `color/out` directories are not created by the darktable install; if you need to use one, you must create it yourself.\n"
-msgid "**Note:** darktable reads the profiles offered for _softproof profile_ and _histogram profile_ from `$DARKTABLE/share/darktable/color/out` (where `$DARKTABLE` represents darktable's installation directory) and from `color/out` in the darktable [configuration directory](../../../preferences-settings/config-directory.md). These `color/out` directories are not created by the darktable install; if you need to use one, you must create it yourself.\n"
-msgstr "darktable zawiera gotowe profile _sRGB_, _Adobe RGB_, _XYZ_ i _liniowy RGB_. Dodatkowe profile możesz umieścić w katalogu `$DARKTABLE/share/darktable/color/out` (gdzie `$DARKTABLE` oznacza katalog instalacyjny darktable) lub w podkatalogu `color/out` w [katalogu konfiguracyjnym](../../preferences-settings/config-directory.md) darktable. Pamiętaj, że podczas instalacji darktable katalogi `color/out` nie są tworzone. Jeśli chcesz skorzystać z któregoś z nich, musisz go utworzyć samodzielnie.\n"
+msgid ""
+"black point compensation\n"
+": Adapt the black point of the image to the black point of the softproof profile (default on). This keeps shadow detail that would otherwise be clipped when the profile cannot reproduce a deep black, as is common for printer profiles.\n"
+msgstr ""
+"kompensacja punktu czerni\n"
+": Dopasowuje punkt czerni obrazu do punktu czerni profilu korekty ekranowej (domyślnie włączone). Pozwala to zachować szczegóły w cieniach, które w przeciwnym razie zostałyby przycięte, gdy profil nie może odwzorować głębokiej czerni, co często zdarza się w przypadku profili drukarek.\n"
 
 #. type: Plain text
 #: content/module-reference/utility-modules/darkroom/soft-proof.md
-#, no-wrap
-msgid "**Note:** In darktable 5.6 and earlier, the display profile was set in this dialog. darktable now takes it from the system. See [display profile](../../../special-topics/color-management/display-profile.md) for more information.\n"
+#, fuzzy, no-wrap
+msgid ""
+"histogram profile\n"
+": Set the color profile used by the [scopes](../shared/scopes.md) and the [global color picker](./global-color-picker.md). While soft proof or gamut check is active, the scopes and the color picker always use the softproof profile, regardless of this setting.\n"
 msgstr ""
+"profil histogramu\n"
+": Ustawia profil kolorów używany przez moduł [analizy obrazu](../shared/scopes.md) i [globalny próbnik koloru](./global-color-picker.md). Gdy aktywna jest korekta ekranowa lub sprawdzanie gamutu, moduł analizy obrazu i próbnik koloru zawsze używają profilu korekty ekranowej, niezależnie od tego ustawienia.\n"
+
+#. type: Plain text
+#: content/module-reference/utility-modules/darkroom/soft-proof.md
+#, fuzzy, no-wrap
+msgid "**Note:** darktable reads the profiles offered for _softproof profile_ and _histogram profile_ from `$DARKTABLE/share/darktable/color/out` (where `$DARKTABLE` represents darktable's installation directory) and from `color/out` in the darktable [configuration directory](../../../preferences-settings/config-directory.md). These `color/out` directories are not created by the darktable install; if you need to use one, you must create it yourself.\n"
+msgstr "**Uwaga:** darktable odczytuje profile dostępne w opcjach _profil korekty ekranowej_ i _profil histogramu_ z katalogu `$DARKTABLE/share/darktable/color/out` (gdzie `$DARKTABLE` oznacza katalog instalacyjny darktable) oraz z podkatalogu `color/out` w [katalogu konfiguracyjnym](../../../preferences-settings/config-directory.md) darktable. Podczas instalacji darktable katalogi `color/out` nie są tworzone. Jeśli chcesz skorzystać z któregoś z nich, musisz go utworzyć samodzielnie.\n"
+
+#. type: Plain text
+#: content/module-reference/utility-modules/darkroom/soft-proof.md
+#, fuzzy, no-wrap
+msgid "**Note:** In darktable 5.6 and earlier, the display profile was set in this dialog. darktable now takes it from the system. See [display profile](../../../special-topics/color-management/display-profile.md) for more information.\n"
+msgstr "**Uwaga:** W darktable 5.6 i wcześniejszych wersjach profil monitora ustawiało się w tym oknie dialogowym. Teraz darktable pobiera go z systemu. Więcej informacji znajdziesz w sekcji [profil monitora](../../../special-topics/color-management/display-profile.md).\n"
 
 #. type: Yaml Front Matter Hash Value: title
 #: content/module-reference/utility-modules/darkroom/global-color-picker.md
@@ -28032,9 +28031,9 @@ msgstr "Możesz kliknąć ppm próbkowane wartości kolorów, aby skopiować je 
 
 #. type: Plain text
 #: content/module-reference/utility-modules/darkroom/global-color-picker.md
-#, no-wrap
+#, fuzzy, no-wrap
 msgid "The global color picker takes its samples at the end of the preview pixelpipe, where the image has already been converted for the screen, and shows the values in the [histogram profile](../shared/scopes.md#histogram-profile). On platforms where darktable converts the image to your display profile itself -- Linux with X11, Wayland without color management by the compositor, and Windows (see [display profile](../../../special-topics/color-management/display-profile.md)) -- colors outside the gamut of that profile are clipped in this step, and the picker shows the clipped values. On Wayland with color management by the compositor and on macOS, darktable converts the image to a wide gamut color space instead, and nothing is clipped in this step.\n"
-msgstr ""
+msgstr "Globalny próbnik koloru pobiera próbki na końcu kolejki przetwarzania podglądu, gdzie obraz został już przekonwertowany na potrzeby ekranu, i pokazuje wartości w profilu ustawionym w opcji [profil histogramu](../shared/scopes.md#histogram-profile). Na platformach, na których darktable sam konwertuje obraz do profilu monitora -- w systemie Linux z X11, w Wayland bez zarządzania kolorem przez kompozytor oraz w systemie Windows (zobacz [profil monitora](../../../special-topics/color-management/display-profile.md)) -- kolory spoza gamutu tego profilu są na tym etapie przycinane, a próbnik pokazuje przycięte wartości. W Wayland z zarządzaniem kolorem przez kompozytor oraz w systemie macOS darktable konwertuje obraz zamiast tego do przestrzeni kolorów o szerokim gamucie i na tym etapie nic nie jest przycinane.\n"
 
 #. type: Plain text
 #: content/module-reference/utility-modules/darkroom/global-color-picker.md
@@ -30749,82 +30748,90 @@ msgstr "profil monitora"
 #. type: Plain text
 #: content/special-topics/color-management/display-profile.md
 #, fuzzy, no-wrap
-#| msgid " For darktable to faithfully render colors on screen it needs to find the correct display profile for your monitor. In general this requires your monitor to be properly calibrated and profiled, and it needs the profile to be correctly installed on your system. darktable queries your X display server's xatom as well as the system service colord (if available) for the right profile. If required you can enforce a specific method in [preferences > miscellaneous](../../preferences-settings/miscellaneous.md).\n"
 msgid " For darktable to faithfully render colors on screen it needs to find the correct display profile for your monitor. In general this requires your monitor to be properly calibrated and profiled, and it needs the profile to be correctly installed on your system. darktable takes the display profile from the system. Install the profiles of your monitors in your operating system, and use [soft proof](../../module-reference/utility-modules/darkroom/soft-proof.md) to preview how an image will look on another display or in print. If the system does not provide the right profile, you can set a profile file with the _display profile file_ option in [preferences > miscellaneous](../../preferences-settings/miscellaneous.md#interface).\n"
-msgstr " Aby darktable wiernie renderował kolory na ekranie, musi znaleźć odpowiedni profil wyświetlania dla twojego monitora. Zasadniczo wymaga to prawidłowego skalibrowania i wyprofilowania monitora oraz prawidłowego zainstalowania profilu w systemie. darktable odpytuje xatom twojego serwera wyświetlania X, a także kolor usługi systemowej (jeśli jest dostępny) o właściwy profil. W razie potrzeby możesz wymusić określoną metodę w [ustawienia > różne](../../preferences-settings/miscellaneous.md).\n"
+msgstr " Aby darktable wiernie renderował kolory na ekranie, musi znaleźć odpowiedni profil dla twojego monitora. Zasadniczo wymaga to prawidłowego skalibrowania i wyprofilowania monitora oraz prawidłowego zainstalowania profilu w systemie. darktable pobiera profil monitora z systemu. Zainstaluj profile swoich monitorów w systemie operacyjnym, a żeby sprawdzić, jak zdjęcie będzie wyglądać na innym wyświetlaczu lub w druku, użyj modułu [korekta ekranowa](../../module-reference/utility-modules/darkroom/soft-proof.md). Jeśli system nie dostarcza właściwego profilu, możesz wskazać plik profilu w opcji _wyświetl plik profilu_ w [ustawienia > różne](../../preferences-settings/miscellaneous.md#interface).\n"
 
 #. type: Plain text
 #: content/special-topics/color-management/display-profile.md
-#, no-wrap
+#, fuzzy, no-wrap
 msgid "How darktable obtains the display profile and shows the image depends on the platform:\n"
-msgstr ""
+msgstr "Sposób, w jaki darktable pobiera profil monitora i wyświetla obraz, zależy od platformy:\n"
 
 #. type: Plain text
 #: content/special-topics/color-management/display-profile.md
-#, no-wrap
+#, fuzzy, no-wrap
 msgid ""
 "Linux (X11)\n"
 ": darktable queries your X display server's xatom as well as the system service colord (if available) for the right profile, and converts the image to that profile itself. If required you can enforce a specific method in [preferences > miscellaneous](../../preferences-settings/miscellaneous.md). The image is not shown in HDR.\n"
 msgstr ""
+"Linux (X11)\n"
+": darktable odpytuje xatom twojego serwera wyświetlania X, a także usługę systemową colord (jeśli jest dostępna) o właściwy profil i sam konwertuje obraz do tego profilu. W razie potrzeby możesz wymusić określoną metodę w [ustawienia > różne](../../preferences-settings/miscellaneous.md). Obraz nie jest wyświetlany w HDR.\n"
 
 #. type: Plain text
 #: content/special-topics/color-management/display-profile.md
-#, no-wrap
+#, fuzzy, no-wrap
 msgid ""
 "Linux (Wayland)\n"
 ": If the compositor supports color management, darktable passes its images to the compositor, which converts them for display on the screen. The image in the darkroom (including snapshots and the second window) and in the slideshow can then be shown in wide gamut and, on an HDR display, in HDR.\n"
 ": The rest of the interface, including thumbnails, culling and full preview, is shown as sRGB.\n"
 ": If the compositor does not manage the colors of the window, darktable converts the image to the display profile itself, which it gets from colord, as on X11. This is also the case in GNOME while HDR is turned off in the display settings.\n"
 msgstr ""
+"Linux (Wayland)\n"
+": Jeśli kompozytor obsługuje zarządzanie kolorem, darktable przekazuje mu swoje obrazy, a kompozytor konwertuje je do wyświetlenia na ekranie. Obraz w widoku ciemnia (w tym migawki i drugie okno) oraz w widoku pokaz slajdów może być wtedy wyświetlany w szerokim gamucie, a na wyświetlaczu HDR także w HDR.\n"
+": Pozostała część interfejsu, w tym miniatury, selekcja zdjęć i pełny podgląd, jest wyświetlana w sRGB.\n"
+": Jeśli kompozytor nie zarządza kolorami okna, darktable sam konwertuje obraz do profilu monitora, który pobiera z colord, tak jak w X11. Tak jest również w środowisku GNOME, gdy HDR jest wyłączony w ustawieniach wyświetlacza.\n"
 
 #. type: Plain text
 #: content/special-topics/color-management/display-profile.md
-#, no-wrap
+#, fuzzy, no-wrap
 msgid ""
 "macOS\n"
 ": darktable passes its images to macOS, which converts them for display on the screen. The image in the darkroom (including snapshots and the second window) and in the slideshow is shown in wide gamut and, on screens with extended dynamic range (EDR), such as the XDR displays of MacBook Pros, in HDR.\n"
 ": The rest of the interface, including thumbnails, culling and full preview, is shown as sRGB.\n"
 msgstr ""
+"macOS\n"
+": darktable przekazuje swoje obrazy do systemu macOS, który konwertuje je do wyświetlenia na ekranie. Obraz w widoku ciemnia (w tym migawki i drugie okno) oraz w widoku pokaz slajdów jest wyświetlany w szerokim gamucie, a na ekranach o rozszerzonym zakresie dynamiki (EDR), takich jak wyświetlacze XDR w komputerach MacBook Pro, także w HDR.\n"
+": Pozostała część interfejsu, w tym miniatury, selekcja zdjęć i pełny podgląd, jest wyświetlana w sRGB.\n"
 
 #. type: Plain text
 #: content/special-topics/color-management/display-profile.md
-#, no-wrap
+#, fuzzy, no-wrap
 msgid ""
 "Windows\n"
 ": darktable uses the profile that Windows assigns to the monitor and converts the image to that profile itself. If Windows reports no profile, as with automatic color management or HDR turned on, darktable uses sRGB. The image is not shown in HDR on screen, but you can still export HDR images (see [_output color profile_](../../module-reference/processing-modules/output-color-profile.md#hdr-output)).\n"
 msgstr ""
+"Windows\n"
+": darktable używa profilu, który system Windows przypisuje do monitora, i sam konwertuje obraz do tego profilu. Jeśli system Windows nie zgłasza żadnego profilu, na przykład gdy włączone jest automatyczne zarządzanie kolorami lub HDR, darktable używa sRGB. Obraz nie jest wyświetlany na ekranie w HDR, ale nadal możesz eksportować obrazy HDR (zobacz [_wyjściowy profil koloru_](../../module-reference/processing-modules/output-color-profile.md#hdr-output)).\n"
 
 #. type: Plain text
 #: content/special-topics/color-management/display-profile.md
-#, no-wrap
+#, fuzzy, no-wrap
 msgid "On an HDR screen, the _AgX_ and _sigmoid_ tone mappers map the highlights in the darkroom to the peak of the [_output color profile_](../../module-reference/processing-modules/output-color-profile.md) of the image, not to the peak of the screen. See [HDR output](./hdr-output.md#viewing-hdr-in-darktable) for details.\n"
-msgstr ""
+msgstr "Na ekranie HDR moduły mapowania tonów _AgX_ i _sigmoida_ odwzorowują światła w widoku ciemnia do wartości szczytowej ustawionej w module [_wyjściowy profil koloru_](../../module-reference/processing-modules/output-color-profile.md) dla danego zdjęcia, a nie do wartości szczytowej ekranu. Szczegóły znajdziesz w sekcji [wyjście HDR](./hdr-output.md#viewing-hdr-in-darktable).\n"
 
 #. type: Plain text
 #: content/special-topics/color-management/display-profile.md
 #, fuzzy, no-wrap
-#| msgid "The module can be disabled in [preferences > Lua options](../../../preferences-settings/lua-options.md) by disabling Lua scripts. \n"
 msgid "Two settings in [preferences > miscellaneous](../../preferences-settings/miscellaneous.md) change this behavior:\n"
-msgstr "Aby wyłączyć moduł, wyłącz skrypty Lua w [ustawienia > opcje Lua](../../../preferences-settings/lua-options.md). \n"
+msgstr "Dwie opcje w [ustawienia > różne](../../preferences-settings/miscellaneous.md) zmieniają to zachowanie:\n"
 
 #. type: Bullet: '- '
 #: content/special-topics/color-management/display-profile.md
-#, no-wrap
+#, fuzzy, no-wrap
 msgid "_display profile file_ allows you to set an ICC profile file that darktable uses as the display profile instead of the profile from the system.\n"
-msgstr ""
+msgstr "_wyświetl plik profilu_ pozwala wskazać plik profilu ICC, którego darktable używa jako profilu monitora zamiast profilu z systemu.\n"
 
 #. type: Bullet: '- '
 #: content/special-topics/color-management/display-profile.md
-#, no-wrap
+#, fuzzy, no-wrap
 msgid "_convert to the display profile in darktable_ stops darktable from passing its images to the color management of the system. Use this only as a workaround for compositor or driver bugs.\n"
-msgstr ""
+msgstr "_konwertuj do profilu wyświetlacza w darktable_ sprawia, że darktable nie przekazuje swoich obrazów do systemowego zarządzania kolorami. Używaj tej opcji tylko jako obejścia błędów kompozytora lub sterownika.\n"
 
 #. type: Plain text
 #: content/special-topics/color-management/display-profile.md
 #, fuzzy, no-wrap
-#| msgid "To investigate your display profile configuration you can run the [`darktable-cmstest`](../program-invocation/darktable-cmstest.md) binary (Linux only) which prints out useful information (e.g. profile name per-monitor) and tells you if the system is correctly configured.\n"
 msgid "To investigate your display profile configuration you can run the [`darktable-cmstest`](../program-invocation/darktable-cmstest.md) binary (Linux with X11 only) which prints out useful information (e.g. profile name per-monitor) and tells you if the system is correctly configured. You can also start darktable with `darktable -d control` to see which display profile darktable uses and where it comes from, and whether darktable passes the image to the color management of the system (\"native\") or converts it itself (\"cairo\").\n"
-msgstr "Aby zbadać konfigurację profilu wyświetlania, możesz uruchomić plik binarny [`darktable-cmstest`](../program-invocation/darktable-cmstest.md) (tylko Linux), który wyświetla przydatne informacje (np. nazwę profilu konkretnego monitora) i informuje, czy system jest poprawnie skonfigurowany.\n"
+msgstr "Aby zbadać konfigurację profilu monitora, możesz uruchomić plik binarny [`darktable-cmstest`](../program-invocation/darktable-cmstest.md) (tylko Linux z X11), który wyświetla przydatne informacje (np. nazwę profilu konkretnego monitora) i informuje, czy system jest poprawnie skonfigurowany. Możesz też uruchomić darktable poleceniem `darktable -d control`, aby sprawdzić, którego profilu monitora używa darktable i skąd on pochodzi oraz czy darktable przekazuje obraz do systemowego zarządzania kolorami (\"native\"), czy sam go konwertuje (\"cairo\").\n"
 
 #. type: Plain text
 #: content/special-topics/color-management/display-profile.md
@@ -30853,16 +30860,14 @@ msgstr "Specyfikacje kolorów wejściowych brane są albo z osadzonych bądź do
 #. type: Bullet: '- '
 #: content/special-topics/color-management/overview.md
 #, fuzzy, no-wrap
-#| msgid "darktable automatically reads the display profile of your monitor (if properly configured) for accurate on-screen color rendition. Multiple-screen setups are fully supported as long as a system service like colord is in place and properly configured to inform darktable of the correct monitor profile.\n"
 msgid "darktable automatically takes the display profile of your monitor from the system (if properly configured) for accurate on-screen color rendition. Multiple-screen setups are fully supported as long as the system knows the correct profile for each monitor (on X11, a system service like colord must be in place and properly configured to inform darktable). On Wayland compositors that support color management and on macOS, darktable can show the image in wide gamut and HDR. See [display profile](./display-profile.md) for details.\n"
-msgstr "darktable automatycznie odczytuje profil wyświetlania monitora (jeśli jest prawidłowo skonfigurowany) w celu dokładnego odwzorowania kolorów na ekranie. Konfiguracje wieloekranowe są w pełni obsługiwane, o ile usługa systemowa, taka jak colord, jest obecna i odpowiednio skonfigurowana, aby informować darktable o prawidłowym profilu monitora.\n"
+msgstr "darktable automatycznie pobiera profil monitora z systemu (jeśli jest prawidłowo skonfigurowany) w celu dokładnego odwzorowania kolorów na ekranie. Konfiguracje wieloekranowe są w pełni obsługiwane, o ile system zna prawidłowy profil każdego monitora (w X11 musi być obecna i odpowiednio skonfigurowana usługa systemowa, taka jak colord, która informuje darktable). W kompozytorach Wayland obsługujących zarządzanie kolorem oraz w systemie macOS darktable może wyświetlać obraz w szerokim gamucie i w HDR. Szczegóły znajdziesz w sekcji [profil monitora](./display-profile.md).\n"
 
 #. type: Bullet: '- '
 #: content/special-topics/color-management/overview.md
 #, fuzzy, no-wrap
-#| msgid "Output files can be encoded in one of darktable's built-in profiles, including sRGB and Adobe RGB, or into a color space supplied by the user as an ICC profile.\n"
 msgid "Output files can be encoded in one of darktable's built-in profiles, including sRGB and Adobe RGB, or into a color space supplied by the user as an ICC profile. HDR profiles (PQ and HLG) produce HDR images -- see [HDR output](./hdr-output.md).\n"
-msgstr "Pliki wyjściowe mogą być zakodowane w jednym z wbudowanych profili darktable, w tym sRGB i Adobe RGB, lub w przestrzeni kolorów, dostarczonej przez użytkownika jako profil ICC.\n"
+msgstr "Pliki wyjściowe mogą być zakodowane w jednym z wbudowanych profili darktable, w tym sRGB i Adobe RGB, lub w przestrzeni kolorów, dostarczonej przez użytkownika jako profil ICC. Profile HDR (PQ i HLG) tworzą obrazy HDR -- zobacz [wyjście HDR](./hdr-output.md).\n"
 
 #. type: Yaml Front Matter Hash Value: title
 #: content/special-topics/color-management/rendering-intent.md
@@ -30873,9 +30878,8 @@ msgstr "sposób odwzorowania barw"
 #. type: Plain text
 #: content/special-topics/color-management/rendering-intent.md
 #, fuzzy, no-wrap
-#| msgid "If rendering with LittleCMS2 is activated (see [rendering method](./rendering-method.md)) you can define how to handle out-of-gamut colors when converting between color spaces. A selection box in the [export](../../module-reference/utility-modules/shared/export.md), [_output color profile_](../../module-reference/processing-modules/output-color-profile.md), and [soft proof](../../module-reference/utility-modules/darkroom/soft-proof.md) modules gives you a choice of the following rendering intents:\n"
 msgid "If rendering with LittleCMS2 is activated (see [rendering method](./rendering-method.md)) you can define how to handle out-of-gamut colors when converting between color spaces. A selection box in the [export](../../module-reference/utility-modules/shared/export.md) and [_output color profile_](../../module-reference/processing-modules/output-color-profile.md) modules gives you a choice of the following rendering intents. The [soft proof](../../module-reference/utility-modules/darkroom/soft-proof.md) settings offer the same choice for the conversion to the softproof profile, whichever rendering method is set. The conversion to the display does not use these settings: darktable uses the relative colorimetric intent. Where darktable passes the image to a Wayland compositor (see [display profile](./display-profile.md)), the compositor uses the relative colorimetric intent if it supports it, and the perceptual intent otherwise.\n"
-msgstr "Jeśli renderowanie za pomocą LittleCMS2 jest włączone (p. [metoda renderowania](./rendering-method.md)), możesz zdefiniować sposób obsługi kolorów spoza przestrzeni podczas konwersji między przestrzeniami kolorów. Pola wyboru w modułach [eksportu](../../module-reference/utility-modules/shared/export.md), [_wyjściowego profilu koloru_](../../module-reference/processing-modules/output-color-profile.md) i [korekty ekranowej](../../module-reference/utility-modules/darkroom/soft-proof.md) umożliwiają wybór następujących metod renderowania:\n"
+msgstr "Jeśli renderowanie za pomocą LittleCMS2 jest włączone (p. [metoda renderingu](./rendering-method.md)), możesz zdefiniować sposób obsługi kolorów spoza przestrzeni podczas konwersji między przestrzeniami kolorów. Lista wyboru w modułach [eksport](../../module-reference/utility-modules/shared/export.md) i [_wyjściowy profil koloru_](../../module-reference/processing-modules/output-color-profile.md) umożliwia wybór jednego z następujących sposobów odwzorowania barw do renderowania. Ustawienia modułu [korekta ekranowa](../../module-reference/utility-modules/darkroom/soft-proof.md) dają ten sam wybór dla konwersji do profilu korekty ekranowej, niezależnie od ustawionej metody renderingu. Konwersja do wyświetlacza nie korzysta z tych ustawień: darktable stosuje sposób odwzorowania wzgl. kolorymetryczny. Jeśli darktable przekazuje obraz do kompozytora Wayland (p. [profil monitora](./display-profile.md)), kompozytor stosuje sposób odwzorowania wzgl. kolorymetryczny, o ile go obsługuje, a w przeciwnym razie sposób percepcyjny.\n"
 
 #. type: Plain text
 #: content/special-topics/color-management/rendering-intent.md
@@ -30925,63 +30929,65 @@ msgstr "zarządzanie kolorem"
 
 #. type: Plain text
 #: content/special-topics/color-management/hdr-output.md
-#, no-wrap
+#, fuzzy, no-wrap
 msgid "darktable can export images to high dynamic range formats and can show the image in HDR while you edit it on some platforms. This section gives an overview and links to the details.\n"
-msgstr ""
+msgstr "darktable może eksportować obrazy do formatów o wysokim zakresie dynamiki, a na niektórych platformach może też wyświetlać obraz w HDR podczas edycji. Ta sekcja zawiera przegląd zagadnienia i odnośniki do szczegółów.\n"
 
 #. type: Title #
 #: content/special-topics/color-management/hdr-output.md
-#, no-wrap
+#, fuzzy, no-wrap
 msgid "HDR profiles"
-msgstr ""
-
-#. type: Plain text
-#: content/special-topics/color-management/hdr-output.md
-#, no-wrap
-msgid "An image becomes an HDR image when you export it with an HDR profile. The [_output color profile_](../../module-reference/processing-modules/output-color-profile.md#hdr-output) module and the [_export_](../../module-reference/utility-modules/shared/export.md) module offer four of them: _PQ Rec2020_, _PQ P3_, _HLG Rec2020_ and _HLG P3_.\n"
-msgstr ""
-
-#. type: Plain text
-#: content/special-topics/color-management/hdr-output.md
-#, no-wrap
-msgid "PQ and HLG are the two transfer functions for HDR images:\n"
-msgstr ""
+msgstr "profile HDR"
 
 #. type: Plain text
 #: content/special-topics/color-management/hdr-output.md
 #, fuzzy, no-wrap
-#| msgid "PQ can encode up to 10000 nits. The brightest highlights reach the _PQ peak_ set in the [_export_](../utility-modules/shared/export.md#global-options) module (default 1000 nits).\n"
-msgid ""
-"PQ (perceptual quantizer)\n"
-": Encodes absolute brightness up to 10000 nits. darktable places the brightest highlights at the _PQ peak_ set in the [_export_](../../module-reference/utility-modules/shared/export.md#global-options) module (default 1000 nits).\n"
-msgstr "PQ pozwala zakodować luminancję do 10 000 nitów. Najjaśniejsze światła osiągają wartość określoną parametrem _szczytowa jasność PQ_ w module [_eksport_](../utility-modules/shared/export.md#global-options) (domyślnie 1000 nitów).\n"
+msgid "An image becomes an HDR image when you export it with an HDR profile. The [_output color profile_](../../module-reference/processing-modules/output-color-profile.md#hdr-output) module and the [_export_](../../module-reference/utility-modules/shared/export.md) module offer four of them: _PQ Rec2020_, _PQ P3_, _HLG Rec2020_ and _HLG P3_.\n"
+msgstr "Obraz staje się obrazem HDR, gdy eksportujesz go z profilem HDR. Moduły [_wyjściowy profil koloru_](../../module-reference/processing-modules/output-color-profile.md#hdr-output) i [_eksport_](../../module-reference/utility-modules/shared/export.md) oferują cztery takie profile: _PQ Rec2020_, _PQ P3_, _HLG Rec2020_ i _HLG P3_.\n"
 
 #. type: Plain text
 #: content/special-topics/color-management/hdr-output.md
-#, no-wrap
+#, fuzzy, no-wrap
+msgid "PQ and HLG are the two transfer functions for HDR images:\n"
+msgstr "PQ i HLG to dwie funkcje przenoszenia dla obrazów HDR:\n"
+
+#. type: Plain text
+#: content/special-topics/color-management/hdr-output.md
+#, fuzzy, no-wrap
+msgid ""
+"PQ (perceptual quantizer)\n"
+": Encodes absolute brightness up to 10000 nits. darktable places the brightest highlights at the _PQ peak_ set in the [_export_](../../module-reference/utility-modules/shared/export.md#global-options) module (default 1000 nits).\n"
+msgstr ""
+"PQ (perceptual quantizer)\n"
+": Koduje bezwzględną luminancję do 10 000 nitów. Najjaśniejsze światła darktable umieszcza na poziomie określonym parametrem _szczytowa jasność PQ_ w module [_eksport_](../../module-reference/utility-modules/shared/export.md#global-options) (domyślnie 1000 nitów).\n"
+
+#. type: Plain text
+#: content/special-topics/color-management/hdr-output.md
+#, fuzzy, no-wrap
 msgid ""
 "HLG (hybrid log-gamma)\n"
 ": Encodes brightness relative to the screen. darktable converts HLG for a nominal 1000 nit display, so the brightest highlights reach 1000 nits.\n"
 msgstr ""
+"HLG (hybrid log-gamma)\n"
+": Koduje jasność względem ekranu. Przy konwersji do HLG darktable przyjmuje nominalną luminancję wyświetlacza równą 1000 nitów, więc najjaśniejsze światła osiągają 1000 nitów.\n"
 
 #. type: Plain text
 #: content/special-topics/color-management/hdr-output.md
-#, no-wrap
+#, fuzzy, no-wrap
 msgid "In both cases darktable places the white of an SDR image at the HDR \"reference white\" of 203 nits, so that mid-tones look as bright as in an SDR export. The room above reference white is the _headroom_ of the output. With the default PQ peak of 1000 nits, the headroom is about 4.9 times reference white.\n"
-msgstr ""
+msgstr "W obu przypadkach darktable umieszcza biel obrazu SDR na poziomie \"bieli odniesienia\" HDR wynoszącym 203 nity, dzięki czemu tony średnie wyglądają równie jasno jak po eksporcie do SDR. Zakres powyżej bieli odniesienia to _zapas jasności_ na wyjściu. Przy domyślnej szczytowej jasności PQ wynoszącej 1000 nitów zapas jasności wynosi około 4,9-krotności bieli odniesienia.\n"
 
 #. type: Title #
 #: content/special-topics/color-management/hdr-output.md
 #, fuzzy, no-wrap
-#| msgid "supported file formats"
 msgid "file formats"
-msgstr "wspierane formaty plików"
+msgstr "formaty plików"
 
 #. type: Plain text
 #: content/special-topics/color-management/hdr-output.md
-#, no-wrap
+#, fuzzy, no-wrap
 msgid "To keep their brightness and color, export HDR images in a format that can carry them with enough precision: 10-bit or higher AVIF, HEIF or JPEG XL, or 16-bit PNG. These formats also record that the image is HDR, so that HDR screens and viewers show it correctly. See [_output color profile_](../../module-reference/processing-modules/output-color-profile.md#hdr-output) and [_PQ peak_](../../module-reference/utility-modules/shared/export.md#global-options) for details.\n"
-msgstr ""
+msgstr "Aby zachować jasność i kolory obrazów HDR, eksportuj je w formacie, który przenosi je z wystarczającą precyzją: 10-bitowym lub wyższym AVIF, HEIF lub JPEG XL albo 16-bitowym PNG. Te formaty zapisują też informację, że obraz jest obrazem HDR, dzięki czemu ekrany i przeglądarki HDR wyświetlają go poprawnie. Szczegóły znajdziesz w opisach [_wyjściowy profil koloru_](../../module-reference/processing-modules/output-color-profile.md#hdr-output) i [_szczytowa jasność PQ_](../../module-reference/utility-modules/shared/export.md#global-options).\n"
 
 #. type: Yaml Front Matter Hash Value: title
 #: content/special-topics/color-management/hdr-output.md
@@ -30992,65 +30998,63 @@ msgstr "mapowanie tonów"
 
 #. type: Plain text
 #: content/special-topics/color-management/hdr-output.md
-#, no-wrap
+#, fuzzy, no-wrap
 msgid "The [_AgX_](../../module-reference/processing-modules/agx.md#hdr-output) and [_sigmoid_](../../module-reference/processing-modules/sigmoid.md) tone mappers adapt to the headroom of the output: shadows and mid-tones keep their SDR brightness, and only the highlights extend up to the peak. A single edit can therefore be exported to SDR, HLG and PQ without changes.\n"
-msgstr ""
+msgstr "Moduły mapowania tonów [_AgX_](../../module-reference/processing-modules/agx.md#hdr-output) i [_sigmoida_](../../module-reference/processing-modules/sigmoid.md) dostosowują się do zapasu jasności na wyjściu: cienie i tony średnie zachowują jasność SDR, a do szczytowej jasności sięgają tylko światła. Dzięki temu możesz wyeksportować to samo zdjęcie do SDR, HLG i PQ bez zmiany ustawień.\n"
 
 #. type: Plain text
 #: content/special-topics/color-management/hdr-output.md
-#, no-wrap
+#, fuzzy, no-wrap
 msgid "New instances of these modules do this automatically. Edits made before darktable supported HDR output keep their SDR white until you tick _follow output peak_ in the module.\n"
-msgstr ""
+msgstr "Nowe instancje tych modułów robią to automatycznie. W zdjęciach edytowanych, zanim darktable zaczął obsługiwać wyjście HDR, biel pozostaje na poziomie SDR, dopóki nie zaznaczysz w module pola _podążaj za szczytową jasnością wyjściową_.\n"
 
 #. type: Plain text
 #: content/special-topics/color-management/hdr-output.md
-#, no-wrap
+#, fuzzy, no-wrap
 msgid "The other [tone mappers](../../overview/workflow/tone-mapping.md), such as _filmic rgb_ and _spektrafilm_, do not adapt to the headroom of the output. They keep their white at reference white, so their highlights are no brighter in an HDR export than in an SDR export.\n"
-msgstr ""
+msgstr "Pozostałe [moduły mapowania tonów](../../overview/workflow/tone-mapping.md), takie jak _krzywa filmowa rgb_ i _spektrafilm_, nie dostosowują się do zapasu jasności na wyjściu. Utrzymują biel na poziomie bieli odniesienia, więc ich światła w eksporcie HDR nie są jaśniejsze niż w eksporcie SDR.\n"
 
 #. type: Title #
 #: content/special-topics/color-management/hdr-output.md
 #, fuzzy, no-wrap
-#| msgid "activating OpenCL in darktable"
 msgid "viewing HDR in darktable"
-msgstr "włączanie OpenCL w darktable"
+msgstr "wyświetlanie HDR w darktable"
 
 #. type: Plain text
 #: content/special-topics/color-management/hdr-output.md
-#, no-wrap
+#, fuzzy, no-wrap
 msgid "Whether darktable shows the image in HDR while you edit depends on the platform (see [display profile](./display-profile.md)):\n"
-msgstr ""
+msgstr "To, czy darktable wyświetla obraz w HDR podczas edycji, zależy od platformy (p. [profil monitora](./display-profile.md)):\n"
 
 #. type: Bullet: '- '
 #: content/special-topics/color-management/hdr-output.md
-#, no-wrap
+#, fuzzy, no-wrap
 msgid "On Linux with a Wayland compositor that supports color management and an HDR display, and on macOS with a screen that supports extended dynamic range (EDR), the image in the darkroom and in the slideshow can be shown in HDR. Thumbnails and the rest of the interface are always shown in SDR.\n"
-msgstr ""
+msgstr "W systemie Linux z kompozytorem Wayland obsługującym zarządzanie kolorem i z wyświetlaczem HDR oraz w systemie macOS z ekranem obsługującym rozszerzony zakres dynamiki (EDR) obraz w ciemni i w pokazie slajdów może być wyświetlany w HDR. Miniatury i pozostała część interfejsu są zawsze wyświetlane w SDR.\n"
 
 #. type: Bullet: '- '
 #: content/special-topics/color-management/hdr-output.md
-#, no-wrap
+#, fuzzy, no-wrap
 msgid "On Linux with X11, and on Windows, the image is shown in SDR. You can still export HDR images.\n"
-msgstr ""
+msgstr "W systemie Linux z X11 oraz w systemie Windows obraz jest wyświetlany w SDR. Nadal możesz jednak eksportować obrazy HDR.\n"
 
 #. type: Plain text
 #: content/special-topics/color-management/hdr-output.md
-#, no-wrap
+#, fuzzy, no-wrap
 msgid "On an HDR screen, AgX and sigmoid map the highlights in the darkroom to the peak of the output color profile of the image, not to the peak of the screen, so that the darkroom shows the image as it will be exported. With the default sRGB output profile, they map the image to SDR. With a PQ or HLG output profile, they map it up to the peak of that profile, unless the screen shows less. This only applies to instances that follow the output peak. darktable does not limit the image itself to the peak of the output profile: without one of these tone mappers, or with one that does not follow the output peak, highlights can show brighter than SDR white on an HDR screen even when the output profile is sRGB. To check an HDR export, select an HDR profile in the _output color profile_ module, or use [soft proof](../../module-reference/utility-modules/darkroom/soft-proof.md) or [gamut check](../../module-reference/utility-modules/darkroom/gamut.md) with an HDR profile.\n"
-msgstr ""
+msgstr "Na ekranie HDR moduły AgX i sigmoida odwzorowują światła w ciemni do szczytowej jasności wyjściowego profilu koloru obrazu, a nie do szczytowej jasności ekranu, dzięki czemu ciemnia pokazuje obraz tak, jak zostanie wyeksportowany. Przy domyślnym wyjściowym profilu sRGB odwzorowują obraz do SDR. Przy wyjściowym profilu PQ lub HLG odwzorowują go aż do szczytowej jasności tego profilu, chyba że ekran pokazuje mniej. Dotyczy to tylko instancji, które podążają za szczytową jasnością wyjściową. darktable nie ogranicza samego obrazu do szczytowej jasności profilu wyjściowego: bez jednego z tych modułów mapowania tonów lub z modułem, który nie podąża za szczytową jasnością wyjściową, światła na ekranie HDR mogą być jaśniejsze od bieli SDR nawet wtedy, gdy profilem wyjściowym jest sRGB. Aby sprawdzić eksport HDR, wybierz profil HDR w module _wyjściowy profil koloru_ albo użyj modułu [korekta ekranowa](../../module-reference/utility-modules/darkroom/soft-proof.md) lub [sprawdzanie gamutu](../../module-reference/utility-modules/darkroom/gamut.md) z profilem HDR.\n"
 
 #. type: Title #
 #: content/special-topics/color-management/hdr-output.md
 #, fuzzy, no-wrap
-#| msgid "common actions"
 msgid "command line"
-msgstr "wspólne działania"
+msgstr "wiersz poleceń"
 
 #. type: Plain text
 #: content/special-topics/color-management/hdr-output.md
-#, no-wrap
+#, fuzzy, no-wrap
 msgid "When you export with [`darktable-cli`](../program-invocation/darktable-cli.md), set the peak of PQ output with `--pq-peak`.\n"
-msgstr ""
+msgstr "Podczas eksportu za pomocą [`darktable-cli`](../program-invocation/darktable-cli.md) ustaw szczytową jasność wyjścia PQ opcją `--pq-peak`.\n"
 
 #. type: Yaml Front Matter Hash Value: title
 #: content/special-topics/color-management/rendering-method.md
@@ -32886,9 +32890,8 @@ msgstr "darktable-cmstest"
 #. type: Plain text
 #: content/special-topics/program-invocation/darktable-cmstest.md
 #, fuzzy, no-wrap
-#| msgid "The `darktable-cmstest` binary (Linux only) investigates whether the color management subsystem of your computer is correctly configured and displays some useful information about the installed monitor profile(s).\n"
 msgid "The `darktable-cmstest` binary (Linux with X11 only) investigates whether the color management subsystem of your computer is correctly configured and displays some useful information about the installed monitor profile(s). It does not show what darktable uses on Wayland. To see which display profile darktable uses on any platform, start darktable with `darktable -d control` (see [display profile](../color-management/display-profile.md)).\n"
-msgstr "Plik binarny `darktable-cmstest` (tylko Linux) sprawdza, czy podsystem zarządzania kolorami na komputerze jest poprawnie skonfigurowany i wyświetla przydatne informacje o zainstalowanych profilach monitora.\n"
+msgstr "Plik binarny `darktable-cmstest` (tylko Linux z X11) sprawdza, czy podsystem zarządzania kolorem na komputerze jest poprawnie skonfigurowany i wyświetla przydatne informacje o zainstalowanych profilach monitora. Nie pokazuje, czego darktable używa w środowisku Wayland. Aby sprawdzić, którego profilu monitora darktable używa na dowolnej platformie, uruchom darktable poleceniem `darktable -d control` (zobacz [profil monitora](../color-management/display-profile.md)).\n"
 
 #. type: Plain text
 #: content/special-topics/program-invocation/darktable-cmstest.md
@@ -38320,11 +38323,13 @@ msgstr ""
 
 #. type: Plain text
 #: content/darkroom/darkroom-view-layout.md
-#, no-wrap
+#, fuzzy, no-wrap
 msgid ""
 "[image information line](../module-reference/utility-modules/darkroom/image-info-line.md)\n"
 ": Show information about the image being edited. The line is shown here when its position is set to “bottom” (default) in [preferences > darkroom](../preferences-settings/darkroom.md#general).\n"
 msgstr ""
+"[linia informacji o obrazie](../module-reference/utility-modules/darkroom/image-info-line.md)\n"
+": Wyświetla informacje o edytowanym zdjęciu. Linia jest wyświetlana w tym miejscu, gdy jej położenie ustawiono na “na dole” (domyślnie) w oknie [ustawienia > ciemnia](../preferences-settings/darkroom.md#general).\n"
 
 #. type: Plain text
 #: content/darkroom/darkroom-view-layout.md
@@ -38418,11 +38423,13 @@ msgstr ""
 
 #. type: Plain text
 #: content/darkroom/darkroom-view-layout.md
-#, no-wrap
+#, fuzzy, no-wrap
 msgid ""
 "![](./darkroom-view-layout/view-log-history.png#icon#nolink) view log history\n"
 ": Show the [log history](../overview/user-interface/bottom-panel.md#common-controls).\n"
 msgstr ""
+"![](./darkroom-view-layout/view-log-history.png#icon#nolink) zobacz historię logów\n"
+": Wyświetla okno [historia logów](../overview/user-interface/bottom-panel.md#common-controls).\n"
 
 #. type: Plain text
 #: content/darkroom/darkroom-view-layout.md
@@ -45812,7 +45819,7 @@ msgstr ""
 
 #. type: Plain text
 #: content/lighttable/lighttable-view-layout.md
-#, no-wrap
+#, fuzzy, no-wrap
 msgid ""
 "[mode selector](./lighttable-modes/_index.md)\n"
 ": Choose a lighttable mode:\n"
@@ -45822,6 +45829,13 @@ msgid ""
 ": ![culling dynamic icon](./lighttable-view-layout/culling-dynamic-layout.png#icon) [culling (dynamic mode)](./lighttable-modes/culling.md#modes)\n"
 ": ![full preview icon](./lighttable-view-layout/full-preview-layout.png#icon) [full preview](./lighttable-modes/full-preview.md)\n"
 msgstr ""
+"[selektor trybu](./lighttable-modes/_index.md)\n"
+": Pozwala wybrać tryb stołu podświetlanego:\n"
+": ![ikona menedżera plików](./lighttable-view-layout/filemanager-layout.png#icon) [menedżer plików](./lighttable-modes/filemanager.md)\n"
+": ![ikona powiększalnego stołu podświetlanego](./lighttable-view-layout/zoomable-lighttable-layout.png#icon) [powiększalny stół podświetlany](./lighttable-modes/zoomable-lighttable.md)\n"
+": ![ikona selekcji w trybie stałym](./lighttable-view-layout/culling-fixed-layout.png#icon) [selekcja zdjęć (tryb stały)](./lighttable-modes/culling.md#modes)\n"
+": ![ikona selekcji w trybie dynamicznym](./lighttable-view-layout/culling-dynamic-layout.png#icon) [selekcja zdjęć (tryb dynamiczny)](./lighttable-modes/culling.md#modes)\n"
+": ![ikona pełnego podglądu](./lighttable-view-layout/full-preview-layout.png#icon) [pełny podgląd](./lighttable-modes/full-preview.md)\n"
 
 #. type: Plain text
 #: content/lighttable/lighttable-view-layout.md
@@ -45845,11 +45859,13 @@ msgstr ""
 
 #. type: Plain text
 #: content/lighttable/lighttable-view-layout.md
-#, no-wrap
+#, fuzzy, no-wrap
 msgid ""
 "![view-log-history icon](./lighttable-view-layout/view-log-history.png#icon) view log history\n"
 ": Show the [log history](../overview/user-interface/bottom-panel.md#common-controls).\n"
 msgstr ""
+"![ikona historii logów](./lighttable-view-layout/view-log-history.png#icon) zobacz historię logów\n"
+": Wyświetla okno [historia logów](../overview/user-interface/bottom-panel.md#common-controls).\n"
 
 #. type: Plain text
 #: content/lighttable/undo-redo.md
@@ -46376,9 +46392,8 @@ msgstr "Czasami wciskanie W lub Ctrl-W nie przynosi efektu – w takich przypadk
 #. type: Plain text
 #: content/lighttable/lighttable-modes/full-preview.md
 #, fuzzy, no-wrap
-#| msgid "If you want the full preview to stay in place without having to hold the W key, you can enable sticky preview mode by pressing F. In sticky preview mode, you can zoom and pan within the image in a similar way to the [culling](./culling.md) mode. Press F or ESC to return to the original view.\n"
 msgid "If you want the full preview to stay in place without having to hold the W key, you can enable sticky preview mode by pressing F, or by clicking the ![full preview icon](./full-preview/full-preview-layout.png#icon) icon in the [bottom panel](../lighttable-view-layout.md#bottom-panel). In sticky preview mode, you can zoom and pan within the image in a similar way to the [culling](./culling.md) mode. Press F or ESC to return to the original view.\n"
-msgstr "Jeśli chcesz, aby tryb pełnego podglądu pozostał bez konieczności przytrzymywania klawisza W, możesz aktywować przypięty podgląd klawiszem F. W trybie przypiętego podglądu możesz powiększać i panoramować obraz w podobny sposób, jak w [układzie selektywnym](./culling.md). Wciśnij ESC, żeby powrócić do oryginalnego widoku.\n"
+msgstr "Jeśli chcesz, aby tryb pełnego podglądu pozostał bez konieczności przytrzymywania klawisza W, możesz aktywować przypięty podgląd klawiszem F lub kliknięciem ikony ![ikona pełnego podglądu](./full-preview/full-preview-layout.png#icon) w [dolnym panelu](../lighttable-view-layout.md#bottom-panel). W trybie przypiętego podglądu możesz powiększać i przesuwać obraz w podobny sposób, jak w trybie [selekcja zdjęć](./culling.md). Wciśnij F lub ESC, żeby powrócić do oryginalnego widoku.\n"
 
 #. type: Yaml Front Matter Hash Value: title
 #: content/lighttable/lighttable-modes/filemanager.md
@@ -46394,9 +46409,9 @@ msgstr "Domyślnie zdjęcia wyświetlane są w układzie siatki, z konfigurowaln
 
 #. type: Plain text
 #: content/lighttable/lighttable-modes/filemanager.md
-#, no-wrap
+#, fuzzy, no-wrap
 msgid "Click the ![filemanager icon](./filemanager/filemanager-layout.png#icon) icon in the [bottom panel](../lighttable-view-layout.md#bottom-panel) to enter filemanager mode.\n"
-msgstr ""
+msgstr "Kliknij ikonę ![ikona menedżera plików](./filemanager/filemanager-layout.png#icon) w [dolnym panelu](../lighttable-view-layout.md#bottom-panel), aby przejść do trybu menedżera plików.\n"
 
 #. type: Plain text
 #: content/lighttable/lighttable-modes/filemanager.md
@@ -46462,9 +46477,9 @@ msgstr "Tryb _powiększanego stołu podświetlanego_ pozwala w inny sposób prze
 
 #. type: Plain text
 #: content/lighttable/lighttable-modes/zoomable-lighttable.md
-#, no-wrap
+#, fuzzy, no-wrap
 msgid "Click the ![zoomable lighttable icon](./zoomable-lighttable/zoomable-lighttable-layout.png#icon) icon in the [bottom panel](../lighttable-view-layout.md#bottom-panel) to enter zoomable lighttable mode.\n"
-msgstr ""
+msgstr "Kliknij ikonę ![ikona powiększalnego stołu podświetlanego](./zoomable-lighttable/zoomable-lighttable-layout.png#icon) w [dolnym panelu](../lighttable-view-layout.md#bottom-panel), aby przejść do trybu powiększalnego stołu podświetlanego.\n"
 
 #. type: Plain text
 #: content/lighttable/lighttable-modes/zoomable-lighttable.md
@@ -46571,14 +46586,11 @@ msgstr "Do dyspozycji są dwa tryby, różniące się liczbą prezentowanych jed
 #. type: Plain text
 #: content/lighttable/lighttable-modes/culling.md
 #, fuzzy, no-wrap
-#| msgid ""
-#| "fixed mode\n"
-#| ": The number of images displayed is always the same, independent of the selection length. This number can be set with a slider on the bottom panel.\n"
 msgid ""
 "![culling fixed icon](./culling/culling-fixed-layout.png#icon) fixed mode\n"
 ": The number of images displayed is always the same, independent of the selection length. This number can be set with a slider on the bottom panel.\n"
 msgstr ""
-"tryb stały\n"
+"![ikona trybu stałego](./culling/culling-fixed-layout.png#icon) tryb stały\n"
 ": W trybie selektywnym liczba zdjęć do wyświetlenia jest zawsze taka sama, niezależnie od wielkości zaznaczenia. Ustalasz ją suwakiem na dolnym panelu.\n"
 
 #. type: Plain text
@@ -46596,14 +46608,11 @@ msgstr ": Domyślnym skrótem klawiaturowym, włączającym widok selekcji w try
 #. type: Plain text
 #: content/lighttable/lighttable-modes/culling.md
 #, fuzzy, no-wrap
-#| msgid ""
-#| "dynamic mode\n"
-#| ": All of the selected images are shown. If no selection is set (or if only one image is selected) the last value from fixed mode is used.\n"
 msgid ""
 "![culling dynamic icon](./culling/culling-dynamic-layout.png#icon) dynamic mode\n"
 ": All of the selected images are shown. If no selection is set (or if only one image is selected) the last value from fixed mode is used.\n"
 msgstr ""
-"tryb dynamiczny\n"
+"![ikona trybu dynamicznego](./culling/culling-dynamic-layout.png#icon) tryb dynamiczny\n"
 ": W trybie dynamicznym wyświetlane są wszystkie zaznaczone zdjęcia. Jeśli nie wybrano żadnego (lub gdy wybrane jest tylko jedno), użyta jest ostatnia wartość z trybu stałego.\n"
 
 #. type: Plain text
@@ -46865,18 +46874,14 @@ msgstr "Dodaj język, który chcesz tłumaczyć. Przykładowy wpis dla języka a
 #. type: Fenced code block
 #: content/contributing/translations-setup.md
 #, fuzzy, no-wrap
-#| msgid ""
-#| "     en-us:\n"
-#| "       title: darktable user manual\n"
-#| "       weight: 1\n"
 msgid ""
 "     en:\n"
 "       title: darktable user manual\n"
 "       label: English\n"
 msgstr ""
-"     en-us:\n"
+"     en:\n"
 "       title: darktable user manual\n"
-"       weight: 1\n"
+"       label: English\n"
 
 #. type: Bullet: '4. '
 #: content/contributing/translations-setup.md
@@ -46946,9 +46951,9 @@ msgstr "Przejdź do `themes/hugo-darktable-docs-theme/i18n`.\n"
 
 #. type: Bullet: '2. '
 #: content/contributing/translations-setup.md
-#, no-wrap
+#, fuzzy, no-wrap
 msgid "Copy the file `en.yaml` and name the new file after the language's key in `config.yaml` (e.g. `de.yaml`, `pt_br.yaml`). A text missing from it is shown in English. If the key is not a valid language tag, such as `pt_br`, Hugo finds the file only when the language also has a `locale` in `config.yaml`, `config-pdf.yaml` and `config-epub.yaml` (e.g. `locale: pt-BR`).\n"
-msgstr ""
+msgstr "Skopiuj plik `en.yaml` i nazwij nowy plik zgodnie z kluczem języka w `config.yaml` (np. `de.yaml`, `pt_br.yaml`). Teksty, których w nim brakuje, są wyświetlane po angielsku. Jeśli klucz nie jest prawidłowym znacznikiem języka, jak `pt_br`, Hugo znajdzie plik tylko wtedy, gdy dla języka ustawiono też `locale` w `config.yaml`, `config-pdf.yaml` i `config-epub.yaml` (np. `locale: pt-BR`).\n"
 
 #. type: Bullet: '3. '
 #: content/contributing/translations-setup.md
@@ -46965,9 +46970,8 @@ msgstr "Sprawdź przetłumaczony plik yaml w git, wypchnij go na GitHub i otwór
 #. type: Bullet: '5. '
 #: content/contributing/translations-setup.md
 #, fuzzy, no-wrap
-#| msgid "Add new language files in the Hugo theme directories (`themes/hugo-darktable-docs-epub-theme/i18n`, `themes/hugo-darktable-docs-pdf-theme/i18n`, and `themes/hugo-darktable-docs-theme/i18n`).\n"
 msgid "Repeat for `themes/hugo-darktable-docs-epub-theme/i18n` and `themes/hugo-darktable-docs-pdf-theme/i18n`, with the same file names.\n"
-msgstr "Dodaj nowe pliki językowe w katalogach motywów Hugo (`themes/hugo-darktable-docs-epub-theme/i18n`, `themes/hugo-darktable-docs-pdf-theme/i18n` oraz `themes/hugo-darktable-docs-theme/i18n`).\n"
+msgstr "Powtórz te kroki dla `themes/hugo-darktable-docs-epub-theme/i18n` i `themes/hugo-darktable-docs-pdf-theme/i18n`, używając tych samych nazw plików.\n"
 
 #. type: Title #
 #: content/contributing/translations-setup.md
@@ -47324,9 +47328,8 @@ msgstr "Lokalne `hugo` do podglądu zmian"
 #. type: Plain text
 #: content/contributing/workflow.md
 #, fuzzy, no-wrap
-#| msgid "[hugo](https://github.com/gohugoio/hugo) can also be executed locally to create a local live preview of the docs. This is useful to check for formatting, links etc. Install hugo through the means fitting your OS and make sure [dart-sass](https://sass-lang.com/install/) is installed/available in your path. \n"
 msgid "[hugo](https://github.com/gohugoio/hugo) can also be executed locally to create a local live preview of the docs. This is useful to check for formatting, links etc. Install hugo through the means fitting your OS.\n"
-msgstr "[Hugo](https://github.com/gohugoio/hugo) można również uruchomić lokalnie, aby wygenerować podgląd dokumentacji w czasie rzeczywistym. Jest to przydatne do sprawdzania formatowania, linków itp. Zainstaluj narzędzie Hugo w sposób odpowiedni dla swojego systemu operacyjnego i upewnij się, że [dart-sass](https://sass-lang.com/install/) jest zainstalowany oraz dostępny na ścieżce systemowej (PATH). \n"
+msgstr "[Hugo](https://github.com/gohugoio/hugo) można również uruchomić lokalnie, aby wygenerować podgląd dokumentacji w czasie rzeczywistym. Jest to przydatne do sprawdzania formatowania, linków itp. Zainstaluj narzędzie Hugo w sposób odpowiedni dla swojego systemu operacyjnego.\n"
 
 #. type: Title ###
 #: content/contributing/workflow.md
@@ -47337,16 +47340,14 @@ msgstr "1. Użyj kompatybilnej wersji Hugo"
 #. type: Plain text
 #: content/contributing/workflow.md
 #, fuzzy, no-wrap
-#| msgid "The official deployment uses the latest version of hugo. \n"
 msgid "The official deployment uses the latest version of hugo. The theme needs version 0.158 or newer.\n"
-msgstr "Oficjalne wdrożenie korzysta z najnowszej wersji narzędzia Hugo. \n"
+msgstr "Oficjalne wdrożenie korzysta z najnowszej wersji narzędzia Hugo. Motyw wymaga wersji 0.158 lub nowszej.\n"
 
 #. type: Title ###
 #: content/contributing/workflow.md
 #, fuzzy, no-wrap
-#| msgid "3. Start the preview"
 msgid "2. Start the preview"
-msgstr "3. Uruchom podgląd"
+msgstr "2. Uruchom podgląd"
 
 #. type: Plain text
 #: content/contributing/workflow.md
@@ -48015,9 +48016,8 @@ msgstr "Powoduje to wygenerowanie przetłumaczonej zawartości z plików PO, a n
 #. type: Plain text
 #: content/contributing/development-deployment.md
 #, fuzzy, no-wrap
-#| msgid "Requirements: `Hugo`, `dart-sass`, `npm`, `weasyprint`, and `po4a` for the translation step. \n"
 msgid "Requirements: `Hugo`, `dart-sass` (for the PDF and EPUB), `weasyprint`, and `po4a` for the translation step.\n"
-msgstr "Wymagania: `Hugo`, `dart-sass`, `npm`, `weasyprint` oraz `po4a` dla etapu tłumaczenia. \n"
+msgstr "Wymagania: `Hugo`, `dart-sass` (dla PDF i EPUB), `weasyprint` oraz `po4a` dla etapu tłumaczenia.\n"
 
 #. type: Title ##
 #: content/contributing/development-deployment.md
@@ -48202,9 +48202,8 @@ msgstr "Motyw"
 #. type: Plain text
 #: content/contributing/development-deployment.md
 #, fuzzy, no-wrap
-#| msgid "The theme is based on bootstrap 4 and heavily modified. The master branch is the source of truth for the theme. Changes are pushed to master first, then transferred to the deployed release-branches via `git cherry-pick -x`.\n"
 msgid "The theme is written in plain CSS and JavaScript and as opposed to the previous theme, has no other dependencies. Its structure and conventions are described in the [theme's README](https://github.com/darktable-org/dtdocs/blob/master/themes/hugo-darktable-docs-theme/README.md). The master branch is the source of truth for the theme. Changes are pushed to master first, then transferred to the deployed release-branches via `git cherry-pick -x`.\n"
-msgstr "Motyw opiera się na frameworku Bootstrap 4 i został poddany znaczącym modyfikacjom. Gałąź `master` stanowi główne źródło zmian dla tego motywu. Wszelkie modyfikacje są najpierw wprowadzane do gałęzi `master`, a następnie przenoszone do gałęzi produkcyjnych (`release-branches`) za pomocą polecenia `git cherry-pick -x`.\n"
+msgstr "Motyw jest napisany w czystym CSS i JavaScript i w przeciwieństwie do poprzedniego motywu nie ma innych zależności. Jego strukturę i konwencje opisano w [README motywu](https://github.com/darktable-org/dtdocs/blob/master/themes/hugo-darktable-docs-theme/README.md). Gałąź master stanowi główne źródło zmian dla tego motywu. Wszelkie modyfikacje są najpierw wprowadzane do gałęzi master, a następnie przenoszone do wdrożonych gałęzi wydań (release-branches) za pomocą polecenia `git cherry-pick -x`.\n"
 
 #, no-wrap
 #~ msgid ""
