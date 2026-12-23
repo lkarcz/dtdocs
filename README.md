@@ -1,3 +1,8 @@
+> **lkarcz/dtdocs — kopia robocza, nie przyjmuje pull requestów.** Repozytorium służy wyłącznie do wersjonowania
+> skilla tłumaczącego (polskie tłumaczenie). Tłumaczenia trafiają do darktable tylko przez wgranie `po/content.pl.po`
+> do [hosted Weblate](https://hosted.weblate.org/projects/darktable-documentation/dtdocs-github/pl/). Proces: [TRANSLATION-PL.md](TRANSLATION-PL.md).
+> *Personal working copy, pull requests are closed automatically. The official repository is [darktable-org/dtdocs](https://github.com/darktable-org/dtdocs).*
+
 # darktable Documentation
 
 This repository maintains the user documentation for [darktable](https://darktable.org). The content is authored in Markdown and rendered to HTML using [Hugo](https://gohugo.io) as well as to PDF and EPUB.

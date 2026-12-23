@@ -1,0 +1,37 @@
+# lkarcz/dtdocs only: this repository does not accept pull requests.
+# Every pull request is closed with an explanation (see TRANSLATION-PL.md).
+# pull_request_target runs in the context of this repository and never checks out PR code.
+name: close pull requests
+
+on:
+  pull_request_target:
+    types: [opened, reopened]
+
+permissions:
+  pull-requests: write
+
+jobs:
+  close:
+    if: github.repository == 'lkarcz/dtdocs'
+    runs-on: ubuntu-latest
+    steps:
+      - name: Comment and close
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          PR_URL: ${{ github.event.pull_request.html_url }}
+        run: |
+          cat > body.md <<'EOF'
+          To repozytorium nie przyjmuje pull requestów. Służy wyłącznie do wersjonowania skilla tłumaczącego
+          (polskie tłumaczenie dokumentacji darktable).
+
+          Tłumaczenia trafiają do projektu darktable **wyłącznie przez wgranie pliku `po/content.pl.po`
+          do hosted Weblate**: https://hosted.weblate.org/projects/darktable-documentation/dtdocs-github/pl/
+          Weblate sam otwiera pull request do darktable-org/dtdocs.
+          Opis całego procesu: https://github.com/lkarcz/dtdocs/blob/master/TRANSLATION-PL.md
+
+          ---
+          This repository does not accept pull requests. It only versions a translation skill.
+          Translations reach darktable only by uploading the PO file to hosted Weblate (link above),
+          which opens its own pull request to darktable-org/dtdocs.
+          EOF
+          gh pr close "$PR_URL" --comment "$(cat body.md)"
