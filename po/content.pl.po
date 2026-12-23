@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "POT-Creation-Date: 2026-12-23 04:21+0000\n"
-"PO-Revision-Date: 2026-12-23 08:24+0000\n"
+"PO-Revision-Date: 2026-12-23 21:06+0000\n"
 "Last-Translator: admin <admin@localhost>\n"
 "Language-Team: Polish <http://localhost:8080/projects/darktable-"
 "documentation/dtdocs-github/pl/>\n"
@@ -2824,7 +2824,7 @@ msgstr ""
 
 #. type: Plain text
 #: content/preferences-settings/miscellaneous.md
-#, fuzzy, no-wrap
+#, no-wrap
 msgid ""
 "method to use for getting the display profile\n"
 ": Choose how darktable obtains the display profile on Linux. This option only matters where darktable converts images to the display profile itself: on Linux with X11, and on Linux with a Wayland compositor that does not support color management (see [display profile](../special-topics/color-management/display-profile.md)).\n"
@@ -2832,25 +2832,42 @@ msgid ""
 ": This option has no effect on Windows, where darktable takes the profile that Windows assigns to the monitor, and on macOS, where the system converts the colors itself.\n"
 msgstr ""
 "sposób pobierania profilu monitora\n"
-": Wybierz, w jaki sposób darktable pobiera profil monitora w systemie Linux. Ta opcja ma znaczenie tylko tam, gdzie darktable samodzielnie konwertuje obrazy do profilu monitora: w systemie Linux z X11 oraz w systemie Linux z kompozytorem Wayland, który nie obsługuje zarządzania kolorem (zobacz [profil monitora](../special-topics/color-management/display-profile.md)).\n"
-": Przy domyślnym ustawieniu “wszystkie” darktable odpytuje zarówno xatom serwera wyświetlania X, jak i usługę systemową colord. Ustaw tę opcję na “xatom” lub “colord”, aby wymusić jedną metodę, jeśli obie dają różne wyniki. W przypadku Wayland profil dostarcza wyłącznie colord. Możesz uruchomić plik binarny [darktable-cmstest](../special-topics/program-invocation/darktable-cmstest.md) (tylko X11), aby sprawdzić podsystem zarządzania kolorem.\n"
-": Ta opcja nie działa w systemie Windows, gdzie darktable używa profilu, który Windows przypisuje do monitora, ani w systemie macOS, gdzie system sam konwertuje kolory.\n"
+": Wybierz, w jaki sposób darktable pobiera profil monitora w systemie Linux. "
+"Ta opcja ma znaczenie tylko tam, gdzie darktable samodzielnie konwertuje "
+"obrazy do profilu monitora: w systemie Linux z X11 oraz w systemie Linux z "
+"kompozytorem Wayland, który nie obsługuje zarządzania kolorem (zobacz "
+"[profil monitora](../special-topics/color-management/display-profile.md)).\n"
+": Przy domyślnym ustawieniu “wszystkie” darktable odpytuje zarówno xatom "
+"serwera wyświetlania X, jak i usługę systemową colord. Ustaw tę opcję na “"
+"xatom” lub “colord”, aby wymusić jedną metodę, jeśli obie dają różne wyniki. "
+"W przypadku Wayland profil dostarcza wyłącznie colord. Możesz uruchomić plik "
+"binarny [darktable-cmstest](../special-topics/program-invocation/darktable-"
+"cmstest.md) (tylko X11), aby sprawdzić podsystem zarządzania kolorem.\n"
+": Ta opcja nie działa w systemie Windows, gdzie darktable używa profilu, "
+"który Windows przypisuje do monitora, ani w systemie macOS, gdzie system sam "
+"konwertuje kolory.\n"
 
 #. type: Plain text
 #: content/preferences-settings/miscellaneous.md
-#, fuzzy, no-wrap
+#, no-wrap
 msgid ""
 "convert to the display profile in darktable\n"
 ": On Linux with a Wayland compositor that supports color management, and on macOS, darktable passes its images to the color management of the system, which allows it to show them in wide gamut and HDR. Enable this option to convert images to the display profile in darktable instead. Use it only as a workaround for compositor or driver bugs (default off).\n"
 ": On Linux with X11, and on Windows, darktable always converts images itself, and this option has no effect.\n"
 msgstr ""
 "konwertuj do profilu wyświetlacza w darktable\n"
-": W systemie Linux z kompozytorem Wayland, który obsługuje zarządzanie kolorem, oraz w systemie macOS darktable przekazuje obrazy do systemowego zarządzania kolorem, co pozwala wyświetlać je z szerokim gamutem i w HDR. Włącz tę opcję, aby zamiast tego konwertować obrazy do profilu monitora w darktable. Używaj jej tylko jako obejścia błędów kompozytora lub sterownika (domyślnie wyłączona).\n"
-": W systemie Linux z X11 oraz w systemie Windows darktable zawsze sam konwertuje obrazy i ta opcja nie działa.\n"
+": W systemie Linux z kompozytorem Wayland, który obsługuje zarządzanie "
+"kolorem, oraz w systemie macOS darktable przekazuje obrazy do systemowego "
+"zarządzania kolorem, co pozwala wyświetlać je z szerokim gamutem i w HDR. "
+"Włącz tę opcję, aby zamiast tego konwertować obrazy do profilu monitora w "
+"darktable. Używaj jej tylko jako obejścia błędów kompozytora lub sterownika "
+"(domyślnie wyłączona).\n"
+": W systemie Linux z X11 oraz w systemie Windows darktable zawsze sam "
+"konwertuje obrazy i ta opcja nie działa.\n"
 
 #. type: Plain text
 #: content/preferences-settings/miscellaneous.md
-#, fuzzy, no-wrap
+#, no-wrap
 msgid ""
 "display profile file\n"
 ": Set the absolute path of an ICC profile that darktable uses as the display profile for the main window and the second darkroom window, instead of the profile it gets from the system. Use this option if the system does not provide the right profile for your monitor. If the field is empty, or the file is not a readable RGB profile, darktable uses the profile from the system and shows a message.\n"
@@ -2858,9 +2875,22 @@ msgid ""
 ": Do not use this option on Windows with automatic color management or HDR turned on, or on macOS together with _convert to the display profile in darktable_. There, the system converts darktable's output again, so the colors are converted twice and shown incorrectly.\n"
 msgstr ""
 "wyświetl plik profilu\n"
-": Ustaw bezwzględną ścieżkę do profilu ICC, którego darktable używa jako profilu monitora dla okna głównego i drugiego okna ciemni zamiast profilu pobranego z systemu. Użyj tej opcji, jeśli system nie dostarcza właściwego profilu dla twojego monitora. Jeśli pole jest puste albo plik nie jest czytelnym profilem RGB, darktable używa profilu z systemu i wyświetla komunikat.\n"
-": Ta opcja działa tylko tam, gdzie darktable samodzielnie konwertuje obrazy do profilu monitora: w systemie Linux z X11, w systemie Linux z kompozytorem Wayland, który nie obsługuje zarządzania kolorem, oraz w systemie Windows (zobacz [profil monitora](../special-topics/color-management/display-profile.md)).\n"
-": Nie używaj tej opcji w systemie Windows z włączonym automatycznym zarządzaniem kolorem lub HDR ani w systemie macOS razem z opcją _konwertuj do profilu wyświetlacza w darktable_. W takich przypadkach system ponownie konwertuje obraz wyjściowy darktable, więc kolory są konwertowane dwukrotnie i wyświetlane nieprawidłowo.\n"
+": Ustaw bezwzględną ścieżkę do profilu ICC, którego darktable używa jako "
+"profilu monitora dla okna głównego i drugiego okna ciemni zamiast profilu "
+"pobranego z systemu. Użyj tej opcji, jeśli system nie dostarcza właściwego "
+"profilu dla twojego monitora. Jeśli pole jest puste albo plik nie jest "
+"czytelnym profilem RGB, darktable używa profilu z systemu i wyświetla "
+"komunikat.\n"
+": Ta opcja działa tylko tam, gdzie darktable samodzielnie konwertuje obrazy "
+"do profilu monitora: w systemie Linux z X11, w systemie Linux z kompozytorem "
+"Wayland, który nie obsługuje zarządzania kolorem, oraz w systemie Windows "
+"(zobacz [profil monitora](../special-topics/color-management/display-"
+"profile.md)).\n"
+": Nie używaj tej opcji w systemie Windows z włączonym automatycznym "
+"zarządzaniem kolorem lub HDR ani w systemie macOS razem z opcją _konwertuj "
+"do profilu wyświetlacza w darktable_. W takich przypadkach system ponownie "
+"konwertuje obraz wyjściowy darktable, więc kolory są konwertowane dwukrotnie "
+"i wyświetlane nieprawidłowo.\n"
 
 #. type: Plain text
 #: content/preferences-settings/miscellaneous.md
@@ -7093,33 +7123,56 @@ msgstr ""
 
 #. type: Title #
 #: content/module-reference/processing-modules/demosaic.md
-#, fuzzy, no-wrap
+#, no-wrap
 msgid "DNG GainMap"
 msgstr "DNG GainMap"
 
 #. type: Plain text
 #: content/module-reference/processing-modules/demosaic.md
-#, fuzzy, no-wrap
+#, no-wrap
 msgid "Some DNG files contain a GainMap in their `OpcodeList3` tag. This is a correction for lens shading and color shading that the camera recorded but did not apply to the raw data -- DJI drones, for example, write such a map. Without the correction, these images show darkened corners and a color cast that the camera's own JPEG does not have.\n"
-msgstr "Niektóre pliki DNG zawierają GainMap w znaczniku `OpcodeList3`. Jest to korekta zacienienia obiektywu i zacienienia barwnego, którą aparat zapisał, ale nie zastosował do danych raw -- taką mapę zapisują na przykład drony DJI. Bez tej korekty obrazy mają ciemniejsze rogi i zafarb, których nie ma w pliku JPEG z aparatu.\n"
+msgstr ""
+"Niektóre pliki DNG zawierają GainMap w znaczniku `OpcodeList3`. Jest to "
+"korekta zacienienia obiektywu i zacienienia barwnego, którą aparat zapisał, "
+"ale nie zastosował do danych raw -- taką mapę zapisują na przykład drony "
+"DJI. Bez tej korekty obrazy mają ciemniejsze rogi i zafarb, których nie ma w "
+"pliku JPEG z aparatu.\n"
 
 #. type: Plain text
 #: content/module-reference/processing-modules/demosaic.md
-#, fuzzy, no-wrap
+#, no-wrap
 msgid "If a file contains a supported GainMap, the demosaic module applies it automatically, directly after demosaicing. There is no control for this correction. Capture sharpening and dual demosaicing are performed before the correction. The detail mask is calculated afterwards, so the _details threshold_ refinement of drawn and parametric masks in later modules works on the corrected data. GainMaps with an unsupported layout are ignored; start darktable with `-d imageio` to see why a map was rejected.\n"
-msgstr "Jeśli plik zawiera obsługiwaną GainMap, moduł demozaikowanie stosuje ją automatycznie, bezpośrednio po demozaikowaniu. Ta korekta nie ma żadnej kontrolki. Wyostrzanie wstępne i podwójne demozaikowanie są wykonywane przed korektą. Maska detalu jest obliczana później, więc doprecyzowanie _próg szczegółów_ masek wektorowych i parametrycznych w kolejnych modułach działa na skorygowanych danych. Mapy GainMap o nieobsługiwanym układzie są pomijane; uruchom darktable z opcją `-d imageio`, aby zobaczyć, dlaczego mapa została odrzucona.\n"
+msgstr ""
+"Jeśli plik zawiera obsługiwaną GainMap, moduł demozaikowanie stosuje ją "
+"automatycznie, bezpośrednio po demozaikowaniu. Ta korekta nie ma żadnej "
+"kontrolki. Wyostrzanie wstępne i podwójne demozaikowanie są wykonywane przed "
+"korektą. Maska detalu jest obliczana później, więc doprecyzowanie _próg "
+"szczegółów_ masek wektorowych i parametrycznych w kolejnych modułach działa "
+"na skorygowanych danych. Mapy GainMap o nieobsługiwanym układzie są "
+"pomijane; uruchom darktable z opcją `-d imageio`, aby zobaczyć, dlaczego "
+"mapa została odrzucona.\n"
 
 #. type: Plain text
 #: content/module-reference/processing-modules/demosaic.md
-#, fuzzy, no-wrap
+#, no-wrap
 msgid "Images processed with a darktable version earlier than 5.8 are left without the correction, so that they render as before. Since there is no control for the correction, the only way to apply it to such an image is to reset the demosaic module or discard the history stack. Note that resetting the module also resets all other demosaic settings, such as the demosaicing method and capture sharpening.\n"
-msgstr "Obrazy przetworzone w wersji darktable wcześniejszej niż 5.8 pozostają bez korekty, aby wyglądały tak jak dotychczas. Ponieważ korekta nie ma żadnej kontrolki, jedynym sposobem zastosowania jej do takiego obrazu jest zresetowanie modułu demozaikowanie lub porzucenie historii. Pamiętaj, że zresetowanie modułu przywraca również wszystkie inne ustawienia demozaikowania, takie jak metoda demozaikowania i wyostrzanie wstępne.\n"
+msgstr ""
+"Obrazy przetworzone w wersji darktable wcześniejszej niż 5.8 pozostają bez "
+"korekty, aby wyglądały tak jak dotychczas. Ponieważ korekta nie ma żadnej "
+"kontrolki, jedynym sposobem zastosowania jej do takiego obrazu jest "
+"zresetowanie modułu demozaikowanie lub porzucenie historii. Pamiętaj, że "
+"zresetowanie modułu przywraca również wszystkie inne ustawienia "
+"demozaikowania, takie jak metoda demozaikowania i wyostrzanie wstępne.\n"
 
 #. type: Plain text
 #: content/module-reference/processing-modules/demosaic.md
-#, fuzzy, no-wrap
+#, no-wrap
 msgid "Linear DNG files are not demosaiced, so the demosaic module does not correct them. If such a file also contains a GainMap in its `OpcodeList2` tag, the _flat field correction_ setting of the [_raw black/white point_](./raw-black-white-point.md) module applies both maps.\n"
-msgstr "Liniowe pliki DNG nie są demozaikowane, więc moduł demozaikowanie ich nie koryguje. Jeśli taki plik zawiera również GainMap w znaczniku `OpcodeList2`, ustawienie _korekta płaskich obszarów_ modułu [_punkt czerni/bieli raw_](./raw-black-white-point.md) stosuje obie mapy.\n"
+msgstr ""
+"Liniowe pliki DNG nie są demozaikowane, więc moduł demozaikowanie ich nie "
+"koryguje. Jeśli taki plik zawiera również GainMap w znaczniku `OpcodeList2`, "
+"ustawienie _korekta płaskich obszarów_ modułu [_punkt czerni/bieli raw_](./"
+"raw-black-white-point.md) stosuje obie mapy.\n"
 
 #. type: Title #
 #: content/module-reference/processing-modules/demosaic.md
@@ -7171,9 +7224,12 @@ msgstr "dla matryc Bayera i X-Trans dostępne będzie również podwójne demoza
 
 #. type: Bullet: '1. '
 #: content/module-reference/processing-modules/demosaic.md
-#, fuzzy, no-wrap
+#, no-wrap
 msgid "Presets, styles and history stacks created with a darktable version earlier than 5.8 switch the [DNG GainMap](#dng-gainmap) correction off when applied, since that correction did not exist when they were created.\n"
-msgstr "Presety, style i historie utworzone w wersji darktable wcześniejszej niż 5.8 po zastosowaniu wyłączają korektę [DNG GainMap](#dng-gainmap), ponieważ w chwili ich tworzenia ta korekta nie istniała.\n"
+msgstr ""
+"Presety, style i historie utworzone w wersji darktable wcześniejszej niż 5.8 "
+"po zastosowaniu wyłączają korektę [DNG GainMap](#dng-gainmap), ponieważ w "
+"chwili ich tworzenia ta korekta nie istniała.\n"
 
 #. type: Bullet: '1. '
 #: content/module-reference/processing-modules/demosaic.md
@@ -9488,15 +9544,19 @@ msgstr ""
 
 #. type: Plain text
 #: content/module-reference/processing-modules/raw-black-white-point.md
-#, fuzzy, no-wrap
+#, no-wrap
 msgid ""
 "flat field correction\n"
 ": Use flat field correction to compensate for lens shading. This field only appears for applicable Raw files and will automatically use any GainMap embedded in the Raw. You can choose to disable this correction if desired.\n"
 ": For linear DNG files, this setting also applies a GainMap from the file's `OpcodeList3` tag. For all other raw files, such a GainMap is applied by the [_demosaic_](./demosaic.md#dng-gainmap) module.\n"
 msgstr ""
 "korekta płaskich obszarów\n"
-": Opcja, używana do korekty winietowania. Pole pojawia się tylko dla określonych plików raw i korzysta z osadzonych w nim danych GainMap. W razie potrzeby możesz wyłączyć tę korekcję.\n"
-": W przypadku liniowych plików DNG to ustawienie stosuje również GainMap ze znacznika `OpcodeList3` pliku. W przypadku wszystkich pozostałych plików raw taką GainMap stosuje moduł [_demozaikowanie_](./demosaic.md#dng-gainmap).\n"
+": Opcja, używana do korekty winietowania. Pole pojawia się tylko dla "
+"określonych plików raw i korzysta z osadzonych w nim danych GainMap. W razie "
+"potrzeby możesz wyłączyć tę korekcję.\n"
+": W przypadku liniowych plików DNG to ustawienie stosuje również GainMap ze "
+"znacznika `OpcodeList3` pliku. W przypadku wszystkich pozostałych plików raw "
+"taką GainMap stosuje moduł [_demozaikowanie_](./demosaic.md#dng-gainmap).\n"
 
 #. type: Yaml Front Matter Hash Value: title
 #: content/module-reference/processing-modules/negadoctor.md
@@ -12516,9 +12576,18 @@ msgstr "W przypadku wyjścia HDR moduł _AgX_ działa na tej samej zasadzie co A
 
 #. type: Plain text
 #: content/module-reference/processing-modules/agx.md
-#, fuzzy, no-wrap
+#, no-wrap
 msgid "The [curve plot](#show-curve) and the curve warnings show the curve that the darkroom uses for the image on your screen. They show the HDR curve only when an HDR profile (PQ or HLG, see [HDR output](./output-color-profile.md#hdr-output)) is selected in the [_output color profile_](./output-color-profile.md) module and the image is shown on an HDR screen, or while [soft proof](../utility-modules/darkroom/soft-proof.md) or [gamut check](../utility-modules/darkroom/gamut.md) with an HDR profile is active. Otherwise they show the SDR curve. The picker for _pivot target output_ always works on the SDR curve.\n"
-msgstr "[Wykres krzywej](#show-curve) i ostrzeżenia krzywej pokazują krzywą, której ciemnia używa dla obrazu na ekranie. Krzywa HDR jest pokazywana tylko wtedy, gdy w module [_wyjściowy profil koloru_](./output-color-profile.md) wybrano profil HDR (PQ lub HLG, zobacz [wyjście HDR](./output-color-profile.md#hdr-output)), a obraz jest wyświetlany na ekranie HDR, lub gdy aktywna jest [korekta ekranowa](../utility-modules/darkroom/soft-proof.md) albo [sprawdzanie gamutu](../utility-modules/darkroom/gamut.md) z profilem HDR. W pozostałych przypadkach pokazywana jest krzywa SDR. Próbnik dla opcji _poziom wyjściowy punktu obrotu_ zawsze działa na krzywej SDR.\n"
+msgstr ""
+"[Wykres krzywej](#show-curve) i ostrzeżenia krzywej pokazują krzywą, której "
+"ciemnia używa dla obrazu na ekranie. Krzywa HDR jest pokazywana tylko wtedy, "
+"gdy w module [_wyjściowy profil koloru_](./output-color-profile.md) wybrano "
+"profil HDR (PQ lub HLG, zobacz [wyjście HDR](./output-color-profile.md#hdr-"
+"output)), a obraz jest wyświetlany na ekranie HDR, lub gdy aktywna jest "
+"[korekta ekranowa](../utility-modules/darkroom/soft-proof.md) albo "
+"[sprawdzanie gamutu](../utility-modules/darkroom/gamut.md) z profilem HDR. W "
+"pozostałych przypadkach pokazywana jest krzywa SDR. Próbnik dla opcji "
+"_poziom wyjściowy punktu obrotu_ zawsze działa na krzywej SDR.\n"
 
 #. type: Plain text
 #: content/module-reference/processing-modules/agx.md
@@ -22027,9 +22096,15 @@ msgstr "Przy konwersji do HLG przyjmuje się nominalną luminancję wyświetlacz
 
 #. type: Plain text
 #: content/module-reference/processing-modules/output-color-profile.md
-#, fuzzy, no-wrap
+#, no-wrap
 msgid "The ratio between the peak of the output and reference white is the _headroom_ of the output. The [_AgX_](./agx.md#hdr-output) and [_sigmoid_](./sigmoid.md) tone mappers follow it, so that a single edit can be exported to SDR, HLG and PQ without changes. For an overview of HDR in darktable, see [HDR output](../../special-topics/color-management/hdr-output.md).\n"
-msgstr "Stosunek szczytowej luminancji na wyjściu do luminancji bieli odniesienia określa _zapas jasności_ na wyjściu. Moduły mapowania tonów [_AgX_](./agx.md#hdr-output) i [_sigmoida_](./sigmoid.md) uwzględniają ten zapas, więc po jednorazowej obróbce możesz wyeksportować obraz do SDR, HLG i PQ bez zmiany ustawień. Omówienie HDR w darktable znajdziesz w rozdziale [wyjście HDR](../../special-topics/color-management/hdr-output.md).\n"
+msgstr ""
+"Stosunek szczytowej luminancji na wyjściu do luminancji bieli odniesienia "
+"określa _zapas jasności_ na wyjściu. Moduły mapowania tonów [_AgX_](./"
+"agx.md#hdr-output) i [_sigmoida_](./sigmoid.md) uwzględniają ten zapas, więc "
+"po jednorazowej obróbce możesz wyeksportować obraz do SDR, HLG i PQ bez "
+"zmiany ustawień. Omówienie HDR w darktable znajdziesz w rozdziale [wyjście "
+"HDR](../../special-topics/color-management/hdr-output.md).\n"
 
 #. type: Yaml Front Matter Hash Value: title
 #: content/module-reference/processing-modules/color-correction.md
@@ -22434,13 +22509,17 @@ msgstr ": Jeśli wybrano kilka zdjęć, stos historii jest pobierany ze zdjęcia
 
 #. type: Plain text
 #: content/module-reference/utility-modules/shared/copy-paste.md
-#, fuzzy, no-wrap
+#, no-wrap
 msgid ""
 "paste (`Ctrl+v`)\n"
 ": Paste all items of a copied history stack onto all selected images, preserving the existing history stack by appending the edits. If _selective copy_ was used to copy selected modules, only those modules are pasted. \n"
 msgstr ""
 "wklej (`Ctrl+v`)\n"
-": Wkleja wszystkie pozycje skopiowanej historii do wszystkich zaznaczonych obrazów. Zmiany są dopisywane na końcu historii każdego obrazu, dzięki czemu dotychczasowe wpisy zostają zachowane. Jeśli za pomocą polecenia _skopiuj selektywnie_ skopiowano tylko wybrane moduły, wklejone zostaną tylko te moduły. \n"
+": Wkleja wszystkie pozycje skopiowanej historii do wszystkich zaznaczonych "
+"obrazów. Zmiany są dopisywane na końcu historii każdego obrazu, dzięki czemu "
+"dotychczasowe wpisy zostają zachowane. Jeśli za pomocą polecenia _skopiuj "
+"selektywnie_ skopiowano tylko wybrane moduły, wklejone zostaną tylko te "
+"moduły. \n"
 
 #. type: Plain text
 #: content/module-reference/utility-modules/shared/copy-paste.md
