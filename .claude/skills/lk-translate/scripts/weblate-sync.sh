@@ -71,8 +71,13 @@ post)
     L="$(g rev-parse HEAD)"
     docker exec "$CONTAINER" git -C "$VCS" merge-base --is-ancestor "$L" HEAD \
         || die "repozytorium Weblate nie zawiera commita $L; w Weblate: Repozytorium → Pobierz"
-    sleep 3
-    WS="$(weblate_stats)"; LS="$(local_stats)"
+    # Weblate przelicza tłumaczenia w tle także po updategit --foreground: czekaj do 60 s
+    LS="$(local_stats)"
+    for _ in $(seq 20); do
+        WS="$(weblate_stats)"
+        [ "$WS" = "$LS" ] && break
+        sleep 3
+    done
     echo "statystyki (przetł./fuzzy/do zrobienia)  Weblate: $WS   plik: $LS"
     [ "$WS" = "$LS" ] || echo "UWAGA: statystyki się różnią; Weblate może jeszcze przeliczać. Sprawdź za chwilę lub użyj Repozytorium → Pobierz."
     echo "OK: http://localhost:8080/projects/$COMP/pl/"
