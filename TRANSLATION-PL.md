@@ -16,6 +16,9 @@
   powoduje konflikty z jego kopią i nie zostanie scalony.
 - PR-y otwierane w tym repozytorium są automatycznie zamykane przez
   `.github/workflows/close-pull-requests.yml`, z komentarzem odsyłającym tutaj.
+  GitHub domyślnie blokuje `pull_request_target` w publicznych repozytoriach, dlatego w repozytorium jest polityka Actions
+  „allow pull_request_target for close-pull-requests” (Settings → Actions → Policies), ograniczona do tego jednego pliku.
+  Workflowy skopiowane z darktable są w tym repozytorium wyłączone.
 
 **Aktualizacja tłumaczeń w projekcie darktable odbywa się wyłącznie przez wgranie pliku PO do hosted Weblate.**
 
