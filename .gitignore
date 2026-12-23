@@ -10,3 +10,4 @@ pnpm-lock.yaml
 # lk-translate: cache słowników i pliki robocze
 .claude/skills/lk-translate/.cache/
 .claude/skills/lk-translate/.work/
+__pycache__/
